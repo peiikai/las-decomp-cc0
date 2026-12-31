@@ -28,6 +28,14 @@ This is a byte-matching decompilation of Link's Awakening (Switch) 1.1.0. Read [
 | `./run counts <file> <address> <symbol> <profiled symbol> "1000 0" ...` | Try sets of counts |
 | `./run progress` | The totals |
 
+Good to know:
+
+- The first `./run check` compiles everything and takes minutes, even with an address. Later runs reuse what did not change.
+- `./run differ` compares before linking, so lines that only differ in the address of a call or a global (`bl`, `adrp`, `add`) do not count.
+  Trust the number it prints and the references in its `check:` line.
+- `./run counts` prints 1000000 when a set did not compile or the function is not in the object file.
+- Names in the documentation such as `./run tune` or `lifter` belong to search tools that are not in this repository.
+
 `./run check` ends with exit code 1 and a list of functions that do not match yet. That is normal. Compare the match lists before and after
 your change instead: nothing may be lost.
 

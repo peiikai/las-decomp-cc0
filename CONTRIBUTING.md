@@ -12,6 +12,7 @@ completely or it is not done. Small pull requests are welcome: one matched funct
 2. Put clang 7.0.0 in `toolchains/7.0.0` (with `bin/clang++` inside).
 3. Use Python 3.9 or newer with `capstone`, `unicorn`, `lz4` and `numpy`. `LASD_PYTHON` names the Python that `./run` uses.
 4. Run `./run asm 0x7e13c0`. If it prints annotated assembly, the setup works.
+5. Run `./run check` once. It compiles everything and takes minutes the first time.
 
 ## Matching a function
 
@@ -25,7 +26,8 @@ completely or it is not done. Small pull requests are welcome: one matched funct
    int CheckFlag(const QueryArg& arg) { ... }
    ```
 
-4. Compare with `./run differ <file> <address> -v`. It takes seconds.
+4. Compare with `./run differ <file> <address> -v`. It takes seconds. Lines that only
+   differ in an address of a call or a global are fine, because this compares before linking.
 5. If only the order of blocks or the saved registers differ, the source may be right and the profile counts in
    `config/profile.csv` missing. See "Profile data" in [docs/MATCHING.md](docs/MATCHING.md).
 6. Finish with `./run check`, and with `./run fam` if you changed `src/families/`, a header or the counts.
