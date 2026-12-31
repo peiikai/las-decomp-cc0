@@ -1700,6 +1700,47 @@ Ret C_888040::f_888040() {
 }
 }
 
+namespace at_8883d0 {
+struct C_8883d0;
+struct C_8883d0_1;
+struct C_8883d0_2;
+struct C_8883d0_3;
+struct C_8883d0_4;
+struct C_8883d0 {
+    void f_8883d0(C_8883d0_3* x1);
+    char _0[0x8];
+    C_8883d0_1* m8;
+    char _10[0x8];
+    C_8883d0_4* m18;
+};
+struct C_8883d0_1 {
+    char _0[0x40];
+    unsigned m40;
+    char _44[0x108];
+    unsigned char m14c;
+    unsigned char m14d;
+};
+struct C_8883d0_2 {
+    unsigned m0;
+};
+struct C_8883d0_3 {
+    C_8883d0_2* m0;
+};
+struct C_8883d0_4 {
+    char _0[0xb0];
+    unsigned mb0;
+};
+void C_8883d0::f_8883d0(C_8883d0_3* x1) {
+    C_8883d0_2* x9_1 = x1->m0;
+    C_8883d0_1* x8_1 = m8;
+    if (x8_1->m40 & 1073741824) {
+    } else if (x9_1) {
+        x8_1->m14c = x9_1->m0 == m18->mb0;
+        m8->m14d = 0;
+    }
+}
+}
+
 namespace at_889ff0 {
 struct C_889ff0 {
     void sub_0890950();
@@ -2234,6 +2275,7 @@ unsigned long f_88db80(void* x0, C_88db80_0* x1) {
 // family 0x0886b00 _ZN3per9at_886b008C_886b008f_886b00EPvfff
 // family 0x0887670 _ZN3per9at_8876708C_8876708f_887670Ev
 // family 0x0888040 _ZN3per9at_8880408C_8880408f_888040Ev
+// family 0x08883d0 _ZN3per9at_8883d08C_8883d08f_8883d0EPNS0_10C_8883d0_3E
 // family 0x0889ff0 _ZN3per9at_889ff08C_889ff08f_889ff0Ev
 // family 0x088a8d0 _ZN3per9at_88a8d08f_88a8d0EPvmS1_
 // family 0x088aca0 _ZN3per9at_88aca08C_88aca08f_88aca0Ev

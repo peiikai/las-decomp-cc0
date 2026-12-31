@@ -5,15 +5,15 @@ exactly the same machine code as the game.
 
 ## Status
 
-**63.906% of the code matches: 77,685 of 85,971 functions** (13,143,880 of 20,567,524 bytes, December 30, 2026).
+**63.947% of the code matches: 77,696 of 85,971 functions** (13,152,244 of 20,567,524 bytes, December 31, 2026).
 
 | Part | Functions | Bytes | Share of the code |
 |---|---:|---:|---:|
 | Game code, written function by function | 3,655 | 952,024 | 4.629% |
-| Game code, written once and matched against every copy | 69,011 | 9,490,804 | 46.145% |
+| Game code, written once and matched against every copy | 69,024 | 9,499,564 | 46.187% |
 | PhysX, built from NVIDIA's source with our patch | 4,689 | 2,553,760 | 12.416% |
-| Event system (`events/`) | 330 | 147,292 | 0.716% |
-| **Total** | **77,685** | **13,143,880** | **63.906%** |
+| Event system (`events/`) | 328 | 146,896 | 0.714% |
+| **Total** | **77,696** | **13,152,244** | **63.947%** |
 
 About 8,300 functions are still open ([list](config/open.csv)). Most of the missing code is game logic: enemies, items and events. The rest is mainly
 the player, save files, menus and parts of the engine.

@@ -128,6 +128,86 @@ void C_a21210::f_a21210(C_a21210_2* x1, bool p2) {
 }
 }
 
+namespace at_a212e0 {
+struct C_a212e0_0;
+struct C_a212e0_1;
+struct C_a212e0_0 {
+    virtual void v0();
+    virtual void v1();
+    virtual void v2();
+    virtual void v3();
+    virtual void v4();
+    virtual void v5();
+    virtual void v6();
+    virtual void v7();
+    virtual void v8();
+    virtual void v9();
+    virtual void v10();
+    virtual void v11();
+    virtual void v12();
+    virtual void v13();
+    virtual void v14();
+    virtual void v15();
+    virtual void v16();
+    virtual void v17();
+    virtual void v18();
+    virtual void v19();
+    virtual void v20();
+    virtual void v21();
+    virtual void v22();
+    virtual void v23();
+    virtual void v24();
+    virtual void v25();
+    virtual void v26();
+    virtual void v27();
+    virtual void v28();
+    virtual void v29();
+    virtual void v30();
+    virtual void v31();
+    virtual void v32();
+    virtual void v33();
+    virtual void v34();
+    virtual void v35();
+    virtual void v36();
+    virtual void v37();
+    virtual void v38(unsigned);
+};
+struct C_a212e0_1 {
+    void sub_0a1eb60(void*);
+    C_a212e0_0* m0;
+    Owner* m8;
+};
+float lib_atan2f(float, float) noexcept __asm__("atan2f");
+void f_a212e0(void* x0, bool p1, V4 q0) {
+    V4 q0_3;
+    C_a212e0_0* x0_2;
+    Owner* x19_2;
+    unsigned x20_1;
+    C_a212e0_1 fr0;
+    q0_3 = (p1 ? -1 : 0) ? vSub(vMake(0.0f, 0.0f, 0.0f, 0.0f), q0) : q0;
+    if (vGet(q0_3, 1) <= 0.5f) {
+        x20_1 = (unsigned)(long)(atan2f(vGet(q0_3, 0), vGet(q0_3, 2)) * 2147483648.0f / 3.1415927410125732f) + 536870912 >> 30;
+        fr0.sub_0a1eb60(x0);
+        x0_2 = fr0.m0;
+        {
+        auto c4_ = [&]() INLINE {
+            Owner* x20_2e = fr0.m8;
+            if (x20_2e) {
+                x20_2e->__release_shared();
+            }
+        };
+        Guard<decltype(c4_)> c4{c4_, true};
+        x0_2->v38(x20_1);
+        c4.on = false;
+        }
+        x19_2 = fr0.m8;
+        if (x19_2) {
+            x19_2->__release_shared();
+        }
+    }
+}
+}
+
 namespace at_a21720 {
 struct C_a21720;
 struct C_a21720_1;
@@ -800,6 +880,7 @@ void C_a2d200::f_a2d200(void* x1) {
 }
 // family 0x0a20850 _ZN3per9at_a208508C_a208508f_a20850Ev
 // family 0x0a21210 _ZN3per9at_a212108C_a212108f_a21210EPNS0_10C_a21210_2Eb
+// family 0x0a212e0 _ZN3per9at_a212e08f_a212e0EPvbDv4_f
 // family 0x0a21720 _ZN3per9at_a217208C_a217208f_a21720Ev
 // family 0x0a23190 _ZN3per9at_a231908C_a231908f_a23190EPv
 // family 0x0a23f00 _ZN3per9at_a23f008C_a23f008f_a23f00Emm

@@ -597,6 +597,113 @@ void C_3e81b0::f_3e81b0() {
 }
 }
 
+namespace at_3e8200 {
+struct C_3e8200_4;
+struct C_3e8200_5;
+struct C_3e8200;
+struct C_3e8200_1;
+struct C_3e8200_2;
+struct C_3e8200_3;
+struct C_3e8200_4 {
+    void sub_03e59a0(unsigned);
+};
+struct C_3e8200_5 {
+};
+struct C_3e8200 {
+    bool sub_03f33f0();
+    void f_3e8200();
+    char _0[0xff0];
+    C_3e8200_4 mff0;
+    char _ff1[0x41f];
+    C_3e8200_5 m1410;
+    char _1411[0x4f];
+    C_3e8200_1* m1460;
+    char _1468[0xe9];
+    unsigned char m1551;
+    char _1552[0x1df];
+    unsigned char m1731;
+    char _1732[0xe];
+    void* m1740;
+    void* m1748;
+    void* m1750;
+    void* m1758;
+    unsigned char m1760;
+};
+struct C_3e8200_1 {
+    virtual void v0();
+    virtual void v1();
+    virtual void v2();
+    virtual void v3();
+    virtual void v4();
+    virtual void v5();
+    virtual void v6();
+    virtual void v7();
+    virtual void v8();
+    virtual void v9();
+    virtual void v10();
+    virtual void v11();
+    virtual void v12();
+    virtual void v13();
+    virtual void v14();
+    virtual void v15();
+    virtual void v16();
+    virtual void v17();
+    virtual void v18();
+    virtual void v19();
+    virtual void v20();
+    virtual void v21();
+    virtual void v22();
+    virtual bool v23(unsigned);
+};
+struct C_3e8200_2 {
+    void* m0;
+    void* m8;
+};
+struct C_3e8200_3 {
+    void* m0;
+    void* m8;
+};
+void C_3e8200::f_3e8200() {
+    unsigned t2;
+    C_3e8200_1* x0_1;
+    unsigned char x8_5;
+    C_3e8200_2* x8_6;
+    C_3e8200_3* x8_8;
+    unsigned char x9_5;
+    if (m1551 == 11) {
+        goto L3e8238;
+    }
+n1:;
+    x0_1 = m1460;
+    if (!x0_1->v23(0)) {
+        goto L3e82d0;
+    }
+L3e8238:;
+    if (!sub_03f33f0()) {
+        goto L3e82bc;
+    }
+n3:;
+    x8_5 = m1760;
+    t2 = m1731;
+    x9_5 = ((t2 == 0 ? 3 : 0) == (unsigned)x8_5 ? (t2 == 0 ? 0 : 3) : (t2 != 0 ? -1 : 1) + (unsigned)x8_5);
+    m1760 = x9_5;
+    if ((x9_5 | x8_5) > 3) {
+        goto L3e82bc;
+    }
+n4:;
+    x8_6 = (C_3e8200_2*)((unsigned long)&m1410 + (x8_5 << 4));
+    m1748 = x8_6->m8;
+    m1740 = x8_6->m0;
+    x8_8 = (C_3e8200_3*)((unsigned long)&m1410 + ((unsigned long)x9_5 << 4));
+    m1758 = x8_8->m8;
+    m1750 = x8_8->m0;
+L3e82bc:;
+    mff0.sub_03e59a0(4);
+    return;
+L3e82d0:;
+}
+}
+
 namespace at_3e82e0 {
 struct C_3e82e0 {
     void sub_03f30d0(unsigned, float);
@@ -884,6 +991,7 @@ LOCAL void f_3ea9c0(C_3ea9c0_0* x0) {
 // family 0x03e7f80 _ZN3per9at_3e7f808C_3e7f808f_3e7f80Ev
 // family 0x03e8020 _ZN3per9at_3e80208C_3e80208f_3e8020Ev
 // family 0x03e81b0 _ZN3per9at_3e81b08C_3e81b08f_3e81b0Ev
+// family 0x03e8200 _ZN3per9at_3e82008C_3e82008f_3e8200Ev
 // family 0x03e82e0 _ZN3per9at_3e82e08C_3e82e08f_3e82e0Ev
 // family 0x03ea1d0 _ZN3per9at_3ea1d08C_3ea1d08f_3ea1d0EPNS0_10C_3ea1d0_2E
 // family 0x03ea7d0 _ZN3per9at_3ea7d08C_3ea7d08f_3ea7d0Ev

@@ -1527,6 +1527,34 @@ L102b188:;
 }
 }
 
+namespace at_102b200 {
+struct C_102b200_0 {
+    char _0[0x8];
+    void* m8;
+    Owner* m10;
+};
+void sub_0022240(void*);
+unsigned f_102b200(C_102b200_0* x0, void* x1) {
+    Owner* x0_1;
+    void* x8_1;
+    x0_1 = x0->m10;
+    if (x0_1) {
+        x0_1 = x0_1->lock();
+        if (x0_1) {
+            x8_1 = x0->m8;
+        } else {
+L102b22c:;
+            x8_1 = nullptr;
+        }
+    } else {
+        goto L102b22c;
+    }
+    unsigned result = (x8_1 == x1);
+    sub_0022240(x0_1);
+    return result;
+}
+}
+
 namespace at_102b630 {
 struct C_102b630;
 struct C_102b630_1;
@@ -1755,6 +1783,7 @@ void C_102e4a0::f_102e4a0(C_102e4a0_1* x1) {
 // family 0x102ae40 _ZN3per10at_102ae409f_102ae40EPNS0_11C_102ae40_2Eh
 // family 0x102b050 _ZN3per10at_102b0509C_102b0509f_102b050Ef
 // family 0x102b110 _ZN3per10at_102b1109f_102b110EPNS0_11C_102b110_2E
+// family 0x102b200 _ZN3per10at_102b2009f_102b200EPNS0_11C_102b200_0EPv
 // family 0x102b630 _ZN3per10at_102b6309C_102b6309f_102b630Ev
 // family 0x102d6f0 _ZN3per10at_102d6f09C_102d6f09f_102d6f0EPNS0_11C_102d6f0_4E
 // family 0x102e1d0 _ZN3per10at_102e1d09f_102e1d0EPNS0_11C_102e1d0_0E

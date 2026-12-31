@@ -9436,6 +9436,7 @@ address,size,family,source
 0x025f0e0,76,_ZN6TypeOfIN3per4PropILi5EEEE3getEv,src/families/lib/actor_small.cpp
 0x025f130,396,_ZN3per11ColdDerived5checkEPK8TypeInfo,src/families/actor/kinds.cpp
 0x025f430,140,_ZN3per8at_3c0e07C_3c0e07f_3c0e0EPNS0_9C_3c0e0_2E,src/families/lifted/at_0030000.cpp
+0x025f4c0,176,_ZN3per9at_25f4c08C_25f4c08f_25f4c0Eh,src/families/lifted/at_0250000.cpp
 0x025f570,76,_ZN3per9at_25f5708C_25f5708f_25f570Ev,src/families/lifted/at_0250000.cpp
 0x025f5c0,108,_ZN3per9at_25f5c08C_25f5c08f_25f5c0Ev,src/families/lifted/at_0250000.cpp
 0x025f630,140,_ZN3per9at_25f6308C_25f6308f_25f630Ev,src/families/lifted/at_0250000.cpp
@@ -10617,6 +10618,7 @@ address,size,family,source
 0x0297230,88,_ZNSt3__110__function6__funcIN3per8FuncColdENS_9allocatorIS3_EEFvvEED0Ev,src/families/lib/captures.cpp
 0x0297290,8,_ZN3per8constantILi19EEEiv,src/families/small/access.cpp
 0x02972a0,76,_ZNK3per12TableMachineINS_9MachinistILi19EEELi19EE6nameOfEi,src/families/lib/state_table.cpp
+0x02972f0,2180,_ZN3per9at_2972f08C_2972f08f_2972f0Ev,src/families/lifted/at_0290000.cpp
 0x0297b80,36,_ZN3per9KeptStateILi2EED0Ev,src/families/lib/states.cpp
 0x029e490,48,_ZN8TwoParts5startEv,src/families/lib/states.cpp
 0x029e4c0,468,_ZN3per9at_29e4c08C_29e4c08f_29e4c0Ev,src/families/lifted/at_e020000.cpp
@@ -16768,6 +16770,7 @@ address,size,family,source
 0x03e8020,128,_ZN3per9at_3e80208C_3e80208f_3e8020Ev,src/families/lifted/at_03e0000.cpp
 0x03e8170,56,_ZN3per9at_3e7f408C_3e7f408f_3e7f40Ev,src/families/lifted/at_03e0000.cpp
 0x03e81b0,72,_ZN3per9at_3e81b08C_3e81b08f_3e81b0Ev,src/families/lifted/at_03e0000.cpp
+0x03e8200,220,_ZN3per9at_3e82008C_3e82008f_3e8200Ev,src/families/lifted/at_03e0000.cpp
 0x03e82e0,88,_ZN3per9at_3e82e08C_3e82e08f_3e82e0Ev,src/families/lifted/at_03e0000.cpp
 0x03e83e0,812,_ZN3per11createChildEP4NodeRK4NameRKNSt3__110shared_ptrI6ObjectEERK4ArgARK4ArgB,src/families/actor/child.cpp
 0x03e8710,1288,_ZN3per12HiploopHover9makeClipsEv,src/families/mid/named_clips.cpp
@@ -20724,6 +20727,7 @@ address,size,family,source
 0x04b2de0,88,_ZNSt3__110__function6__funcIN3per8FuncColdENS_9allocatorIS3_EEFvvEED0Ev,src/families/lib/captures.cpp
 0x04b2e40,8,_ZN3per8constantILi14EEEiv,src/families/small/access.cpp
 0x04b2e50,76,_ZNK3per12TableMachineINS_9MachinistILi14EEELi14EE6nameOfEi,src/families/lib/state_table.cpp
+0x04b2ea0,2448,_ZN3per9at_4b2ea08C_4b2ea08f_4b2ea0Ev,src/families/lifted/at_04b0000.cpp
 0x04b3830,36,_ZN3per9KeptStateILi2EED0Ev,src/families/lib/states.cpp
 0x04b8a10,48,_ZN3per9at_4b8a108C_4b8a108f_4b8a10Ev,src/families/lifted/at_04b0000.cpp
 0x04b8a40,76,_ZN3per9at_4b8a408C_4b8a408f_4b8a40Ev,src/families/lifted/at_04b0000.cpp
@@ -32713,6 +32717,7 @@ address,size,family,source
 0x072d6b0,88,_ZNSt3__110__function6__funcIN3per8FuncColdENS_9allocatorIS3_EEFvvEED0Ev,src/families/lib/captures.cpp
 0x072d710,8,_ZN3per8constantILi14EEEiv,src/families/small/access.cpp
 0x072d720,76,_ZNK3per12TableMachineINS_9MachinistILi14EEELi14EE6nameOfEi,src/families/lib/state_table.cpp
+0x072d770,2248,_ZN3per9at_72d7708C_72d7708f_72d770Ev,src/families/lifted/at_0720000.cpp
 0x072e040,36,_ZN3per9KeptStateILi2EED0Ev,src/families/lib/states.cpp
 0x0730700,68,_ZN3per9at_7307008C_7307008f_730700Ev,src/families/lifted/at_0730000.cpp
 0x0731020,228,_ZNK4KindIN3per8PurebredILi2EEENS0_5BreedILi2EEEE8isKindOfERK4Type,src/families/lib/actor_small.cpp
@@ -35099,6 +35104,7 @@ address,size,family,source
 0x07c33e0,84,_ZN3per9at_7c33e08C_7c33e08f_7c33e0Ev,src/families/lifted/at_07c0000.cpp
 0x07c3440,380,_ZN3per12TableMachineINS_5IdlerILi4EEELi4EE6changeEh,src/families/actor/state_changes.cpp
 0x07c35c0,444,_ZN3per9at_7c35c08C_7c35c08f_7c35c0EPNS0_10C_7c35c0_1Ef,src/families/lifted/at_07c0000.cpp
+0x07c3780,100,_ZN3per9at_7c37808C_7c37808f_7c3780Ev,src/families/lifted/at_07c0000.cpp
 0x07c3840,72,_ZN3per9at_3e6d808C_3e6d808f_3e6d80Ev,src/families/lifted/at_03e0000.cpp
 0x07c3890,128,_ZN3per12TableMachineINS_9MachinistILi4EEELi4EE3runEv,src/families/lib/state_table.cpp
 0x07c4130,48,_ZN3per9at_7c41308C_7c41308f_7c4130Ev,src/families/lifted/at_07c0000.cpp
@@ -37482,6 +37488,7 @@ address,size,family,source
 0x082a1e0,116,_ZN3per9D2_82a1e0D1Ev,src/families/dtor/plain_2.cpp
 0x082a260,36,_ZN3per9KeptStateILi2EED0Ev,src/families/lib/states.cpp
 0x082a290,172,_ZN3per9at_82a2908C_82a2908f_82a290Ev,src/families/lifted/at_0820000.cpp
+0x082ae90,296,_ZN3per9at_82ae908f_82ae90EPNS0_10C_82ae90_0EPNS0_10C_82ae90_1EPNS0_10C_82ae90_2E,src/families/lifted/at_0820000.cpp
 0x082afc0,176,_ZN3per9at_82afc08C_82afc08f_82afc0Ev,src/families/lifted/at_0820000.cpp
 0x082b070,176,_ZN3per9at_82b0708C_82b0708f_82b070Ev,src/families/lifted/at_0820000.cpp
 0x082b120,8,_ZN3per4partILi48EEEPvS1_,src/families/small/access.cpp
@@ -38307,6 +38314,7 @@ address,size,family,source
 0x0888230,96,_ZNKSt3__110__function6__funcIN3per9SharedOutENS_9allocatorIS3_EEFvvEE7__cloneEPNS0_6__baseIS6_EE,src/families/lib/captures.cpp
 0x0888290,156,_ZN3per9D1_888290D1Ev,src/families/dtor/plain_2.cpp
 0x0888330,156,_ZNSt3__110__function6__funcIN3per11K1bc5018_10ENS_9allocatorIS3_EEFvvEE18destroy_deallocateEv,src/families/calls/calls_2.cpp
+0x08883d0,64,_ZN3per9at_8883d08C_8883d08f_8883d0EPNS0_10C_8883d0_3E,src/families/lifted/at_0880000.cpp
 0x0888410,1592,_Z11createAppleRKNSt3__110shared_ptrI5WorldEEPKN3per5ParamE,src/families/mid/items_field.cpp
 0x0888a50,172,_ZN3per9D2_888a50D1Ev,src/families/dtor/plain_2.cpp
 0x0888b00,180,_ZN3per9D2_888b00D0Ev,src/families/dtor/deleting_1.cpp
@@ -39950,6 +39958,7 @@ address,size,family,source
 0x0920c80,68,_ZN3per9at_920c808f_920c80Ev,src/families/lifted/at_0920000.cpp
 0x0920d60,244,_ZN3per9at_920d608f_920d60Ev,src/families/lifted/at_0920000.cpp
 0x0920e60,128,_ZN3per9at_920e608f_920e60Ev,src/families/lifted/at_0920000.cpp
+0x0920ee0,136,_ZN3per9at_920ee08f_920ee0Ev,src/families/lifted/at_0920000.cpp
 0x0921160,212,_ZN3per9at_9211608f_921160EPv,src/families/lifted/at_0920000.cpp
 0x0921240,216,_ZN3per9at_9212408f_921240EPNS0_10C_921240_3E,src/families/lifted/at_0920000.cpp
 0x0921320,4,_ZN3per7forwardEv,src/families/small/access.cpp
@@ -43670,6 +43679,7 @@ address,size,family,source
 0x0a211a0,92,_ZN3per9D2_fd38f0D1Ev,src/families/dtor/plain_4.cpp
 0x0a21200,12,_ZN3per8at_302207C_302207f_30220EPvPNS0_9C_30220_1E,src/families/lifted/at_0030000.cpp
 0x0a21210,200,_ZN3per9at_a212108C_a212108f_a21210EPNS0_10C_a21210_2Eb,src/families/lifted/at_0a20000.cpp
+0x0a212e0,288,_ZN3per9at_a212e08f_a212e0EPvbDv4_f,src/families/lifted/at_0a20000.cpp
 0x0a21400,100,_ZNSt3__110__function6__funcIN3per6SharedENS_9allocatorIS3_EEFvvEED2Ev,src/families/lib/captures.cpp
 0x0a21470,104,_ZNSt3__110__function6__funcIN3per6SharedENS_9allocatorIS3_EEFvvEED0Ev,src/families/lib/captures.cpp
 0x0a214e0,88,_ZNKSt3__110__function6__funcIN3per6SharedENS_9allocatorIS3_EEFvvEE7__cloneEv,src/families/lib/captures.cpp
@@ -64702,6 +64712,7 @@ address,size,family,source
 0x102b1b0,8,_ZN3per3getIhLi96EEET_Pv,src/families/small/access.cpp
 0x102b1c0,36,_ZN3per9at_fe71208f_fe7120EPNS0_10C_fe7120_0E,src/families/lifted/at_0fe0000.cpp
 0x102b1f0,8,_ZN3per3getIPvLi40EEET_S1_,src/families/small/access.cpp
+0x102b200,76,_ZN3per10at_102b2009f_102b200EPNS0_11C_102b200_0EPv,src/families/lifted/at_1020000.cpp
 0x102b630,128,_ZN3per10at_102b6309C_102b6309f_102b630Ev,src/families/lifted/at_1020000.cpp
 0x102b840,292,_ZNSt3__112__hash_tableINS_17__hash_value_typeImPN3per4ItemEEENS_22__unordered_map_hasherImS5_NS_4hashImEELb1EEENS_21__unordered_map_equalImS5_NS_8equal_toImEELb1EEENS_9allocatorIS5_EEE6removeENS_21__hash_const_iteratorIPNS_11__hash_nodeIS5_PvEEEE,src/families/lib/containers.cpp
 0x102ce00,4,_ZN3per7forwardEv,src/families/small/access.cpp
@@ -68492,6 +68503,8 @@ address,size,family,source
 0x1343820,8,_ZN3per11forwardPartILin16EEEvPv,src/families/small/access.cpp
 0x1343950,4,_ZN3per7forwardEv,src/families/small/access.cpp
 0x1343a80,4,_ZN3per7forwardEv,src/families/small/access.cpp
+0x1345730,264,_ZN3per10at_13457309C_13457309f_1345730EPvPNS0_11C_1345730_7EPNS0_11C_1345730_8ES2_S2_,src/families/lifted/at_1340000.cpp
+0x1345840,264,_ZN3per10at_13457309C_13457309f_1345730EPvPNS0_11C_1345730_7EPNS0_11C_1345730_8ES2_S2_,src/families/lifted/at_1340000.cpp
 0x1345950,8,_ZN3per8constantILi0EEEiv,src/families/small/access.cpp
 0x134a6a0,236,_ZN3per10at_134a7909C_134a7909f_134a790EPvS2_S2_S2_S2_,src/families/lifted/at_1340000.cpp
 0x134a790,236,_ZN3per10at_134a7909C_134a7909f_134a790EPvS2_S2_S2_S2_,src/families/lifted/at_1340000.cpp

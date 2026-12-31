@@ -104,6 +104,283 @@ void C_4b0bb0::f_4b0bb0() {
 }
 }
 
+namespace at_4b2ea0 {
+struct C_4b2ea0_5;
+struct C_4b2ea0_3;
+struct C_4b2ea0;
+struct C_4b2ea0_1;
+struct C_4b2ea0_2;
+struct C_4b2ea0_4;
+struct C_4b2ea0_5 {
+    void sub_04b0bb0();
+};
+struct C_4b2ea0_3 {
+};
+struct C_4b2ea0 {
+    void sub_04afa60();
+    void f_4b2ea0();
+    void* m0;
+    char _8[0xff0];
+    Owner* mff8;
+    char _1000[0x8];
+    Owner* m1008;
+    char _1010[0x8];
+    Owner* m1018;
+    char _1020[0x8];
+    Owner* m1028;
+    char _1030[0x8];
+    Owner* m1038;
+    char _1040[0x8];
+    Owner* m1048;
+    char _1050[0x8];
+    Owner* m1058;
+    char _1060[0x8];
+    Owner* m1068;
+    char _1070[0x8];
+    Owner* m1078;
+    char _1080[0x8];
+    Owner* m1088;
+    char _1090[0x8];
+    Owner* m1098;
+    char _10a0[0x8];
+    Owner* m10a8;
+    char _10b0[0x8];
+    Owner* m10b8;
+    char _10c0[0x8];
+    Owner* m10c8;
+    char _10d0[0x8];
+    Owner* m10d8;
+    char _10e0[0x8];
+    Owner* m10e8;
+    char _10f0[0x8];
+    Owner* m10f8;
+    char _1100[0x8];
+    Owner* m1108;
+    char _1110[0x8];
+    Owner* m1118;
+    char _1120[0x8];
+    Owner* m1128;
+    char _1130[0x8];
+    Owner* m1138;
+    char _1140[0x8];
+    Owner* m1148;
+    char _1150[0x8];
+    Owner* m1158;
+    char _1160[0x8];
+    C_4b2ea0_2* m1168;
+    char _1170[0x8];
+    Owner* m1178;
+    char _1180[0x8];
+    Owner* m1188;
+    char _1190[0x8];
+    Owner* m1198;
+    char _11a0[0x8];
+    Owner* m11a8;
+    char _11b0[0x8];
+    Owner* m11b8;
+    char _11c0[0x8];
+    Owner* m11c8;
+    char _11d0[0x8];
+    Owner* m11d8;
+    char _11e0[0x8];
+    Owner* m11e8;
+    char _11f0[0x8];
+    Owner* m11f8;
+    char _1200[0x8];
+    Owner* m1208;
+    char _1210[0x8];
+    Owner* m1218;
+    char _1220[0x8];
+    Owner* m1228;
+    void* m1230;
+    char _1238[0x8];
+    C_4b2ea0_3 m1240;
+    char _1241[0x1f];
+    C_4b2ea0_1* m1260;
+    char _1268[0x410];
+    Owner* m1678;
+    char _1680[0xa0];
+    C_4b2ea0_4* m1720;
+    C_4b2ea0_5 m1728;
+};
+struct C_4b2ea0_1 {
+    virtual void v0();
+    virtual void v1();
+    virtual void v2();
+    virtual void v3();
+    virtual void v4();
+    virtual void v5();
+};
+struct C_4b2ea0_2 {
+    void sub_04afa00();
+};
+struct C_4b2ea0_4 {
+    void sub_04b1140();
+};
+extern char data_1b52ef0;
+extern char data_1b8ea08;
+void C_4b2ea0::f_4b2ea0() {
+    m0 = &data_1b8ea08;
+    m1728.sub_04b0bb0();
+    m1720->sub_04b1140();
+    Owner* x20_1 = m1678;
+    if (x20_1) {
+        x20_1->__release_shared();
+    }
+    C_4b2ea0_1* x0_3 = m1260;
+    m1230 = &data_1b52ef0;
+    if ((void*)&m1240 != (void*)x0_3) {
+        if (x0_3) {
+            x0_3->v5();
+        }
+    } else {
+        x0_3->v4();
+    }
+    Owner* x20_2 = m1228;
+    if (x20_2) {
+        x20_2->__release_shared();
+    }
+    Owner* x20_3 = m1218;
+    if (x20_3) {
+        x20_3->__release_shared();
+    }
+    Owner* x20_4 = m1208;
+    if (x20_4) {
+        x20_4->__release_shared();
+    }
+    Owner* x20_5 = m11f8;
+    if (x20_5) {
+        x20_5->__release_shared();
+    }
+    Owner* x20_6 = m11e8;
+    if (x20_6) {
+        x20_6->__release_shared();
+    }
+    Owner* x20_7 = m11d8;
+    if (x20_7) {
+        x20_7->__release_shared();
+    }
+    Owner* x20_8 = m11c8;
+    if (x20_8) {
+        x20_8->__release_shared();
+    }
+    Owner* x20_9 = m11b8;
+    if (x20_9) {
+        x20_9->__release_shared();
+    }
+    Owner* x20_10 = m11a8;
+    if (x20_10) {
+        x20_10->__release_shared();
+    }
+    Owner* x20_11 = m1198;
+    if (x20_11) {
+        x20_11->__release_shared();
+    }
+    Owner* x20_12 = m1188;
+    if (x20_12) {
+        x20_12->__release_shared();
+    }
+    Owner* x20_13 = m1178;
+    if (x20_13) {
+        x20_13->__release_shared();
+    }
+    m1168->sub_04afa00();
+    Owner* x20_14 = m1158;
+    if (x20_14) {
+        x20_14->__release_shared();
+    }
+    Owner* x20_15 = m1148;
+    if (x20_15) {
+        x20_15->__release_shared();
+    }
+    Owner* x20_16 = m1138;
+    if (x20_16) {
+        x20_16->__release_shared();
+    }
+    Owner* x20_17 = m1128;
+    if (x20_17) {
+        x20_17->__release_shared();
+    }
+    Owner* x20_18 = m1118;
+    if (x20_18) {
+        x20_18->__release_shared();
+    }
+    Owner* x20_19 = m1108;
+    if (x20_19) {
+        x20_19->__release_shared();
+    }
+    Owner* x20_20 = m10f8;
+    if (x20_20) {
+        x20_20->__release_shared();
+    }
+    Owner* x20_21 = m10e8;
+    if (x20_21) {
+        x20_21->__release_shared();
+    }
+    Owner* x20_22 = m10d8;
+    if (x20_22) {
+        x20_22->__release_shared();
+    }
+    Owner* x20_23 = m10c8;
+    if (x20_23) {
+        x20_23->__release_shared();
+    }
+    Owner* x20_24 = m10b8;
+    if (x20_24) {
+        x20_24->__release_shared();
+    }
+    Owner* x20_25 = m10a8;
+    if (x20_25) {
+        x20_25->__release_shared();
+    }
+    Owner* x20_26 = m1098;
+    if (x20_26) {
+        x20_26->__release_shared();
+    }
+    Owner* x20_27 = m1088;
+    if (x20_27) {
+        x20_27->__release_shared();
+    }
+    Owner* x20_28 = m1078;
+    if (x20_28) {
+        x20_28->__release_shared();
+    }
+    Owner* x20_29 = m1068;
+    if (x20_29) {
+        x20_29->__release_shared();
+    }
+    Owner* x20_30 = m1058;
+    if (x20_30) {
+        x20_30->__release_shared();
+    }
+    Owner* x20_31 = m1048;
+    if (x20_31) {
+        x20_31->__release_shared();
+    }
+    Owner* x20_32 = m1038;
+    if (x20_32) {
+        x20_32->__release_shared();
+    }
+    Owner* x20_33 = m1028;
+    if (x20_33) {
+        x20_33->__release_shared();
+    }
+    Owner* x20_34 = m1018;
+    if (x20_34) {
+        x20_34->__release_shared();
+    }
+    Owner* x20_35 = m1008;
+    if (x20_35) {
+        x20_35->__release_shared();
+    }
+    Owner* x20_36 = mff8;
+    if (x20_36) {
+        x20_36->__release_shared();
+    }
+    sub_04afa60();
+}
+}
+
 namespace at_4b8a10 {
 struct C_4b8a10_1;
 struct C_4b8a10;
@@ -1830,6 +2107,7 @@ void C_4bf2e0::f_4bf2e0() {
 
 }
 // family 0x04b0bb0 _ZN3per9at_4b0bb08C_4b0bb08f_4b0bb0Ev
+// family 0x04b2ea0 _ZN3per9at_4b2ea08C_4b2ea08f_4b2ea0Ev
 // family 0x04b8a10 _ZN3per9at_4b8a108C_4b8a108f_4b8a10Ev
 // family 0x04b8a40 _ZN3per9at_4b8a408C_4b8a408f_4b8a40Ev
 // family 0x04ba9e0 _ZN3per9at_4ba9e08C_4ba9e08f_4ba9e0Ev

@@ -627,6 +627,419 @@ void C_72bd90::f_72bd90(C_72bd90_5* x1) {
 }
 }
 
+namespace at_72d770 {
+struct C_72d770_12;
+struct C_72d770_2;
+struct C_72d770_3;
+struct C_72d770_4;
+struct C_72d770_5;
+struct C_72d770_6;
+struct C_72d770_7;
+struct C_72d770_8;
+struct C_72d770_11;
+struct C_72d770_13;
+struct C_72d770_10;
+struct C_72d770;
+struct C_72d770_1;
+struct C_72d770_9;
+struct C_72d770_12 {
+    void sub_0748ac0();
+};
+struct C_72d770_2 {
+    char _0[0x8];
+    Owner* m8;
+};
+struct C_72d770_3 {
+    virtual void v0();
+    virtual void v1();
+    virtual void v2();
+    virtual void v3();
+    virtual void v4();
+    virtual void v5();
+};
+struct C_72d770_4 {
+    virtual void v0();
+    virtual void v1();
+    virtual void v2();
+    virtual void v3();
+    virtual void v4();
+    virtual void v5();
+};
+struct C_72d770_5 {
+    virtual void v0();
+    virtual void v1();
+    virtual void v2();
+    virtual void v3();
+    virtual void v4();
+    virtual void v5();
+};
+struct C_72d770_6 {
+    virtual void v0();
+    virtual void v1();
+    virtual void v2();
+    virtual void v3();
+    virtual void v4();
+    virtual void v5();
+};
+struct C_72d770_7 {
+    virtual void v0();
+    virtual void v1();
+    virtual void v2();
+    virtual void v3();
+    virtual void v4();
+    virtual void v5();
+};
+struct C_72d770_8 {
+    virtual void v0();
+    virtual void v1();
+    virtual void v2();
+    virtual void v3();
+    virtual void v4();
+    virtual void v5();
+};
+struct C_72d770_11 {
+    void sub_0729fb0();
+};
+struct C_72d770_13 {
+};
+struct C_72d770_10 {
+};
+struct C_72d770 {
+    void sub_072a010();
+    void f_72d770();
+    void* m0;
+    char _8[0xfe8];
+    void* mff0;
+    char _ff8[0x8];
+    C_72d770_10 m1000;
+    char _1001[0x1f];
+    C_72d770_9* m1020;
+    char _1028[0x360];
+    Owner* m1388;
+    C_72d770_11 m1390;
+    char _1391[0x5f];
+    void* m13f0;
+    char _13f8[0x28];
+    C_72d770_8 m1420;
+    char _1428[0x18];
+    C_72d770_8* m1440;
+    char _1448[0x18];
+    void* m1460;
+    char _1468[0x28];
+    C_72d770_7 m1490;
+    char _1498[0x18];
+    C_72d770_7* m14b0;
+    char _14b8[0x18];
+    void* m14d0;
+    char _14d8[0x28];
+    C_72d770_6 m1500;
+    char _1508[0x18];
+    C_72d770_6* m1520;
+    char _1528[0x38];
+    void* m1560;
+    char _1568[0x28];
+    C_72d770_5 m1590;
+    char _1598[0x18];
+    C_72d770_5* m15b0;
+    char _15b8[0x88];
+    void* m1640;
+    void* m1648;
+    char _1650[0x10];
+    void* m1660;
+    char _1668[0x28];
+    C_72d770_4 m1690;
+    char _1698[0x18];
+    C_72d770_4* m16b0;
+    char _16b8[0x18];
+    void* m16d0;
+    char _16d8[0x28];
+    C_72d770_3 m1700;
+    char _1708[0x18];
+    C_72d770_3* m1720;
+    char _1728[0x28];
+    Owner* m1750;
+    char _1758[0x8];
+    Owner* m1760;
+    char _1768[0x8];
+    Owner* m1770;
+    char _1778[0x8];
+    Owner* m1780;
+    char _1788[0x8];
+    Owner* m1790;
+    char _1798[0x8];
+    Owner* m17a0;
+    C_72d770_2 m17a8;
+    char _17b8[0x188];
+    Owner* m1940;
+    char _1948[0x8];
+    Owner* m1950;
+    char _1958[0x8];
+    Owner* m1960;
+    char _1968[0x8];
+    Owner* m1970;
+    char _1978[0x8];
+    Owner* m1980;
+    char _1988[0x8];
+    Owner* m1990;
+    char _1998[0x8];
+    Owner* m19a0;
+    char _19a8[0x8];
+    Owner* m19b0;
+    char _19b8[0x8];
+    Owner* m19c0;
+    char _19c8[0x8];
+    Owner* m19d0;
+    char _19d8[0x8];
+    Owner* m19e0;
+    char _19e8[0x8];
+    Owner* m19f0;
+    char _19f8[0x8];
+    Owner* m1a00;
+    char _1a08[0x8];
+    Owner* m1a10;
+    char _1a18[0x8];
+    Owner* m1a20;
+    char _1a28[0x8];
+    Owner* m1a30;
+    char _1a38[0x8];
+    Owner* m1a40;
+    char _1a48[0x8];
+    Owner* m1a50;
+    char _1a58[0x30];
+    C_72d770_12 m1a88;
+    char _1a89[0x17];
+    void* m1aa0;
+    char _1aa8[0x48];
+    C_72d770_13 m1af0;
+    char _1af1[0x1f];
+    C_72d770_1* m1b10;
+    char _1b18[0x70];
+    Owner* m1b88;
+};
+struct C_72d770_1 {
+    virtual void v0();
+    virtual void v1();
+    virtual void v2();
+    virtual void v3();
+    virtual void v4();
+    virtual void v5();
+};
+struct C_72d770_9 {
+    virtual void v0();
+    virtual void v1();
+    virtual void v2();
+    virtual void v3();
+    virtual void v4();
+    virtual void v5();
+};
+extern char data_1b52ef0;
+extern char data_1b94ab0;
+extern char data_1bb3220;
+extern char data_1bb36b0;
+void C_72d770::f_72d770() {
+    Owner* x20_1 = m1b88;
+    m0 = &data_1bb3220;
+    if (x20_1) {
+        x20_1->__release_shared();
+    }
+    C_72d770_1* x0_1 = m1b10;
+    m1aa0 = &data_1bb36b0;
+    if ((void*)&m1af0 == (void*)x0_1) {
+        x0_1->v4();
+    } else {
+        if (x0_1) {
+            x0_1->v5();
+        }
+    }
+    m1a88.sub_0748ac0();
+    Owner* x0_3 = m1a50;
+    if (x0_3) {
+        x0_3->__release_weak();
+    }
+    Owner* x20_2 = m1a40;
+    if (x20_2) {
+        x20_2->__release_shared();
+    }
+    Owner* x20_3 = m1a30;
+    if (x20_3) {
+        x20_3->__release_shared();
+    }
+    Owner* x20_4 = m1a20;
+    if (x20_4) {
+        x20_4->__release_shared();
+    }
+    Owner* x20_5 = m1a10;
+    if (x20_5) {
+        x20_5->__release_shared();
+    }
+    Owner* x20_6 = m1a00;
+    if (x20_6) {
+        x20_6->__release_shared();
+    }
+    Owner* x20_7 = m19f0;
+    if (x20_7) {
+        x20_7->__release_shared();
+    }
+    Owner* x20_8 = m19e0;
+    if (x20_8) {
+        x20_8->__release_shared();
+    }
+    Owner* x20_9 = m19d0;
+    if (x20_9) {
+        x20_9->__release_shared();
+    }
+    Owner* x20_10 = m19c0;
+    if (x20_10) {
+        x20_10->__release_shared();
+    }
+    Owner* x20_11 = m19b0;
+    if (x20_11) {
+        x20_11->__release_shared();
+    }
+    Owner* x20_12 = m19a0;
+    if (x20_12) {
+        x20_12->__release_shared();
+    }
+    Owner* x20_13 = m1990;
+    if (x20_13) {
+        x20_13->__release_shared();
+    }
+    Owner* x20_14 = m1980;
+    if (x20_14) {
+        x20_14->__release_shared();
+    }
+    Owner* x20_15 = m1970;
+    if (x20_15) {
+        x20_15->__release_shared();
+    }
+    Owner* x20_16 = m1960;
+    if (x20_16) {
+        x20_16->__release_shared();
+    }
+    Owner* x20_17 = m1950;
+    if (x20_17) {
+        x20_17->__release_shared();
+    }
+    Owner* x20_18 = m1940;
+    if (x20_18) {
+        x20_18->__release_shared();
+    }
+    C_72d770_2* x21_1 = &m17a8;
+    C_72d770_2* x22_1 = &(*(C_72d770_2*)((char*)this + 6456));
+    do {
+        Owner* x20_19 = x22_1[-1].m8;
+        x22_1 = x22_1 - 1;
+        if (x20_19) {
+            x20_19->__release_shared();
+        }
+    } while (x22_1 != x21_1);
+    Owner* x20_20 = m17a0;
+    if (x20_20) {
+        x20_20->__release_shared();
+    }
+    Owner* x20_21 = m1790;
+    if (x20_21) {
+        x20_21->__release_shared();
+    }
+    Owner* x20_22 = m1780;
+    if (x20_22) {
+        x20_22->__release_shared();
+    }
+    Owner* x20_23 = m1770;
+    if (x20_23) {
+        x20_23->__release_shared();
+    }
+    Owner* x20_24 = m1760;
+    if (x20_24) {
+        x20_24->__release_shared();
+    }
+    Owner* x20_25 = m1750;
+    if (x20_25) {
+        x20_25->__release_shared();
+    }
+    C_72d770_3* x0_6 = m1720;
+    C_72d770_3* x8_20 = &m1700;
+    m16d0 = &data_1b94ab0;
+    if (x8_20 == x0_6) {
+        x0_6->v4();
+    } else {
+        if (x0_6) {
+            x0_6->v5();
+        }
+    }
+    C_72d770_4* x0_7 = m16b0;
+    C_72d770_4* x8_24 = &m1690;
+    m1660 = &data_1b94ab0;
+    if (x8_24 == x0_7) {
+        x0_7->v4();
+    } else {
+        if (x0_7) {
+            x0_7->v5();
+        }
+    }
+    void* x0_8 = m1640;
+    if (x0_8) {
+        m1648 = x0_8;
+        ::operator delete(x0_8);
+    }
+    C_72d770_5* x0_9 = m15b0;
+    C_72d770_5* x8_28 = &m1590;
+    m1560 = &data_1b94ab0;
+    if (x8_28 == x0_9) {
+        x0_9->v4();
+    } else {
+        if (x0_9) {
+            x0_9->v5();
+        }
+    }
+    C_72d770_6* x0_10 = m1520;
+    C_72d770_6* x8_32 = &m1500;
+    m14d0 = &data_1b94ab0;
+    if (x8_32 == x0_10) {
+        x0_10->v4();
+    } else {
+        if (x0_10) {
+            x0_10->v5();
+        }
+    }
+    C_72d770_7* x0_11 = m14b0;
+    C_72d770_7* x8_36 = &m1490;
+    m1460 = &data_1b94ab0;
+    if (x8_36 == x0_11) {
+        x0_11->v4();
+    } else {
+        if (x0_11) {
+            x0_11->v5();
+        }
+    }
+    C_72d770_8* x0_12 = m1440;
+    C_72d770_8* x8_40 = &m1420;
+    m13f0 = &data_1b94ab0;
+    if (x8_40 == x0_12) {
+        x0_12->v4();
+    } else {
+        if (x0_12) {
+            x0_12->v5();
+        }
+    }
+    m1390.sub_0729fb0();
+    Owner* x20_28 = m1388;
+    if (x20_28) {
+        x20_28->__release_shared();
+    }
+    C_72d770_9* x0_14p = m1020;
+    mff0 = &data_1b52ef0;
+    if ((void*)&m1000 != (void*)x0_14p) {
+        if (x0_14p) {
+            x0_14p->v5();
+        }
+    } else {
+        x0_14p->v4();
+    }
+    sub_072a010();
+}
+}
+
 }
 // family 0x0723a10 _ZN3per9at_723a108C_723a108f_723a10Ev
 // family 0x0725080 _ZN3per9at_7250808C_7250808f_725080Ev
@@ -638,3 +1051,4 @@ void C_72bd90::f_72bd90(C_72bd90_5* x1) {
 // family 0x072b230 _ZN3per9at_72b2308C_72b2308f_72b230Ef
 // family 0x072b7e0 _ZN3per9at_72b7e08C_72b7e08f_72b7e0EPNS0_10C_72b7e0_2E
 // family 0x072bd90 _ZN3per9at_72bd908C_72bd908f_72bd90EPNS0_10C_72bd90_5E
+// family 0x072d770 _ZN3per9at_72d7708C_72d7708f_72d770Ev

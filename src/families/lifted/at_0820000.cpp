@@ -1485,6 +1485,94 @@ void C_82a290::f_82a290() {
 }
 }
 
+namespace at_82ae90 {
+struct C_82ae90_3;
+struct C_82ae90_0;
+struct C_82ae90_1;
+struct C_82ae90_2;
+struct C_82ae90_3 {
+};
+struct C_82ae90_0 {
+    void* m0;
+    void* m8;
+    Owner* m10;
+    void* m18;
+    Owner* m20;
+    void* m28;
+    void* m30;
+    void* m38;
+    void* m40;
+    void* m48;
+    void* m50;
+    unsigned long m58;
+    C_82ae90_3 m60;
+    char _61[0x1f];
+    unsigned char m80;
+};
+struct C_82ae90_1 {
+    void* m0;
+    void* m8;
+    void* m10;
+    void* m18;
+};
+struct C_82ae90_2 {
+    void* m0;
+    Owner* m8;
+};
+void sub_00b0b60(void*) noexcept;
+void lib__ZNSt3__115recursive_mutexC1Ev(void*) __asm__("_ZNSt3__115recursive_mutexC1Ev");
+extern char data_1b59608;
+extern char data_1b59650;
+extern char data_1b59698;
+extern char data_1b596b0;
+void f_82ae90(C_82ae90_0* x0, C_82ae90_1* x1, C_82ae90_2* x2) {
+    void* x8_1;
+    void* x8_3;
+    Owner* x8_6;
+    x0->m8 = nullptr;
+    x0->m10 = nullptr;
+    x8_1 = x1->m8;
+    x0->m0 = x8_1;
+    *(void**)((char*)x0 + *(unsigned long*)((char*)x8_1 - 48)) = x1->m10;
+    x8_3 = x1->m0;
+    x0->m0 = x8_3;
+    *(void**)((char*)x0 + *(unsigned long*)((char*)x8_3 - 48)) = x1->m18;
+    x0->m18 = x2->m0;
+    x8_6 = x2->m8;
+    x0->m20 = x8_6;
+    if (x8_6) {
+        x8_6->__add_shared();
+    }
+    x0->m28 = &data_1b59608;
+    x0->m30 = &data_1b59698;
+    x0->m38 = &x0->m28;
+    x0->m48 = nullptr;
+    x0->m50 = nullptr;
+    x0->m40 = &x0->m48;
+    x0->m58 = 0x100000001ul;
+    auto cw_ = [&]() INLINE {
+        sub_00b0b60(x0->m48);
+        x0->m30 = &data_1b59698;
+        x0->m28 = &data_1b59650;
+        x0->m38 = nullptr;
+        Owner* x21_3e = x0->m20;
+        if (x21_3e) {
+            x21_3e->__release_shared();
+        }
+        Owner* x0_6e = x0->m10;
+        if (x0_6e) {
+            x0_6e->__release_weak();
+        }
+    };
+    Guard<decltype(cw_)> cw{cw_, false};
+    cw.on = true;
+    lib__ZNSt3__115recursive_mutexC1Ev(&x0->m60);
+    cw.on = false;
+    x0->m28 = &data_1b596b0;
+    x0->m80 = 0;
+}
+}
+
 namespace at_82afc0 {
 struct C_82afc0;
 struct C_82afc0_1;
@@ -2274,6 +2362,7 @@ C_82f960_0 f_82f960() {
 // family 0x0829bb0 _ZN3per9at_829bb08C_829bb08f_829bb0EPNS0_10C_829bb0_1EPNS0_10C_829bb0_2E
 // family 0x0829df0 _ZN3per9at_829df08C_829df08f_829df0Ej
 // family 0x082a290 _ZN3per9at_82a2908C_82a2908f_82a290Ev
+// family 0x082ae90 _ZN3per9at_82ae908f_82ae90EPNS0_10C_82ae90_0EPNS0_10C_82ae90_1EPNS0_10C_82ae90_2E
 // family 0x082afc0 _ZN3per9at_82afc08C_82afc08f_82afc0Ev
 // family 0x082b070 _ZN3per9at_82b0708C_82b0708f_82b070Ev
 // family 0x082ba10 _ZN3per9at_82ba108f_82ba10Ev

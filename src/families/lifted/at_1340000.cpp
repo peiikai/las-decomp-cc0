@@ -96,6 +96,97 @@ C_13424c0_1 C_13424c0::f_13424c0() {
 }
 }
 
+namespace at_1345730 {
+struct C_1345730;
+struct C_1345730_1;
+struct C_1345730_2;
+struct C_1345730_3;
+struct C_1345730_4;
+struct C_1345730_5;
+struct C_1345730_6;
+struct C_1345730_7;
+struct C_1345730_8;
+struct C_1345730 {
+    bool sub_134a880(void*, unsigned, void*);
+    bool f_1345730(void* x1, C_1345730_7* x2, C_1345730_8* x3, void* x4, void* x5);
+};
+struct C_1345730_1 {
+    bool sub_12cde30(void*, void*, void*, void*, void*, void*, void*);
+    void sub_133cab0(void*);
+    unsigned m0;
+    char _4[0x4c];
+};
+struct C_1345730_2 {
+    void sub_133cab0(void*);
+    unsigned m0;
+    char _4[0x4c];
+};
+struct C_1345730_3 {
+    void* m0;
+    unsigned m8;
+    char _c[0x4];
+};
+struct C_1345730_4 {
+    unsigned m0;
+    unsigned m4;
+    char _8[0xff8];
+    unsigned m1000;
+    char _1004[0xc];
+};
+struct C_1345730_5 {
+    void* m0;
+    unsigned long m8;
+    void* m10;
+    unsigned m18;
+    char _1c[0x4];
+};
+struct C_1345730_6 {
+    void* m0;
+    float m8;
+    char _c[0x4];
+};
+struct C_1345730_7 {
+    char _0[0x4];
+    unsigned m4;
+};
+struct C_1345730_8 {
+    char _0[0x10];
+    void* m10;
+    unsigned m18;
+};
+bool C_1345730::f_1345730(void* x1, C_1345730_7* x2, C_1345730_8* x3, void* x4, void* x5) {
+    C_1345730_1 fr10a0;
+    C_1345730_2 fr1050;
+    C_1345730_3 fr1040;
+    C_1345730_4 fr30;
+    C_1345730_5 fr10;
+    C_1345730_6 fr0;
+    unsigned x8_1 = x2->m4;
+    void* x23_1 = x3->m10;
+    unsigned x24_1 = x3->m18;
+    fr10a0.m0 = 0xffffffff;
+    fr30.m0 = 0;
+    fr30.m4 = x8_1;
+    fr10a0.sub_133cab0(&fr30);
+    fr1050.m0 = 0xffffffff;
+    fr1050.sub_133cab0(x4);
+    fr10.m0 = nullptr;
+    fr10.m8 = 0x3f80000000000000ul;
+    fr1040.m0 = nullptr;
+    fr1040.m8 = 0;
+    fr30.m1000 = 0;
+    fr10.m10 = x23_1;
+    fr10.m18 = x24_1;
+    fr0.m0 = nullptr;
+    fr0.m8 = 1.0f;
+    if (!fr10a0.sub_12cde30(&fr1050, &fr10, x5, &fr0, &fr1040, &fr30, nullptr))
+        return false;
+    if (!sub_134a880(x1, fr30.m1000, &fr30))
+        return false;
+    return fr30.m1000 != 0;
+}
+}
+
 namespace at_134a790 {
 struct C_134a790;
 struct C_134a790_1;
@@ -166,5 +257,6 @@ void* f_134d920() {
 }
 // family 0x13415c0 _ZN3per10at_13415c09C_13415c09f_13415c0Ev
 // family 0x13424c0 _ZN3per10at_13424c09C_13424c09f_13424c0Ev
+// family 0x1345730 _ZN3per10at_13457309C_13457309f_1345730EPvPNS0_11C_1345730_7EPNS0_11C_1345730_8ES2_S2_
 // family 0x134a790 _ZN3per10at_134a7909C_134a7909f_134a790EPvS2_S2_S2_S2_
 // family 0x134d920 _ZN3per10at_134d9209f_134d920Ev

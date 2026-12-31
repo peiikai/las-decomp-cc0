@@ -532,6 +532,46 @@ void C_7c35c0::f_7c35c0(C_7c35c0_1* x1, float s0) {
 }
 }
 
+namespace at_7c3780 {
+struct C_7c3780_1;
+struct C_7c3780;
+struct C_7c3780_1 {
+    void sub_07c3440(unsigned);
+};
+struct C_7c3780 {
+    void f_7c3780();
+    char _0[0x10];
+    C_7c3780_1 m10;
+    char _11[0xc];
+    unsigned char m1d;
+    char _1e[0x152];
+    void* m170;
+    char _178[0x8];
+    void* m180;
+    char _188[0x8];
+    unsigned char m190;
+    char _191[0x3];
+    float m194;
+    unsigned char m198;
+};
+void C_7c3780::f_7c3780() {
+    if (m190 == 0 || m198 == 0 || m1d != 1) {
+        return;
+    }
+    m194 = 0.166667f;
+    unsigned arg;
+    if (m170) {
+        arg = 2;
+    } else if (m180) {
+        arg = 3;
+    } else {
+        arg = 0;
+        m190 = 0;
+    }
+    m10.sub_07c3440(arg);
+}
+}
+
 namespace at_7c4130 {
 struct C_7c4130_1;
 struct C_7c4130;
@@ -2172,6 +2212,7 @@ unsigned long C_7cd560::f_7cd560(C_7cd560_4* x1) {
 // family 0x07c32f0 _ZN3per9at_7c32f08C_7c32f08f_7c32f0Ev
 // family 0x07c33e0 _ZN3per9at_7c33e08C_7c33e08f_7c33e0Ev
 // family 0x07c35c0 _ZN3per9at_7c35c08C_7c35c08f_7c35c0EPNS0_10C_7c35c0_1Ef
+// family 0x07c3780 _ZN3per9at_7c37808C_7c37808f_7c3780Ev
 // family 0x07c4130 _ZN3per9at_7c41308C_7c41308f_7c4130Ev
 // family 0x07c4380 _ZN3per9at_7c43808C_7c43808f_7c4380Ev
 // family 0x07c44a0 _ZN3per9at_7c44a08C_7c44a08f_7c44a0Ev

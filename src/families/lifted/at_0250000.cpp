@@ -1586,6 +1586,62 @@ void C_25f430::f_25f430(C_25f430_2* x1) {
 }
 }
 
+namespace at_25f4c0 {
+struct C_25f4c0;
+struct C_25f4c0_1;
+struct C_25f4c0_2;
+struct C_25f4c0_3;
+struct C_25f4c0_4;
+struct C_25f4c0 {
+    void f_25f4c0(unsigned char p1);
+    char _0[0x1190];
+    C_25f4c0_3* m1190;
+    char _1198[0x18];
+    unsigned m11b0;
+    unsigned char m11b4;
+    char _11b5[0x1b];
+    unsigned long m11d0;
+};
+struct C_25f4c0_1 {
+    void* m0;
+    unsigned long m8;
+};
+struct C_25f4c0_2 {
+    void* m0;
+    unsigned long m8;
+};
+struct C_25f4c0_3 {
+    char _0[0x58];
+    C_25f4c0_4* m58;
+};
+struct C_25f4c0_4 {
+    void sub_10d4410(void*, void*);
+    void sub_10d4ee0(void*, void*);
+};
+extern char data_16d7904;
+extern char data_16dc7b9;
+void C_25f4c0::f_25f4c0(unsigned char p1) {
+    C_25f4c0_1 fr10;
+    C_25f4c0_2 fr0;
+    C_25f4c0_3* x21_1 = m1190;
+    fr0.m0 = &data_16d7904;
+    fr0.m8 = 4;
+    C_25f4c0_4* x0_1 = x21_1->m58;
+    if (x0_1) {
+        fr10.m0 = &data_16dc7b9;
+        fr10.m8 = 5;
+        x0_1->sub_10d4ee0(&fr10, &fr0);
+        C_25f4c0_4* x0_2 = x21_1->m58;
+        fr10.m0 = &data_16dc7b9;
+        fr10.m8 = 5;
+        x0_2->sub_10d4410(&fr10, &fr0);
+    }
+    unsigned long idx = ((unsigned long)(p1 - 1) & 0xFF) < 2;
+    m11b0 = *(unsigned*)((char*)m11d0 + (idx << 2));
+    m11b4 = 1;
+}
+}
+
 namespace at_25f570 {
 struct C_25f570_1;
 struct C_25f570;
@@ -1936,6 +1992,7 @@ void C_25f860::f_25f860() {
 // family 0x025eb50 _ZN3per9at_25eb508C_25eb508f_25eb50EPNS0_10C_25eb50_3EPNS0_10C_25eb50_4Ef
 // family 0x025f2c0 _ZN3per9at_25f2c08f_25f2c0Eh
 // family 0x025f430 _ZN3per9at_25f4308C_25f4308f_25f430EPNS0_10C_25f430_2E
+// family 0x025f4c0 _ZN3per9at_25f4c08C_25f4c08f_25f4c0Eh
 // family 0x025f570 _ZN3per9at_25f5708C_25f5708f_25f570Ev
 // family 0x025f5c0 _ZN3per9at_25f5c08C_25f5c08f_25f5c0Ev
 // family 0x025f630 _ZN3per9at_25f6308C_25f6308f_25f630Ev

@@ -488,6 +488,73 @@ void f_920e60() {
 }
 }
 
+namespace at_920ee0 {
+struct C_920ee0_0;
+struct C_920ee0_1;
+struct C_920ee0_2;
+struct C_920ee0_6;
+struct C_920ee0_7;
+struct C_920ee0_5;
+struct C_920ee0_3;
+struct C_920ee0_4;
+struct C_920ee0_0 {
+    char _0[0x50];
+    void* m50;
+    void* m58;
+    unsigned m60;
+};
+struct C_920ee0_1 {
+    int m0;
+};
+struct C_920ee0_2 {
+    unsigned long m0;
+};
+struct C_920ee0_6 {
+};
+struct C_920ee0_7 {
+};
+struct C_920ee0_5 {
+};
+struct C_920ee0_3 {
+    void sub_091f390(unsigned);
+    char _0[0x660];
+    C_920ee0_5 m660;
+    char _661[0x27];
+    unsigned char m688;
+    char _689[0x3];
+    C_920ee0_6 m68c;
+    char _68d[0x6b];
+    C_920ee0_7 m6f8;
+    char _6f9[0x5b7];
+    unsigned char mcb0;
+};
+struct C_920ee0_4 {
+    unsigned char m0;
+};
+void sub_09224d0(unsigned long, void*);
+extern C_920ee0_1 data_1cb2e2c;
+extern __attribute__((aligned(8))) C_920ee0_2 data_1cb3470;
+extern C_920ee0_3 data_1cb9fd0;
+extern C_920ee0_4 data_1cb9fdd;
+void f_920ee0() {
+    if (data_1cb9fdd.m0 == 2) {
+        unsigned long x0_1 = data_1cb3470.m0;
+        unsigned long x10_1 = (long)data_1cb2e2c.m0;
+        data_1cb9fd0.mcb0 = 0;
+        data_1cb9fd0.m688 = 0;
+        data_1cb2e2c.m0 = (unsigned)x10_1 + 1;
+        *(unsigned*)((char*)(x0_1 + (x10_1 << 2)) + 16) = 3;
+        C_920ee0_0* x9_3 = (C_920ee0_0*)((char*)x0_1 + (x10_1 << 6));
+        x9_3->m50 = &data_1cb9fd0.m68c;
+        x9_3->m58 = &data_1cb9fd0.m6f8;
+        x9_3->m60 = 9;
+        sub_09224d0(x0_1, &data_1cb9fd0.m660);
+        data_1cb9fd0.sub_091f390(3);
+        return;
+    }
+}
+}
+
 namespace at_921160 {
 struct C_921160_0;
 struct C_921160_1;
@@ -2573,6 +2640,7 @@ void C_92fd90::f_92fd90() {
 // family 0x0920c80 _ZN3per9at_920c808f_920c80Ev
 // family 0x0920d60 _ZN3per9at_920d608f_920d60Ev
 // family 0x0920e60 _ZN3per9at_920e608f_920e60Ev
+// family 0x0920ee0 _ZN3per9at_920ee08f_920ee0Ev
 // family 0x0921160 _ZN3per9at_9211608f_921160EPv
 // family 0x0921240 _ZN3per9at_9212408f_921240EPNS0_10C_921240_3E
 // family 0x0921520 _ZN3per9at_9215208f_921520EPv

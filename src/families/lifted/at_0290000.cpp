@@ -126,6 +126,312 @@ void C_295010::f_295010() {
 }
 }
 
+namespace at_2972f0 {
+struct C_2972f0_14;
+struct C_2972f0_13;
+struct C_2972f0_1;
+struct C_2972f0_10;
+struct C_2972f0_9;
+struct C_2972f0_8;
+struct C_2972f0_7;
+struct C_2972f0_5;
+struct C_2972f0_4;
+struct C_2972f0_3;
+struct C_2972f0;
+struct C_2972f0_2;
+struct C_2972f0_6;
+struct C_2972f0_11;
+struct C_2972f0_12;
+struct C_2972f0_14 {
+    void sub_027a450();
+};
+struct C_2972f0_13 {
+    void sub_0295010();
+};
+struct C_2972f0_1 {
+    void sub_02b5000();
+};
+struct C_2972f0_10 {
+    void sub_02b5000();
+};
+struct C_2972f0_9 {
+    void sub_02b5000();
+};
+struct C_2972f0_8 {
+    void sub_02b5000();
+};
+struct C_2972f0_7 {
+    void sub_02b5000();
+};
+struct C_2972f0_5 {
+    void sub_02b5240();
+};
+struct C_2972f0_4 {
+    void sub_02b53b0();
+};
+struct C_2972f0_3 {
+};
+struct C_2972f0 {
+    void sub_02b5520();
+    void f_2972f0();
+    void* m0;
+    char _8[0xfe8];
+    void* mff0;
+    char _ff8[0x8];
+    C_2972f0_3 m1000;
+    char _1001[0x1f];
+    C_2972f0_2* m1020;
+    char _1028[0x480];
+    C_2972f0_4 m14a8;
+    char _14a9[0x4f];
+    C_2972f0_5 m14f8;
+    char _14f9[0x57];
+    Owner* m1550;
+    char _1558[0x8];
+    Owner* m1560;
+    char _1568[0x8];
+    Owner* m1570;
+    char _1578[0x8];
+    Owner* m1580;
+    char _1588[0x8];
+    Owner* m1590;
+    char _1598[0x8];
+    Owner* m15a0;
+    char _15a8[0x8];
+    Owner* m15b0;
+    char _15b8[0x8];
+    Owner* m15c0;
+    char _15c8[0x8];
+    Owner* m15d0;
+    char _15d8[0x8];
+    Owner* m15e0;
+    char _15e8[0x8];
+    C_2972f0_6* m15f0;
+    char _15f8[0x8];
+    Owner* m1600;
+    char _1608[0x8];
+    Owner* m1610;
+    char _1618[0x8];
+    Owner* m1620;
+    char _1628[0x12d8];
+    C_2972f0_1 m2900;
+    char _2901[0x7f];
+    C_2972f0_7 m2980;
+    char _2981[0x7f];
+    C_2972f0_8 m2a00;
+    char _2a01[0x7f];
+    C_2972f0_9 m2a80;
+    char _2a81[0x7f];
+    C_2972f0_10 m2b00;
+    char _2b01[0x8f];
+    Owner* m2b90;
+    char _2b98[0x8];
+    Owner* m2ba0;
+    char _2ba8[0x8];
+    Owner* m2bb0;
+    char _2bb8[0x10];
+    Owner* m2bc8;
+    char _2bd0[0x8];
+    Owner* m2bd8;
+    char _2be0[0x8];
+    Owner* m2be8;
+    char _2bf0[0x8];
+    Owner* m2bf8;
+    char _2c00[0x8];
+    Owner* m2c08;
+    char _2c10[0x8];
+    Owner* m2c18;
+    char _2c20[0x8];
+    Owner* m2c28;
+    char _2c30[0x8];
+    Owner* m2c38;
+    char _2c40[0x8];
+    Owner* m2c48;
+    char _2c50[0x8];
+    Owner* m2c58;
+    char _2c60[0x8];
+    Owner* m2c68;
+    char _2c70[0x8];
+    Owner* m2c78;
+    char _2c80[0x8];
+    Owner* m2c88;
+    char _2c90[0x8];
+    Owner* m2c98;
+    char _2ca0[0x8];
+    C_2972f0_11* m2ca8;
+    char _2cb0[0x10];
+    C_2972f0_12* m2cc0;
+    C_2972f0_13 m2cc8;
+    char _2cc9[0x57];
+    C_2972f0_14 m2d20;
+};
+struct C_2972f0_2 {
+    virtual void v0();
+    virtual void v1();
+    virtual void v2();
+    virtual void v3();
+    virtual void v4();
+    virtual void v5();
+};
+struct C_2972f0_6 {
+    void sub_02a7e50();
+};
+struct C_2972f0_11 {
+    void sub_00f06e0();
+};
+struct C_2972f0_12 {
+    void sub_0295590();
+};
+extern char data_1b52ef0;
+extern char data_1b71f38;
+void C_2972f0::f_2972f0() {
+    m0 = &data_1b71f38;
+    m2d20.sub_027a450();
+    m2cc8.sub_0295010();
+    m2cc0->sub_0295590();
+    m2ca8->sub_00f06e0();
+    Owner* x20_1 = m2c98;
+    if (x20_1) {
+        x20_1->__release_shared();
+    }
+    Owner* x20_2 = m2c88;
+    if (x20_2) {
+        x20_2->__release_shared();
+    }
+    Owner* x20_3 = m2c78;
+    if (x20_3) {
+        x20_3->__release_shared();
+    }
+    Owner* x20_4 = m2c68;
+    if (x20_4) {
+        x20_4->__release_shared();
+    }
+    Owner* x20_5 = m2c58;
+    if (x20_5) {
+        x20_5->__release_shared();
+    }
+    Owner* x20_6 = m2c48;
+    if (x20_6) {
+        x20_6->__release_shared();
+    }
+    Owner* x20_7 = m2c38;
+    if (x20_7) {
+        x20_7->__release_shared();
+    }
+    Owner* x20_8 = m2c28;
+    if (x20_8) {
+        x20_8->__release_shared();
+    }
+    Owner* x20_9 = m2c18;
+    if (x20_9) {
+        x20_9->__release_shared();
+    }
+    Owner* x20_10 = m2c08;
+    if (x20_10) {
+        x20_10->__release_shared();
+    }
+    Owner* x20_11 = m2bf8;
+    if (x20_11) {
+        x20_11->__release_shared();
+    }
+    Owner* x20_12 = m2be8;
+    if (x20_12) {
+        x20_12->__release_shared();
+    }
+    Owner* x20_13 = m2bd8;
+    if (x20_13) {
+        x20_13->__release_shared();
+    }
+    Owner* x20_14 = m2bc8;
+    if (x20_14) {
+        x20_14->__release_shared();
+    }
+    Owner* x20_15 = m2bb0;
+    if (x20_15) {
+        x20_15->__release_shared();
+    }
+    Owner* x20_16 = m2ba0;
+    if (x20_16) {
+        x20_16->__release_shared();
+    }
+    Owner* x20_17 = m2b90;
+    if (x20_17) {
+        x20_17->__release_shared();
+    }
+    C_2972f0_1* x20_18 = &m2900;
+    m2b00.sub_02b5000();
+    m2a80.sub_02b5000();
+    m2a00.sub_02b5000();
+    m2980.sub_02b5000();
+    x20_18->sub_02b5000();
+    Owner* x20_19 = m1620;
+    if (x20_19) {
+        x20_19->__release_shared();
+    }
+    Owner* x20_20 = m1610;
+    if (x20_20) {
+        x20_20->__release_shared();
+    }
+    Owner* x20_21 = m1600;
+    if (x20_21) {
+        x20_21->__release_shared();
+    }
+    m15f0->sub_02a7e50();
+    Owner* x20_22 = m15e0;
+    if (x20_22) {
+        x20_22->__release_shared();
+    }
+    Owner* x20_23 = m15d0;
+    if (x20_23) {
+        x20_23->__release_shared();
+    }
+    Owner* x20_24 = m15c0;
+    if (x20_24) {
+        x20_24->__release_shared();
+    }
+    Owner* x20_25 = m15b0;
+    if (x20_25) {
+        x20_25->__release_shared();
+    }
+    Owner* x20_26 = m15a0;
+    if (x20_26) {
+        x20_26->__release_shared();
+    }
+    Owner* x20_27 = m1590;
+    if (x20_27) {
+        x20_27->__release_shared();
+    }
+    Owner* x20_28 = m1580;
+    if (x20_28) {
+        x20_28->__release_shared();
+    }
+    Owner* x20_29 = m1570;
+    if (x20_29) {
+        x20_29->__release_shared();
+    }
+    Owner* x20_30 = m1560;
+    if (x20_30) {
+        x20_30->__release_shared();
+    }
+    Owner* x20_31 = m1550;
+    if (x20_31) {
+        x20_31->__release_shared();
+    }
+    m14f8.sub_02b5240();
+    m14a8.sub_02b53b0();
+    C_2972f0_2* x0_13p = m1020;
+    mff0 = &data_1b52ef0;
+    if ((void*)&m1000 != (void*)x0_13p) {
+        if (x0_13p) {
+            x0_13p->v5();
+        }
+    } else {
+        x0_13p->v4();
+    }
+    sub_02b5520();
+}
+}
+
 namespace at_29ebe0 {
 struct C_29ebe0_9;
 struct C_29ebe0_8;
@@ -2286,4 +2592,5 @@ void C_29ebe0::f_29ebe0() {
 }
 // family 0x0291a60 _ZN3per9at_291a608C_291a608f_291a60EPNS0_10C_291a60_1EPNS0_10C_291a60_2E
 // family 0x0295010 _ZN3per9at_2950108C_2950108f_295010Ev
+// family 0x02972f0 _ZN3per9at_2972f08C_2972f08f_2972f0Ev
 // family 0x029ebe0 _ZN3per9at_29ebe08C_29ebe08f_29ebe0Ev
