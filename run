@@ -3,6 +3,7 @@
 # or python3 when that is missing. LASD_PYTHON names another one.
 cd "$(dirname "$0")" || exit 1
 PY="$LASD_PYTHON"
+[ -z "$PY" ] && [ -x .venv/bin/python ] && PY="$PWD/.venv/bin/python"
 if [ -z "$PY" ]; then
     PY=/opt/homebrew/bin/python3.13
     if [ -x "$PY" ] && [ -d pylib ]; then export PYTHONPATH="$PWD/pylib"; else PY=python3; fi

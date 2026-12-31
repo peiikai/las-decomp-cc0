@@ -107,6 +107,8 @@ class Nso:
 @functools.lru_cache
 def load():
     cfg = json.loads((ROOT / 'config/project.json').read_text())
+    own = ROOT / 'config/local.json'                      # your own path to the game file, not in git: {"main": "..."}
+    if own.exists(): cfg.update(json.loads(own.read_text()))
     path = os.path.expanduser(cfg['main'])
     n = Nso(path)
     assert n.build_id == cfg['build_id'], 'wrong game version'

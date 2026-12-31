@@ -5,14 +5,15 @@ completely or it is not done. Small pull requests are welcome: one matched funct
 
 ## Setup
 
-[docs/SETUP.md](docs/SETUP.md) explains the folders. In short:
+1. Run `./setup.sh`. It checks everything, says what is missing and how to get it, and installs nothing by itself.
+2. You need your own `main` file from version 1.1.0. Write its path into `config/local.json`, which git ignores. Never add the file, or
+   anything taken from the game's files, to the repository.
+3. When it says "Ready", run `./run check` once. It compiles everything and takes minutes the first time.
 
-1. Supply your own `main` file from version 1.1.0 and set its path in `config/project.json`. The tools check that it is the right
-   file. Never add it, or anything taken from the game's files, to the repository.
-2. Put clang 7.0.0 in `toolchains/7.0.0` (with `bin/clang++` inside).
-3. Use Python 3.9 or newer with `capstone`, `unicorn`, `lz4` and `numpy`. `LASD_PYTHON` names the Python that `./run` uses.
-4. Run `./run asm 0x7e13c0`. If it prints annotated assembly, the setup works.
-5. Run `./run check` once. It compiles everything and takes minutes the first time.
+[docs/SETUP.md](docs/SETUP.md) has the details and explains the folders. So far everything was only run on Macs; reports from Linux are
+welcome.
+
+With Claude Code, open the folder and say that you want to contribute. [CLAUDE.md](CLAUDE.md) tells it how to go on.
 
 ## Matching a function
 

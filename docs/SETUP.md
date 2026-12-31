@@ -16,9 +16,13 @@ No game files are included.
 
 ## Checking the matches
 
-You need the game's `main` file (path in `config/project.json`), clang 7.0.0 in `toolchains/7.0.0`, and Python with capstone,
-lz4, unicorn and numpy (`LASD_PYTHON` names the Python to use). PhysX also needs clang 4.0.0 and 5.0.1 and its source in
-`external/PhysX-3.4`.
+Run `./setup.sh`. It checks everything and says what is missing, but installs and downloads nothing. You need:
+
+- your own `main` file from version 1.1.0. Write its path into `config/local.json`, which git ignores: `{"main": "/path/to/main"}`
+- the complete LLVM 7.0.0 build in `toolchains/7.0.0`
+- Python 3.9 or newer with capstone 5, lz4 and unicorn, in `.venv` or named by `LASD_PYTHON`
+
+PhysX also needs clang 4.0.0 and 5.0.1 and its source in `external/PhysX-3.4`. So far everything was only run on Macs.
 
 ```
 ./run check 0x7e13c0     compare one function side by side

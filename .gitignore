@@ -7,3 +7,6 @@ __pycache__/
 zz_*
 config/slots
 config/remote
+.venv/
+config/local.json
+config/low_priority
