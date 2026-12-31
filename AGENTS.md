@@ -47,7 +47,20 @@ your change instead: nothing may be lost.
 2. Read the assembly for the facts: member offsets and sizes, signed or unsigned, order of loads and stores, what is inlined.
 3. Get the instructions right first, then the registers, then the order of blocks.
 4. Wrong block order or saved registers with otherwise equal code points to profile counts, not to the source.
-5. After about ten attempts without progress, stop and write down what differs and what you tried. Do not pile up variants.
+5. After about ten attempts without progress, stop and write down what differs and what you tried.
+
+### Why stop after ten attempts?
+
+Ten is a rule of thumb, not a measured limit. It counts attempts without progress: while the number of differing words keeps falling, go on.
+
+- Being stuck usually means that the idea is wrong, not the detail: a wrong type, a missing helper function, missing profile counts or a
+  compiler setting. More variants of the same source rarely fix that.
+- It is easy to go in circles with small variations and use up a contributor's limits without noticing that nothing improves.
+- Thousands of other functions are open. An easier one is usually the better use of the same effort.
+- Trying many small variants is a job for a program, such as `./run counts` for profile counts.
+
+The work is not lost if you write it down, in an issue for example. Often many functions are stuck on the same thing, and one new finding then
+solves a whole group.
 
 ## Before you finish
 
