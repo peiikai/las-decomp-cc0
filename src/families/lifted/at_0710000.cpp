@@ -517,6 +517,76 @@ void C_719e30::f_719e30() {
 }
 }
 
+namespace at_719e90 {
+struct C_719e90_3;
+struct C_719e90_2;
+struct C_719e90_1;
+struct C_719e90;
+struct C_719e90_3 {
+    void sub_07c3840();
+};
+struct C_719e90_2 {
+    void sub_07c37f0(float);
+};
+struct C_719e90_1 {
+    void sub_0718e90(unsigned);
+};
+struct C_719e90 {
+    void f_719e90();
+    char _0[0xff0];
+    C_719e90_1 mff0;
+    char _ff1[0x493];
+    float m1484;
+    float m1488;
+    unsigned m148c;
+    unsigned m1490;
+    unsigned m1494;
+    char _1498[0x8];
+    unsigned char m14a0;
+    char _14a1[0xf];
+    C_719e90_2 m14b0;
+    char _14b1[0xf];
+    C_719e90_3 m14c0;
+    char _14c1[0x17f];
+    unsigned char m1640;
+    char _1641[0x7];
+    unsigned char m1648;
+    char _1649[0x2a3];
+    float m18ec;
+    unsigned char m18f0;
+};
+void C_719e90::f_719e90() {
+    if (m1648 != 0) {
+        m14c0.sub_07c3840();
+        if (m1640 != 0) {
+            if (!((unsigned long)m14a0 >> 0 & 1)) {
+                unsigned x8_8 = m1490;
+                unsigned t2 = m148c;
+                unsigned x8_9 = x8_8 - t2;
+                if ((int)((int)(x8_8 - t2) < 0 ? -x8_9 : x8_9) <= (int)m1494) {
+                    m1484 = 0.15f;
+                    m1488 = 0.1f;
+                }
+            } else {
+                if (m18ec > 0.5f) {
+                    m18ec = 0.5f;
+                    m18f0 = 1;
+                }
+            }
+            if (m18ec <= 0.0f) {
+                m14b0.sub_07c37f0(0.10000000149011612f);
+                m1484 = 0.0f;
+                m1488 = 0.1f;
+            }
+            return;
+        }
+        mff0.sub_0718e90(0);
+        return;
+    }
+    mff0.sub_0718e90(0);
+}
+}
+
 namespace at_719f80 {
 struct C_719f80_8;
 struct C_719f80;
@@ -1232,6 +1302,7 @@ L71db54:;
 // family 0x0718a40 _ZN3per9at_718a408C_718a408f_718a40Ev
 // family 0x0719dc0 _ZN3per9at_719dc08C_719dc08f_719dc0Ev
 // family 0x0719e30 _ZN3per9at_719e308C_719e308f_719e30Ev
+// family 0x0719e90 _ZN3per9at_719e908C_719e908f_719e90Ev
 // family 0x0719f80 _ZN3per9at_719f808C_719f808f_719f80Ev
 // family 0x071a0d0 _ZN3per9at_71a0d08C_71a0d08f_71a0d0Ev
 // family 0x071a1d0 _ZN3per9at_71a1d08C_71a1d08f_71a1d0Ev

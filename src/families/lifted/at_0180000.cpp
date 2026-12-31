@@ -212,6 +212,100 @@ void C_181f70::f_181f70() {
 }
 }
 
+namespace at_182850 {
+struct C_182850_2;
+struct C_182850;
+struct C_182850_1;
+struct C_182850_3;
+struct C_182850_4;
+struct C_182850_2 {
+    void sub_01826d0(unsigned);
+};
+struct C_182850 {
+    void f_182850(unsigned char p1, unsigned short p2, unsigned p3, unsigned p4);
+    char _0[0xff0];
+    C_182850_2 mff0;
+    char _ff1[0x3ff];
+    C_182850_1* m13f0;
+    char _13f8[0x8];
+    C_182850_3* m1400;
+    char _1408[0x8];
+    C_182850_4* m1410;
+    char _1418[0x264];
+    unsigned char m167c;
+};
+struct C_182850_1 {
+    virtual void v0();
+    virtual void v1();
+    virtual void v2();
+    virtual void v3();
+    virtual void v4();
+    virtual void v5();
+    virtual void v6();
+    virtual void v7();
+    virtual void v8();
+    virtual void v9();
+    virtual void v10();
+    virtual void v11();
+    virtual void v12();
+    virtual void v13();
+    virtual void v14();
+    virtual void v15();
+    virtual void v16();
+    virtual void v17();
+    virtual void v18();
+    virtual void v19();
+    virtual void v20();
+    virtual void v21();
+    virtual void v22(unsigned);
+    virtual bool v23();
+};
+struct C_182850_3 {
+    void sub_0e3e310();
+};
+struct C_182850_4 {
+    void sub_00e84b0(unsigned, unsigned);
+};
+void C_182850::f_182850(unsigned char p1, unsigned short p2, unsigned p3, unsigned p4) {
+    unsigned x8_1 = p1;
+    if (x8_1 == 4) {
+        return;
+    }
+    if ((unsigned long)p3 >> 0 & 1 || x8_1 == 3) {
+        m1400->sub_0e3e310();
+    }
+    if (p2 != 0) {
+        unsigned x8_2 = p1;
+        if (x8_2 <= 3 && x8_2 != 1) {
+            m1410->sub_00e84b0(0, 0);
+            C_182850_1* x0_3 = m13f0;
+            x0_3->v22(p2);
+        }
+    }
+    C_182850_1* x0_4 = m13f0;
+    if (x0_4->v23()) {
+        if (p1 == 3) {
+            mff0.sub_01826d0(10);
+            return;
+        }
+        mff0.sub_01826d0(8);
+        return;
+    }
+    if ((p1 == 1 || p1 == 2)) {
+        mff0.sub_01826d0(4);
+        return;
+    }
+    if (p2 != 0) {
+        if (p1 == 3) {
+            mff0.sub_01826d0(7);
+        } else {
+            mff0.sub_01826d0(3);
+        }
+        m167c = p4;
+    }
+}
+}
+
 namespace at_183250 {
 struct C_183250;
 struct C_183250_1;
@@ -1653,6 +1747,7 @@ void C_18fa90::f_18fa90(void* x1) {
 }
 // family 0x0181070 _ZN3per9at_1810708C_1810708f_181070Ev
 // family 0x0181f70 _ZN3per9at_181f708C_181f708f_181f70Ev
+// family 0x0182850 _ZN3per9at_1828508C_1828508f_182850Ehtjj
 // family 0x0183250 _ZN3per9at_1832508C_1832508f_183250Ev
 // family 0x0183320 _ZN3per9at_1833208C_1833208f_183320Ev
 // family 0x0183360 _ZN3per9at_1833608C_1833608f_183360Ev

@@ -69,19 +69,16 @@ address,size,level,area,alike,relative,source
 0x0fe70c0,36,easy,engine,43,0x10e1230,src/sdk/atk_Sound3DManager.cpp
 0x02b0b80,40,easy,game logic,62,0x0695150,src/families/lifted/at_0690000.cpp
 0x0e4cad0,40,easy,effects and sounds,62,0x0e4cce0,src/families/lifted/at_0e40000.cpp
-0x0f25010,40,easy,menus and screens,62,0x0f15ce0,src/families/lifted/at_0f10000.cpp
 0x0fe61b0,40,easy,engine,50,0x0487910,src/families/lifted/at_0480000.cpp
-0x0fe65b0,40,easy,engine,50,0x07ee9d0,events/src/event/PanelDungeon.cpp
 0x10fff30,40,easy,engine,38,0x114eeb0,src/sdk/ui2d_AnimResource.cpp
 0x0b8f6c0,44,easy,game logic,33,0x091ff20,src/families/lifted/at_0910000.cpp
 0x0d17150,44,easy,game logic,11,,
 0x03287b0,48,easy,game logic,70,0x019dc00,src/families/lifted/at_0190000.cpp
-0x064ac00,48,easy,game logic,30,0x0920870,src/families/lifted/at_0920000.cpp
+0x064ac00,48,easy,game logic,40,0x0182850,src/families/lifted/at_0180000.cpp
 0x092a740,48,easy,game logic,30,0x011ffc0,src/families/lifted/at_0110000.cpp
 0x0b59030,48,easy,game logic,20,,
 0x0b64b90,48,easy,game logic,20,,
 0x0000170,52,easy,game logic,82,0x111eab0,src/sdk/font_RegisterGlyph.cpp
-0x007a2c0,52,easy,game logic,36,0x007a290,src/families/lifted/at_0070000.cpp
 0x00c1600,52,easy,game logic,27,,
 0x04dfda0,52,easy,game logic,36,0x0921de0,src/families/lifted/at_0920000.cpp
 0x0758f80,52,easy,game logic,27,,
@@ -91,7 +88,6 @@ address,size,level,area,alike,relative,source
 0x0b79b50,52,easy,game logic,55,0x0d53b00,src/families/lifted/at_0d50000.cpp
 0x0b79bb0,52,easy,game logic,55,0x0d53b00,src/families/lifted/at_0d50000.cpp
 0x0c32e40,52,easy,game logic,18,,
-0x0d96470,52,easy,player,36,0x0df1480,src/families/late/flow_waits.cpp
 0x0edda30,52,easy,menus and screens,73,0x0eddb00,src/families/lifted/at_0ed0000.cpp
 0x0eddf80,52,easy,menus and screens,9,,
 0x10347d0,52,easy,engine,64,0x10346d0,src/families/lifted/at_1030000.cpp
@@ -138,7 +134,6 @@ address,size,level,area,alike,relative,source
 0x09491c0,68,easy,game logic,33,0x0b53e40,src/families/lifted/at_0b50000.cpp
 0x0949210,68,easy,game logic,33,0x0b53e40,src/families/lifted/at_0b50000.cpp
 0x097d7e0,68,easy,game logic,13,,
-0x0c68920,68,easy,game logic,13,,
 0x0ce84f0,68,easy,game logic,20,,
 0x0dcd170,68,easy,player,13,,
 0x13c993c,68,easy,PhysX,33,0x109d750,src/families/lifted/at_1090000.cpp
@@ -156,7 +151,6 @@ address,size,level,area,alike,relative,source
 0x0cb77c0,72,easy,game logic,44,0x11176f0,src/families/lifted/at_1110000.cpp
 0x0dcd570,72,easy,player,19,,
 0x0dcd650,72,easy,player,19,,
-0x0dfacb0,72,easy,save data,75,0x05c51e0,src/families/lifted/at_05c0000.cpp
 0x0e399a0,72,easy,game logic,12,,
 0x1040270,72,easy,engine,12,,
 0x10402c0,72,easy,engine,12,,
@@ -200,13 +194,12 @@ address,size,level,area,alike,relative,source
 0x0131230,84,easy,game logic,16,,
 0x0225800,84,easy,game logic,21,,
 0x026b6f0,84,easy,game logic,74,0x05c9cc0,src/families/lifted/at_05c0000.cpp
-0x05189b0,84,easy,game logic,21,,
 0x05493e0,84,easy,game logic,53,0x01eff40,src/families/lifted/at_01e0000.cpp
 0x062b790,84,easy,game logic,21,,
 0x088d240,84,easy,game logic,37,0x08a21f0,src/families/lifted/at_08a0000.cpp
 0x08ac3e0,84,easy,game logic,37,0x08a21f0,src/families/lifted/at_08a0000.cpp
 0x091bb60,84,easy,game logic,58,0x0068870,src/families/lifted/at_0060000.cpp
-0x09208a0,84,easy,game logic,5,,
+0x09208a0,84,easy,game logic,47,0x0c68920,src/families/lifted/at_0c60000.cpp
 0x094ace0,84,easy,game logic,21,,
 0x09c6030,84,easy,game logic,16,,
 0x0cd81e0,84,easy,game logic,16,,
@@ -392,7 +385,6 @@ address,size,level,area,alike,relative,source
 0x0f2e2e0,116,easy,menus and screens,67,0x0cd1a30,src/families/lifted/at_0cd0000.cpp
 0x0f4cb70,116,easy,menus and screens,33,0x0023df0,src/families/actor/shared_deleters.cpp
 0x008b9e0,120,easy,game logic,43,0x0e7f4c0,src/families/lifted/at_0e70000.cpp
-0x0173630,120,easy,game logic,36,0x07b6260,src/families/lifted/at_07b0000.cpp
 0x06bf480,120,easy,game logic,71,0x04068c0,src/families/lifted/at_0400000.cpp
 0x06cb240,120,easy,game logic,39,0x050d070,src/families/lifted/at_0500000.cpp
 0x085f1b0,120,easy,game logic,39,0x0ff4600,src/families/lifted/at_0ff0000.cpp
@@ -1426,7 +1418,6 @@ address,size,level,area,alike,relative,source
 0x03fb430,140,medium,game logic,24,,
 0x053d760,140,medium,game logic,33,0x0351e20,src/families/lifted/at_0350000.cpp
 0x05d1d90,140,medium,game logic,39,0x0250b70,src/families/lifted/at_0250000.cpp
-0x06a9ce0,140,medium,game logic,36,0x06a9900,src/families/lifted/at_06a0000.cpp
 0x08d5bc0,140,medium,game logic,21,,
 0x0afa680,140,medium,game logic,21,,
 0x0cf9530,140,medium,game logic,30,0x003dc20,src/families/late/work_load.cpp
@@ -1595,9 +1586,9 @@ address,size,level,area,alike,relative,source
 0x0244ce0,176,medium,game logic,29,,
 0x0569f90,176,medium,game logic,21,,
 0x06d76d0,176,medium,game logic,29,,
-0x07332c0,176,medium,game logic,36,0x00f3c40,events/src/event/ActorAnimation.cpp
-0x07335d0,176,medium,game logic,36,0x00f3c40,events/src/event/ActorAnimation.cpp
-0x07338e0,176,medium,game logic,36,0x00f3c40,events/src/event/ActorAnimation.cpp
+0x07332c0,176,medium,game logic,36,0x00f3c40,src/families/lifted/at_00f0000.cpp
+0x07335d0,176,medium,game logic,36,0x00f3c40,src/families/lifted/at_00f0000.cpp
+0x07338e0,176,medium,game logic,36,0x00f3c40,src/families/lifted/at_00f0000.cpp
 0x07bf380,176,medium,game logic,31,0x03b3790,src/families/lifted/at_03b0000.cpp
 0x091edd0,176,medium,game logic,24,,
 0x0920090,176,medium,game logic,40,0x0920040,src/families/lifted/at_0920000.cpp
@@ -1814,7 +1805,6 @@ address,size,level,area,alike,relative,source
 0x009c260,208,medium,game logic,38,0x00a6510,src/families/lifted/at_00a0000.cpp
 0x00c8d30,208,medium,game logic,14,,
 0x019c650,208,medium,game logic,32,0x025d300,src/families/lifted/at_e020000.cpp
-0x03136a0,208,medium,game logic,60,0x0238040,src/families/lifted/at_0230000.cpp
 0x0374300,208,medium,game logic,12,,
 0x047ea00,208,medium,game logic,28,,
 0x05c9290,208,medium,game logic,60,0x0175e10,src/families/lib/weak.cpp
@@ -1966,7 +1956,6 @@ address,size,level,area,alike,relative,source
 0x0ce4760,232,medium,game logic,14,,
 0x0d993e0,232,medium,player,61,0x0daae30,src/families/lifted/at_0da0000.cpp
 0x0dd34d0,232,medium,player,61,0x0daae30,src/families/lifted/at_0da0000.cpp
-0x0f98b90,232,medium,menus and screens,16,,
 0x1087050,232,medium,engine,55,0x0ffeaf0,src/engine/RenderPass.cpp
 0x109fed0,232,medium,engine,20,,
 0x10bb340,232,medium,engine,29,,
@@ -1977,7 +1966,6 @@ address,size,level,area,alike,relative,source
 0x019e570,236,medium,game logic,47,0x006e770,src/families/actor/births_states.cpp
 0x039a5b0,236,medium,game logic,32,0x05f4520,src/families/lifted/at_05f0000.cpp
 0x0492b80,236,medium,game logic,53,0x04923c0,src/families/lifted/at_0490000.cpp
-0x0719e90,236,medium,game logic,21,,
 0x0767ff0,236,medium,game logic,37,0x0b410a0,src/families/lifted/at_0b40000.cpp
 0x085b320,236,medium,game logic,60,0x015b570,src/families/lib/states.cpp
 0x08e9880,236,medium,game logic,14,,
@@ -2082,7 +2070,7 @@ address,size,level,area,alike,relative,source
 0x0890850,248,medium,game logic,67,0x02615a0,src/families/dtor/deleting_1.cpp
 0x08b1960,248,medium,game logic,67,0x02615a0,src/families/dtor/deleting_1.cpp
 0x08f09e0,248,medium,game logic,63,0x080f160,events/src/event/EventActors.cpp
-0x091deb0,248,medium,game logic,17,,
+0x091deb0,248,medium,game logic,18,,
 0x0977970,248,medium,game logic,15,,
 0x09f7520,248,medium,game logic,45,0x07e8ec0,src/families/late/chain_kind.cpp
 0x0b62ee0,248,medium,game logic,25,,
@@ -2376,7 +2364,7 @@ address,size,level,area,alike,relative,source
 0x0a212e0,288,medium,game logic,51,0x07ffb10,src/families/lifted/at_07f0000.cpp
 0x0a79d00,288,medium,game logic,39,0x019bb60,src/families/lifted/at_0190000.cpp
 0x0bbe4e0,288,medium,game logic,57,0x006c6b0,src/families/mid/children_create.cpp
-0x0bf3d30,288,medium,game logic,39,0x0238040,src/families/lifted/at_0230000.cpp
+0x0bf3d30,288,medium,game logic,41,0x03136a0,src/families/lifted/at_0310000.cpp
 0x0cd83c0,288,medium,game logic,33,0x07e9eb0,src/families/late/layer_locks.cpp
 0x0cda410,288,medium,game logic,39,0x0803130,events/src/event/TimelinePlayer.cpp
 0x0ce3da0,288,medium,game logic,44,0x07e14c0,events/src/event/EventFlags.cpp
@@ -2442,7 +2430,6 @@ address,size,level,area,alike,relative,source
 0x0fe4d20,296,medium,engine,49,0x0ff27a0,src/engine/UniformBlock.cpp
 0x10c1070,296,medium,engine,60,0x0807f20,events/src/event/Instrument.cpp
 0x00996d0,300,medium,game logic,5,,
-0x0182850,300,medium,game logic,16,,
 0x02287c0,300,medium,game logic,63,0x04a00b0,src/families/actor/creators/enemy_4a00b0.cpp
 0x02522e0,300,medium,game logic,32,0x0067260,src/families/actor/creators_a.cpp
 0x0369710,300,medium,game logic,27,,
@@ -2513,7 +2500,6 @@ address,size,level,area,alike,relative,source
 0x05e9c60,308,medium,game logic,63,0x0809940,events/src/event/Fade.cpp
 0x06887a0,308,medium,game logic,71,0x03b3310,src/families/lifted/at_03b0000.cpp
 0x06eaa50,308,medium,game logic,59,0x064b940,src/families/lifted/at_0640000.cpp
-0x074bc00,308,medium,game logic,16,,
 0x08f4d10,308,medium,game logic,31,0x0162af0,src/families/actor/enemy_sound.cpp
 0x096c720,308,medium,game logic,61,0x07fedf0,events/src/event/Environment.cpp
 0x0a6cb10,308,medium,game logic,25,,
@@ -2792,7 +2778,7 @@ address,size,level,area,alike,relative,source
 0x00a82c0,348,medium,game logic,56,0x083c210,src/families/late/scene_next.cpp
 0x00a8420,348,medium,game logic,56,0x083c210,src/families/late/scene_next.cpp
 0x00c4ee0,348,medium,game logic,52,0x051ad00,src/families/actor/creators/made_51ad00.cpp
-0x018d6c0,348,medium,game logic,15,,
+0x018d6c0,348,medium,game logic,16,,
 0x022c3d0,348,medium,game logic,76,0x0756060,src/families/lifted/at_0750000.cpp
 0x0352200,348,medium,game logic,58,0x05557c0,src/families/lifted/at_0550000.cpp
 0x0352600,348,medium,game logic,45,0x0442f50,src/families/lifted/at_e040000.cpp
@@ -3532,8 +3518,8 @@ address,size,level,area,alike,relative,source
 0x0748150,452,medium,game logic,73,0x07f5bc0,events/src/event/Camera.cpp
 0x07b35a0,452,medium,game logic,44,0x01c1bf0,src/families/lifted/at_01c0000.cpp
 0x0920400,452,medium,game logic,14,,
-0x0995500,452,medium,game logic,39,0x07fefb0,events/src/event/Environment.cpp
-0x09e3ae0,452,medium,game logic,39,0x07fefb0,events/src/event/Environment.cpp
+0x0995500,452,medium,game logic,41,0x097bdb0,src/families/lifted/at_e090000.cpp
+0x09e3ae0,452,medium,game logic,41,0x097bdb0,src/families/lifted/at_e090000.cpp
 0x09f7620,452,medium,game logic,62,0x04212e0,src/families/mid/enemies/hover.cpp
 0x0a9dff0,452,medium,game logic,76,0x0924940,src/families/late/actor_bowwow.cpp
 0x0ad4e60,452,medium,game logic,47,0x064b3b0,src/families/lifted/at_0640000.cpp
@@ -3584,7 +3570,6 @@ address,size,level,area,alike,relative,source
 0x0790cc0,460,medium,game logic,49,0x0586cb0,src/families/lifted/at_0580000.cpp
 0x087f850,460,medium,game logic,29,,
 0x08e8240,460,medium,game logic,15,,
-0x097bdb0,460,medium,game logic,37,0x083c210,src/families/late/scene_next.cpp
 0x09f02c0,460,medium,game logic,64,0x09c9b20,src/families/late/setups10.cpp
 0x0afdd70,460,medium,game logic,19,,
 0x0bb8da0,460,medium,game logic,16,,
@@ -3878,7 +3863,7 @@ address,size,level,area,alike,relative,source
 0x020d570,508,medium,game logic,59,0x052af90,src/families/actor/creators/made_52af90.cpp
 0x0772060,508,medium,game logic,47,0x051ad00,src/families/actor/creators/made_51ad00.cpp
 0x07e45a0,508,medium,game logic,79,0x07e3950,events/src/event/Dialog.cpp
-0x092bc90,508,medium,game logic,37,0x083c210,src/families/late/scene_next.cpp
+0x092bc90,508,medium,game logic,39,0x097bdb0,src/families/lifted/at_e090000.cpp
 0x0959f40,508,medium,game logic,75,0x07cd600,events/src/enemy/KnockbackPart.cpp
 0x09d9030,508,medium,game logic,48,0x0e2c9f0,src/families/actor/births_more.cpp
 0x0b79890,508,medium,game logic,32,0x02e0280,src/families/lifted/at_02e0000.cpp
@@ -4722,7 +4707,7 @@ address,size,level,area,alike,relative,source
 0x07e06e0,692,medium,game logic,70,0x07fb8b0,events/src/event/Camera.cpp
 0x08a41b0,692,medium,game logic,63,0x0399a30,src/families/actor/births_more.cpp
 0x0961a90,692,medium,game logic,71,0x0c9efc0,src/families/late/actor_treasurebox.cpp
-0x099da40,692,medium,game logic,51,0x0cffd80,src/families/actor/births_more.cpp
+0x099da40,692,medium,game logic,51,0x0e2c9f0,src/families/actor/births_more.cpp
 0x09bd780,692,medium,game logic,70,0x0924940,src/families/late/actor_bowwow.cpp
 0x09eaa00,692,medium,game logic,47,0x0c7c220,src/families/late/actor_grave.cpp
 0x0bd81c0,692,medium,game logic,53,0x04706c0,src/families/mid/enemies/kyorobo.cpp
@@ -5699,7 +5684,7 @@ address,size,level,area,alike,relative,source
 0x10278b0,596,hard,engine,28,,
 0x1137210,596,hard,libraries,22,,
 0x01d8120,600,hard,game logic,32,0x064b3b0,src/families/lifted/at_0640000.cpp
-0x0918790,600,hard,game logic,12,,
+0x0918790,600,hard,game logic,14,,
 0x0b5a700,600,hard,game logic,29,,
 0x0f0ec70,600,hard,menus and screens,17,,
 0x0f253b0,600,hard,menus and screens,17,,
@@ -5926,7 +5911,7 @@ address,size,level,area,alike,relative,source
 0x1167c60,760,hard,libraries,9,,
 0x1171340,760,hard,libraries,19,,
 0x13bbd60,760,hard,libraries,11,,
-0x0172590,764,hard,game logic,43,0x01ac5a0,src/families/lifted/at_01a0000.cpp
+0x0172590,764,hard,game logic,37,0x06c51a0,src/families/mid/enemies/stalfosorange.cpp
 0x019bd20,764,hard,game logic,42,0x082eee0,src/families/lifted/at_0820000.cpp
 0x0cdc020,764,hard,game logic,14,,
 0x0eb6c00,764,hard,menus and screens,16,,
@@ -5974,7 +5959,7 @@ address,size,level,area,alike,relative,source
 0x0890d70,792,hard,game logic,49,0x08561d0,src/families/late/map_textures.cpp
 0x0af9f00,792,hard,game logic,32,0x04fd000,src/families/mid/walkers.cpp
 0x0c7a6b0,792,hard,game logic,49,0x0c364c0,src/families/lifted/at_0c30000.cpp
-0x0e547f0,792,hard,effects and sounds,31,0x02e0280,src/families/lifted/at_02e0000.cpp
+0x0e547f0,792,hard,effects and sounds,38,0x08914f0,src/families/lifted/at_0890000.cpp
 0x053dbb0,796,hard,game logic,17,,
 0x0dc89a0,796,hard,player,12,,
 0x00c12e0,800,hard,game logic,26,,
@@ -6445,7 +6430,7 @@ address,size,level,area,alike,relative,source
 0x0025730,1060,hard,game logic,13,,
 0x0059840,1060,hard,game logic,40,0x01daba0,src/families/actor/births_states.cpp
 0x00ed430,1060,hard,game logic,54,0x00d9690,src/families/late/item_shown.cpp
-0x0ab16a0,1060,hard,game logic,40,0x064b3b0,src/families/lifted/at_0640000.cpp
+0x0ab16a0,1060,hard,game logic,29,,
 0x0db2af0,1060,hard,player,42,0x0db3960,src/families/late/fishing.cpp
 0x0de20a0,1060,hard,player,34,0x0d9b150,src/families/actor/births_carried.cpp
 0x01b4820,1064,hard,game logic,60,0x06068d0,src/families/lifted/at_e060000.cpp
@@ -6710,7 +6695,7 @@ address,size,level,area,alike,relative,source
 0x04ebb10,1228,hard,game logic,59,0x06068d0,src/families/lifted/at_e060000.cpp
 0x091f600,1228,hard,game logic,63,0x0924940,src/families/late/actor_bowwow.cpp
 0x0b27f50,1228,hard,game logic,62,0x0c7c220,src/families/late/actor_grave.cpp
-0x0d4d4f0,1228,hard,game logic,39,0x0556070,src/families/actor/births_thrown.cpp
+0x0d4d4f0,1228,hard,game logic,24,,
 0x0da9be0,1228,hard,player,20,,
 0x0dc7020,1228,hard,player,32,0x052af90,src/families/actor/creators/made_52af90.cpp
 0x10b8f10,1228,hard,engine,34,0x0413ca0,src/families/mid/hooker_parts.cpp
@@ -6838,7 +6823,7 @@ address,size,level,area,alike,relative,source
 0x0dd9a10,1312,hard,player,33,0x0d9b150,src/families/actor/births_carried.cpp
 0x0e83390,1312,hard,menus and screens,24,,
 0x0731bb0,1316,hard,game logic,22,,
-0x0933960,1316,hard,game logic,43,0x07fa500,events/src/event/CenterCamera.cpp
+0x0933960,1316,hard,game logic,42,0x09c1b30,src/families/lib/play_animation.cpp
 0x0fd4a40,1316,hard,engine,41,0x1079dc0,src/engine/QuadVertices.cpp
 0x0fdb240,1316,hard,engine,35,0x1079350,src/engine/PostProcessResize.cpp
 0x1009f30,1316,hard,engine,21,,
@@ -7369,7 +7354,7 @@ address,size,level,area,alike,relative,source
 0x0ed11a0,1980,hard,menus and screens,29,,
 0x05a8990,1984,hard,game logic,52,0x06e6b40,src/families/mid/bosses/ghost_models.cpp
 0x0670ac0,1984,hard,game logic,13,,
-0x08a4470,1984,hard,game logic,41,0x062de60,src/families/mid/enemies/rope.cpp
+0x08a4470,1984,hard,game logic,41,0x0c738b0,src/families/mid/model_clips.cpp
 0x0d4e7d0,1984,hard,game logic,40,0x00d9690,src/families/late/item_shown.cpp
 0x0fcffd0,1984,hard,engine,44,0x014f050,src/families/component/resources.cpp
 0x102cea0,1984,hard,engine,39,0x0fde360,src/families/sdk/shader_shading.cpp

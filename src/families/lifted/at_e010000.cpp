@@ -87,6 +87,16 @@ __attribute__((used)) V4 f_10ce60(unsigned p0) {
 }
 }
 
+namespace at_173630 {
+struct C_173630_0 {
+    V4 m0;
+};
+__attribute__((used)) V4 f_173630(void* x0, unsigned p1) {
+    V4 q1_3 = vOne(0.0f);
+    return vAdd(vMix(vMix(vMix(vOne((float)(int)(!((int)p1 < 0) ? 1 : -1) * 0.5f), vOne(1.5f), 0, 4, 2, 3), q1_3, 0, 1, 4, 3), q1_3, 0, 1, 2, 4), ((C_173630_0*)&placeOf(x0))->m0);
+}
+}
+
 namespace at_183820 {
 struct C_183820;
 struct C_183820_1;
@@ -288,6 +298,7 @@ __attribute__((used)) void C_1d8990::f_1d8990() {
 
 }
 // family 0x010ce60 _ZN3per9at_10ce608f_10ce60Ej
+// family 0x0173630 _ZN3per9at_1736308f_173630EPvj
 // family 0x0183820 _ZN3per9at_1838208C_1838208f_183820Ev
 // family 0x019e9c0 _ZN3per9at_19e9c08C_19e9c08f_19e9c0EPNS0_10C_19e9c0_2E
 // family 0x01d8990 _ZN3per9at_1d89908C_1d89908f_1d8990Ev

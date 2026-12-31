@@ -524,6 +524,33 @@ void f_f24860(void* x0, C_f24860_0* x1) {
 }
 }
 
+namespace at_f25010 {
+struct C_f25010_2;
+struct C_f25010;
+struct C_f25010_1;
+struct C_f25010_2 {
+    void sub_0f60690(void*, void*, void*, unsigned, void*);
+};
+struct C_f25010 {
+    void f_f25010(void* x1, void* x2, void* x3, C_f25010_1* x4, void* x5);
+    char _0[0x400];
+    C_f25010_2 m400;
+};
+struct C_f25010_1 {
+    unsigned m0;
+    unsigned m4;
+};
+void C_f25010::f_f25010(void* x1, void* x2, void* x3, C_f25010_1* x4, void* x5) {
+        if (x4->m0 == 0) {
+        m400.sub_0f60690(x1, x2, x3, x4->m0, x5);
+    } else if (x4->m4 == 0) {
+        m400.sub_0f60690(x1, x2, x3, x4->m0, x5);
+    } else {
+        m400.sub_0f60690(x1, x2, x3, x4->m4, x5);
+    }
+}
+}
+
 namespace at_f25ef0 {
 struct C_f25ef0;
 struct C_f25ef0_2;
@@ -2068,6 +2095,7 @@ void C_f2fe90::f_f2fe90() {
 // family 0x0f22b80 _ZN3per9at_f22b808C_f22b808f_f22b80Ev
 // family 0x0f23750 _ZN3per9at_f237508f_f23750EPvPNS0_10C_f23750_3E
 // family 0x0f24860 _ZN3per9at_f248608f_f24860EPvPNS0_10C_f24860_0E
+// family 0x0f25010 _ZN3per9at_f250108C_f250108f_f25010EPvS2_S2_PNS0_10C_f25010_1ES2_
 // family 0x0f25ef0 _ZN3per9at_f25ef08C_f25ef08f_f25ef0EmPvjS2_
 // family 0x0f26220 _ZN3per9at_f262208C_f262208f_f26220EjPNS0_10C_f26220_1EjPNS0_10C_f26220_2E
 // family 0x0f26370 _ZN3per9at_f263708f_f26370EPNS0_10C_f26370_1E

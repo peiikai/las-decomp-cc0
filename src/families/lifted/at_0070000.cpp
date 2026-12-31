@@ -1225,6 +1225,39 @@ void* C_7a290::f_7a290() {
 }
 }
 
+namespace at_7a2c0 {
+struct C_7a2c0_2;
+struct C_7a2c0;
+struct C_7a2c0_1;
+struct C_7a2c0_3;
+struct C_7a2c0_2 {
+};
+struct C_7a2c0 {
+    void f_7a2c0();
+    char _0[0x118];
+    C_7a2c0_1* m118;
+    unsigned long m120;
+    char _128[0x1d0];
+    C_7a2c0_2 m2f8;
+};
+struct C_7a2c0_1 {
+    char _0[0x8];
+    C_7a2c0_3* m8;
+};
+struct C_7a2c0_3 {
+    void sub_007a6e0(void*, void*);
+};
+[[noreturn]] void lib__ZNKSt3__120__vector_base_commonILb1EE20__throw_out_of_rangeEv(void*) __asm__("_ZNKSt3__120__vector_base_commonILb1EE20__throw_out_of_rangeEv");
+void C_7a2c0::f_7a2c0() {
+    C_7a2c0_1* x8_1 = m118;
+    if ((unsigned long)((long)(m120 - (unsigned long)x8_1) >> 3) <= 1UL) {
+        lib__ZNKSt3__120__vector_base_commonILb1EE20__throw_out_of_rangeEv(&m118);
+    } else {
+        x8_1->m8->sub_007a6e0(&m2f8, this);
+    }
+}
+}
+
 namespace at_7be00 {
 struct C_7be00;
 struct C_7be00_1;
@@ -2073,6 +2106,7 @@ void C_7fd60::f_7fd60(C_7fd60_1* x1) {
 // family 0x0079b40 _ZN3per8at_79b407f_79b40EPvS1_
 // family 0x0079d80 _ZN3per8at_79d807C_79d807f_79d80EPNS0_9C_79d80_2E
 // family 0x007a290 _ZN3per8at_7a2907C_7a2907f_7a290Ev
+// family 0x007a2c0 _ZN3per8at_7a2c07C_7a2c07f_7a2c0Ev
 // family 0x007be00 _ZN3per8at_7be007C_7be007f_7be00EPNS0_9C_7be00_3E
 // family 0x007c1e0 _ZN3per8at_7c1e07C_7c1e07f_7c1e0Ev
 // family 0x007c240 _ZN3per8at_7c2407C_7c2407f_7c240EPvj

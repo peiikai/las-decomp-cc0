@@ -819,6 +819,36 @@ V4 C_d959e0::f_d959e0(unsigned long x1, bool p2) {
 }
 }
 
+namespace at_d96470 {
+struct C_d96470;
+struct C_d96470_1;
+struct C_d96470_2;
+struct C_d96470_3;
+struct C_d96470 {
+    unsigned f_d96470();
+    char _0[0x8];
+    C_d96470_2* m8;
+};
+struct C_d96470_1 {
+    C_d96470_3* m0;
+};
+struct C_d96470_2 {
+    char _0[0xc0];
+    unsigned char mc0;
+};
+struct C_d96470_3 {
+    char _0[0x84];
+    short m84;
+};
+extern __attribute__((aligned(8))) C_d96470_1 data_1cc1368;
+unsigned C_d96470::f_d96470() {
+    if (m8->mc0 == 2 && (int)data_1cc1368.m0->m84 < 1) {
+        return 1;
+    }
+    return 0;
+}
+}
+
 namespace at_d96540 {
 struct C_d96540;
 struct C_d96540_1;
@@ -1685,6 +1715,7 @@ void C_d9e180::f_d9e180(void* x1) {
 // family 0x0d958f0 _ZN3per9at_d958f08C_d958f08f_d958f0Ev
 // family 0x0d95980 _ZN3per9at_d959808C_d959808f_d95980EPNS0_10C_d95980_2E
 // family 0x0d959e0 _ZN3per9at_d959e08C_d959e08f_d959e0Emb
+// family 0x0d96470 _ZN3per9at_d964708C_d964708f_d96470Ev
 // family 0x0d96540 _ZN3per9at_d965408C_d965408f_d96540Ev
 // family 0x0d96560 _ZN3per9at_d965608C_d965608f_d96560Ev
 // family 0x0d972c0 _ZN3per9at_d972c08C_d972c08f_d972c0EPNS0_10C_d972c0_2E

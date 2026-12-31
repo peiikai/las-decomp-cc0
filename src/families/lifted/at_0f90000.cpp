@@ -993,6 +993,99 @@ void C_f98b40::f_f98b40() {
 }
 }
 
+namespace at_f98b90 {
+struct C_f98b90_0;
+struct C_f98b90_1;
+struct C_f98b90_2;
+struct C_f98b90_0 {
+    char _0[0x9c0];
+    float m9c0;
+};
+struct C_f98b90_1 {
+    char _0[0x9c0];
+    float m9c0;
+};
+struct C_f98b90_2 {
+    char _0[0x990];
+    float m990;
+    unsigned m994;
+    float m998;
+    char _99c[0x4];
+    float m9a0;
+    unsigned char m9a4;
+    unsigned char m9a5;
+    unsigned char m9a6;
+    char _9a7[0x9];
+    void* m9b0;
+    void* m9b8;
+};
+float sub_0f98f10(void*);
+float f_f98b90(C_f98b90_2* x0) {
+    float s0_2;
+    float s0_5;
+    float s1_2;
+    float s1_4;
+    C_f98b90_0* x8_12;
+    unsigned long x8_2;
+    unsigned x8_5;
+    C_f98b90_1* x8_7;
+    unsigned long x9_3;
+    x8_2 = x0->m9a6 - 1;
+    switch (x8_2) {
+    case 0: goto Lf98bb4;
+    case 1: goto Lf98c14;
+    case 2: goto Lf98bd0;
+    case 3: goto Lf98bf8;
+    default: goto Lf98bf4;
+    }
+Lf98bb4:;
+    x8_5 = x0->m9a4;
+    x9_3 = x0->m9a5;
+    if (x8_5 <= (unsigned)x9_3) {
+        goto Lf98c48;
+    }
+n2:;
+    x0->m9a6 = 2;
+    goto Lf98c5c;
+Lf98bd0:;
+    s1_2 = x0->m9a0 + x0->m990;
+    x8_7 = (C_f98b90_1*)((char*)x0 + ((unsigned long)x0->m9a4 << 2));
+    x0->m990 = s1_2;
+    s0_2 = x8_7->m9c0;
+    if (s1_2 <= s0_2) {
+        goto Lf98c38;
+    }
+Lf98bf4:;
+    return sub_0f98f10(x0);
+Lf98bf8:;
+    x0->m998 = 1.0f;
+    x0->m9a6 = 0;
+    x0->m9a0 = 0.05f;
+    return sub_0f98f10(x0);
+Lf98c14:;
+    s1_4 = x0->m9a0 + x0->m990;
+    x8_12 = (C_f98b90_0*)((char*)x0 + ((unsigned long)x0->m9a4 << 2));
+    x0->m990 = s1_4;
+    s0_2 = x8_12->m9c0;
+    if (!(s1_4 >= s0_2)) {
+        goto Lf98bf4;
+    }
+Lf98c38:;
+    x0->m990 = s0_2;
+    x0->m9a6 = 4;
+    return sub_0f98f10(x0);
+Lf98c48:;
+    s0_5 = -x0->m9a0;
+    x0->m9a6 = 3;
+    x0->m9a0 = s0_5;
+Lf98c5c:;
+    x0->m994 = *(unsigned*)((char*)((char*)x0 + (x9_3 << 2)) + 2496);
+    x0->m9b0 = x0->m9b8;
+    x0->m9a5 = x8_5;
+    return sub_0f98f10(x0);
+}
+}
+
 namespace at_f99610 {
 struct C_f99610_7;
 struct C_f99610;
@@ -2036,6 +2129,7 @@ void f_f9eb50() {
 // family 0x0f98520 _ZN3per9at_f985208C_f985208f_f98520Ev
 // family 0x0f98af0 _ZN3per9at_f98af08C_f98af08f_f98af0Ev
 // family 0x0f98b40 _ZN3per9at_f98b408C_f98b408f_f98b40Ev
+// family 0x0f98b90 _ZN3per9at_f98b908f_f98b90EPNS0_10C_f98b90_2E
 // family 0x0f99610 _ZN3per9at_f996108C_f996108f_f99610Ev
 // family 0x0f998c0 _ZN3per9at_f998c08C_f998c08f_f998c0Ev
 // family 0x0f998d0 _ZN3per9at_f998d08C_f998d08f_f998d0Ev

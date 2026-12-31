@@ -64,6 +64,97 @@ inline INLINE float notSet() { float f; return f; }
 template<class F> struct Guard { F f; bool on; inline INLINE ~Guard() { if (on) f(); } };
 
 namespace per {
+namespace at_3136a0 {
+struct C_3136a0_0;
+struct C_3136a0_1;
+struct C_3136a0_2;
+struct C_3136a0_4;
+struct C_3136a0_3;
+struct C_3136a0_0 {
+    char _0[0x58];
+    void* m58;
+};
+struct C_3136a0_1 {
+    void* m0;
+    unsigned long m8;
+};
+struct C_3136a0_2 {
+    void* m0;
+    unsigned long m8;
+};
+struct C_3136a0_4 {
+};
+struct C_3136a0_3 {
+    char _0[0xbc];
+    unsigned mbc;
+    unsigned char mc0;
+    char _c1[0xf2f];
+    C_3136a0_4 mff0;
+    char _ff1[0x5ff];
+    C_3136a0_0* m15f0;
+    char _15f8[0xa8];
+    void* m16a0;
+    char _16a8[0x7];
+    unsigned char m16af;
+};
+void sub_0300e40(void*, unsigned);
+void sub_10d4410(void*, void*, void*);
+void sub_10d4ee0(void*, void*, void*);
+extern char data_16bd11f;
+extern char data_16dc7b9;
+extern char data_16df782;
+void f_3136a0(C_3136a0_3* x0) {
+    void* x0_1;
+    void* x0_2;
+    C_3136a0_0* x20_1;
+    unsigned x8_5;
+    void* x8_8;
+    C_3136a0_1 fr10;
+    C_3136a0_2 fr0;
+    x0->m16a0 = nullptr;
+    x0->m16af = 0;
+    *(unsigned short*)((char*)x0 + 5805) = 0;
+    *(unsigned*)((char*)x0 + 5801) = 0;
+    if (x0->mc0 == 3) {
+        x8_5 = x0->mbc;
+        if (x8_5 != 1) {
+            if (x8_5 == 0) {
+                x20_1 = x0->m15f0;
+                x8_8 = &data_16bd11f;
+                fr0.m0 = x8_8;
+                fr0.m8 = 10;
+                x0_1 = x20_1->m58;
+                if (x0_1) {
+                    fr10.m0 = &data_16dc7b9;
+                    fr10.m8 = 5;
+                    sub_10d4ee0(x0_1, &fr10, &fr0);
+                    x0_2 = x20_1->m58;
+                    fr10.m0 = &data_16dc7b9;
+                    fr10.m8 = 5;
+                    sub_10d4410(x0_2, &fr10, &fr0);
+                }
+            }
+        } else {
+            x20_1 = x0->m15f0;
+            x8_8 = &data_16df782;
+            fr0.m0 = x8_8;
+            fr0.m8 = 10;
+            x0_1 = x20_1->m58;
+            if (x0_1) {
+                fr10.m0 = &data_16dc7b9;
+                fr10.m8 = 5;
+                sub_10d4ee0(x0_1, &fr10, &fr0);
+                x0_2 = x20_1->m58;
+                fr10.m0 = &data_16dc7b9;
+                fr10.m8 = 5;
+                sub_10d4410(x0_2, &fr10, &fr0);
+            }
+        }
+    }
+    sub_0300e40(&x0->mff0, 1);
+}
+}
+
 namespace at_314c70 {
 struct C_314c70;
 struct C_314c70_2;
@@ -490,6 +581,7 @@ LOCAL void f_31efd0(C_31efd0_1* x0) {
 }
 
 }
+// family 0x03136a0 _ZN3per9at_3136a08f_3136a0EPNS0_10C_3136a0_3E
 // family 0x0314c70 _ZN3per9at_314c708C_314c708f_314c70Ev
 // family 0x03173a0 _ZN3per9at_3173a08C_3173a08f_3173a0Ev
 // family 0x0317550 _ZN3per9at_3175508C_3175508f_317550Ev

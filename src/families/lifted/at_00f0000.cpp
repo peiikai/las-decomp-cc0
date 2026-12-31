@@ -429,6 +429,36 @@ n7:;
 }
 }
 
+namespace at_f3c40 {
+struct C_f3c40_0;
+struct C_f3c40_1;
+struct C_f3c40_0 {
+    float m0;
+};
+struct C_f3c40_1 {
+    void* m0;
+};
+C_f3c40_1* lib___cxa_allocate_exception(unsigned) noexcept __asm__("__cxa_allocate_exception");
+[[noreturn]] void lib___cxa_throw(unsigned, void*, void*) __asm__("__cxa_throw");
+void lib_placedv_6(void*, void*, void*, void*) __asm__("placedv:6");
+extern __attribute__((visibility("default"))) char lib__ZNSt9exceptionD2Ev __asm__("_ZNSt9exceptionD2Ev");
+extern char data_1b50240;
+extern char data_1b50260;
+float f_f3c40(void* x0, void* x1, void* x2, float s0) {
+    float s0_1;
+    unsigned char frc_ __attribute__((aligned(4)));
+    C_f3c40_0& frc = *(C_f3c40_0*)&frc_;
+    frc.m0 = s0;
+    if (x1) {
+        put<6, unsigned long, unsigned long>(x0, x1, (unsigned long)x2, (unsigned long)&frc);
+        return s0_1;
+    }
+    C_f3c40_1* x0_3 = lib___cxa_allocate_exception(8);
+    x0_3->m0 = &data_1b50240;
+    lib___cxa_throw((unsigned)(unsigned long)x0_3, &data_1b50260, (void*)(&lib__ZNSt9exceptionD2Ev));
+}
+}
+
 namespace at_f5960 {
 struct C_f5960_5;
 struct C_f5960_6;
@@ -1420,6 +1450,7 @@ void C_fe6b0::f_fe6b0(C_fe6b0_1* x1) noexcept {
 // family 0x00f13f0 _ZN3per8at_f13f07f_f13f0EPNS0_9C_f13f0_1E
 // family 0x00f1450 _ZN3per8at_f14507f_f1450EPNS0_9C_f1450_0EPNS0_9C_f1450_1E
 // family 0x00f1500 _ZN3per8at_f15007C_f15007f_f1500EPNS0_9C_f1500_3E
+// family 0x00f3c40 _ZN3per8at_f3c407f_f3c40EPvS1_S1_f
 // family 0x00f5960 _ZN3per8at_f59607C_f59607f_f5960EPNS0_9C_f5960_1EPNS0_9C_f5960_2EPNS0_9C_f5960_3EPNS0_9C_f5960_4E
 // family 0x00f6190 _ZN3per8at_f61907f_f6190EPvPNS0_9C_f6190_1EPNS0_9C_f6190_2E
 // family 0x00f6960 _ZN3per8at_f69607C_f69607f_f6960Ev

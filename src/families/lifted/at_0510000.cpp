@@ -395,6 +395,39 @@ void C_518770::f_518770(unsigned long x1, void* x2) {
 }
 }
 
+namespace at_5189b0 {
+struct C_5189b0;
+struct C_5189b0_1;
+struct C_5189b0_2;
+struct C_5189b0 {
+    unsigned long f_5189b0(C_5189b0_2* x1);
+    char _0[0x106d];
+    unsigned char m106d;
+};
+struct C_5189b0_1 {
+    char _0[0xd];
+    unsigned char md;
+};
+struct C_5189b0_2 {
+    char _0[0x20];
+    C_5189b0_1* m20;
+    void* m28;
+};
+unsigned long sub_00b3d40(unsigned, void*);
+unsigned long C_5189b0::f_5189b0(C_5189b0_2* x1) {
+    C_5189b0_1* x8_1 = x1->m20;
+    void* x1_1 = x1->m28;
+    unsigned long x0_2 = sub_00b3d40(x8_1->md, x1_1);
+    unsigned long x8_2 = (unsigned)x0_2 >> 8 & 255;
+    if (((unsigned)x0_2 & 255) == 1) {
+        unsigned t2 = m106d;
+        x0_2 = t2 != 11;
+        x8_2 = (t2 == 11 ? 0 : (unsigned)x8_2);
+    }
+    return (unsigned long long)x0_2 & 255 | ((unsigned long long)x8_2 << 8);
+}
+}
+
 namespace at_518df0 {
 struct C_518df0;
 struct C_518df0_1;
@@ -656,5 +689,6 @@ void C_51d120::f_51d120() {
 // family 0x0518120 _ZN3per9at_5181208C_5181208f_518120Ev
 // family 0x05182b0 _ZN3per9at_5182b08C_5182b08f_5182b0Ev
 // family 0x0518770 _ZN3per9at_5187708C_5187708f_518770EmPv
+// family 0x05189b0 _ZN3per9at_5189b08C_5189b08f_5189b0EPNS0_10C_5189b0_2E
 // family 0x0518df0 _ZN3per9at_518df08C_518df08f_518df0EPv
 // family 0x051d120 _ZN3per9at_51d1208C_51d1208f_51d120Ev

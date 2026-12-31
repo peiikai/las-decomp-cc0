@@ -63,7 +63,9 @@ struct Any; typedef void (Any::*Method)();
 inline INLINE float notSet() { float f; return f; }
 #define fundef notSet()          // a decimal argument the caller does not set
 template<class F> struct Guard { F f; bool on; inline INLINE ~Guard() { if (on) f(); } };
+#include "lib/vec.h"
 #include "actor/copies.h"
+#include "actor/vec_set.h"
 #include "actor/place_of.h"
 #define IMPORT __attribute__((visibility("default")))
 namespace nn { namespace util {
@@ -71,6 +73,40 @@ struct IMPORT Vector3f { static char ConstantZero; };
 }}
 
 namespace per {
+namespace at_74bc00 {
+struct C_74bc00;
+struct C_74bc00_1;
+struct C_74bc00 {
+    V4 f_74bc00();
+    char _0[0x80];
+    void* m80;
+    char _88[0x13c8];
+    float m1450;
+    char _1454[0x6c];
+    float m14c0;
+    char _14c4[0x6c];
+    float m1530;
+    char _1534[0x8c];
+    float m15c0;
+    char _15c4[0xc];
+    V4 m15d0;
+};
+struct C_74bc00_1 {
+    V4 m0;
+};
+__attribute__((used)) V4 C_74bc00::f_74bc00() {
+    V4 q0_5;
+    V4 q0_1 = vOne(m15c0);
+    if (vGet(q0_1, 0) > 0.0f) {
+        q0_5 = vMul(m15d0, vFour(q0_1, 0));
+    } else {
+        V4 q0_7 = vSub(vPut(vMix(vPut(vMake(0.0f, 0.0f, 0.0f, 0.0f), 0, m1450), vOne(m14c0), 0, 4, 2, 3), 2, m1530), ((C_74bc00_1*)&placeOf(m80))->m0);
+        q0_5 = vMix(vMul(q0_7, vAllU(1061997773)), vOne((vGet(vOne(m14c0), 0) - *(float*)((char*)((C_74bc00_1*)&placeOf(m80)) + 4)) * 0.800000011920929f), 0, 4, 2, 3);
+    }
+    return q0_5;
+}
+}
+
 namespace at_7b5920 {
 struct C_7b5920;
 struct C_7b5920_1;
@@ -219,5 +255,6 @@ __attribute__((used)) void C_7d20b0::f_7d20b0() {
 }
 
 }
+// family 0x074bc00 _ZN3per9at_74bc008C_74bc008f_74bc00Ev
 // family 0x07b5920 _ZN3per9at_7b59208C_7b59208f_7b5920Ev
 // family 0x07d20b0 _ZN3per9at_7d20b08C_7d20b08f_7d20b0Ev

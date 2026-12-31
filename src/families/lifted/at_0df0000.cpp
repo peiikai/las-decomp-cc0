@@ -1425,6 +1425,33 @@ unsigned f_df8fa0() noexcept {
 }
 }
 
+namespace at_dfacb0 {
+struct C_dfacb0_1;
+struct C_dfacb0_2;
+struct C_dfacb0;
+struct C_dfacb0_1 {
+    bool sub_0df81d0();
+};
+struct C_dfacb0_2 {
+    bool sub_0dfab10();
+};
+struct C_dfacb0 {
+    unsigned f_dfacb0();
+    char _0[0x5f00];
+    C_dfacb0_1 m5f00;
+    char _5f01[0x1f];
+    C_dfacb0_2 m5f20;
+};
+unsigned C_dfacb0::f_dfacb0() {
+    if (m5f00.sub_0df81d0()) {
+        if (m5f20.sub_0dfab10()) {
+            return 1;
+        }
+    }
+    return 0;
+}
+}
+
 namespace at_dfbbd0 {
 struct C_dfbbd0;
 struct C_dfbbd0_1;
@@ -2250,6 +2277,7 @@ void C_dffef0::f_dffef0(C_dffef0_1* x1) {
 // family 0x0df8670 _ZN3per9at_df86708f_df8670EPv
 // family 0x0df8f10 _ZN3per9at_df8f108C_df8f108f_df8f10Ev
 // family 0x0df8fa0 _ZN3per9at_df8fa08f_df8fa0Ev
+// family 0x0dfacb0 _ZN3per9at_dfacb08C_dfacb08f_dfacb0Ev
 // family 0x0dfbbd0 _ZN3per9at_dfbbd08C_dfbbd08f_dfbbd0EPNS0_10C_dfbbd0_2E
 // family 0x0dfc3e0 _ZN3per9at_dfc3e08f_dfc3e0Ev
 // family 0x0dfc460 _ZN3per9at_dfc4608C_dfc4608f_dfc460Ev

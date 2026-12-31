@@ -1362,6 +1362,32 @@ void f_fe6460(C_fe6460_2* x0) noexcept {
 }
 }
 
+namespace at_fe65b0 {
+struct C_fe65b0;
+struct C_fe65b0_1;
+struct C_fe65b0_2;
+struct C_fe65b0 {
+    unsigned f_fe65b0();
+    char _0[0x20];
+    C_fe65b0_1* m20;
+    C_fe65b0_1* m28;
+};
+struct C_fe65b0_1 {
+    C_fe65b0_2* m0;
+};
+struct C_fe65b0_2 {
+    char _0[0x68];
+    void* m68;
+};
+unsigned C_fe65b0::f_fe65b0() {
+    C_fe65b0_1* x8_1 = m20;
+    if (m28 != x8_1 && x8_1->m0->m68 != 0) {
+        return 1;
+    }
+    return 0;
+}
+}
+
 namespace at_fe65e0 {
 struct C_fe65e0;
 struct C_fe65e0_1;
@@ -3091,6 +3117,7 @@ void f_fef000() noexcept {
 // family 0x0fe6230 _ZN3per9at_fe62308C_fe62308f_fe6230Ef
 // family 0x0fe6240 _ZN3per9at_fe62408C_fe62408f_fe6240Ev
 // family 0x0fe6460 _ZN3per9at_fe64608f_fe6460EPNS0_10C_fe6460_2E
+// family 0x0fe65b0 _ZN3per9at_fe65b08C_fe65b08f_fe65b0Ev
 // family 0x0fe65e0 _ZN3per9at_fe65e08C_fe65e08f_fe65e0Ev
 // family 0x0fe6640 _ZN3per9at_fe66408C_fe66408f_fe6640Ev
 // family 0x0fe6750 _ZN3per9at_fe67508C_fe67508f_fe6750EPv

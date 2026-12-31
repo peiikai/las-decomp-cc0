@@ -1292,6 +1292,47 @@ L6a9ab8:;
 }
 }
 
+namespace at_6a9ce0 {
+struct C_6a9ce0_1;
+struct C_6a9ce0;
+struct C_6a9ce0_2;
+struct C_6a9ce0_1 {
+    void sub_06a8800(unsigned);
+};
+struct C_6a9ce0 {
+    bool sub_06ab740();
+    void f_6a9ce0();
+    char _0[0xff0];
+    C_6a9ce0_1 mff0;
+    char _ff1[0x51b];
+    unsigned m150c;
+    unsigned m1510;
+    unsigned m1514;
+    char _1518[0x10];
+    unsigned char m1528;
+    char _1529[0x57];
+    C_6a9ce0_2* m1580;
+};
+struct C_6a9ce0_2 {
+    char _0[0x28c];
+    float m28c;
+};
+LOCAL void C_6a9ce0::f_6a9ce0() {
+    unsigned x8_1 = m1510;
+    unsigned t2 = m150c;
+    unsigned x9_2 = x8_1 - t2;
+    unsigned x10_1 = m1514;
+    if (((int)(x8_1 - t2) < 0 ? -x9_2 : x9_2) <= ((int)(x10_1 - 0) < 0 ? -x10_1 : x10_1)) {
+        m150c = x8_1;
+        mff0.sub_06a8800(2);
+    } else {
+        if (!sub_06ab740() && m1528 != 0 && m1580->m28c <= 12.25f) {
+            mff0.sub_06a8800(3);
+        }
+    }
+}
+}
+
 namespace at_6a9d70 {
 struct C_6a9d70;
 struct C_6a9d70_1;
@@ -1865,6 +1906,7 @@ void C_6ac280::f_6ac280(unsigned long x1, unsigned long x2) {
 // family 0x06a92d0 _ZN3per9at_6a92d08C_6a92d08f_6a92d0Ev
 // family 0x06a9900 _ZN3per9at_6a99008C_6a99008f_6a9900Ev
 // family 0x06a99a0 _ZN3per9at_6a99a08C_6a99a08f_6a99a0Ev
+// family 0x06a9ce0 _ZN3per9at_6a9ce08C_6a9ce08f_6a9ce0Ev
 // family 0x06a9d70 _ZN3per9at_6a9d708C_6a9d708f_6a9d70Ev
 // family 0x06a9ea0 _ZN3per9at_6a9ea08C_6a9ea08f_6a9ea0Ev
 // family 0x06aa440 _ZN3per9at_6aa4408C_6aa4408f_6aa440Ev
