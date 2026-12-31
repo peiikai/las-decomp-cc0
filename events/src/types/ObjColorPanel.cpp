@@ -1,0 +1,50 @@
+// 0x0ad1950 _Z11createActorIL9ActorKind280E13ObjColorPanelENSt3__110shared_ptrI11SceneObjectEERKNS3_I5SceneEEPK10ActorParam
+// 0x0ad1a90 _ZN12ActorFactory6createI13ObjColorPanelEENSt3__110shared_ptrIT_EERKPK10ActorParamRKNS3_I5SceneEERKN3ore10StringViewE
+// 0x0ad1ec0 _ZNSt3__110shared_ptrI13ObjColorPanelED2Ev
+// 0x0ad1f20 _Z9makeActorI13ObjColorPanelENSt3__110shared_ptrIT_EERKPK10ActorParamRKN9ActorInit5PlaceE
+// 0x0ad1fc0 _ZNSt3__110shared_ptrI13ObjColorPanelE11make_sharedIJR9ActorInitEEES2_DpOT_
+// 0x0ad3920 _ZNK13ObjColorPanel6isTypeEPK8TypeInfo
+// 0x0ad3a50 _ZNK13ObjColorPanel8typeInfoEv
+// 0x0ad3a70 _ZN13ObjColorPanel12registerSelfEv
+// 0x0ad3f70 _Z6lockAsI13ObjColorPanel11SceneObjectENSt3__110shared_ptrIT_EERT0_
+// 0x0ad40a0 _ZN10UpdateList3addI13ObjColorPanelEEvRKNSt3__110shared_ptrIT_EE
+// 0x0ad41e0 _ZNSt3__110__function6__funcIZN10UpdateList3addI13ObjColorPanelEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED2Ev
+// 0x0ad4200 _ZNSt3__110__function6__funcIZN10UpdateList3addI13ObjColorPanelEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED0Ev
+// 0x0ad4240 _ZNKSt3__110__function6__funcIZN10UpdateList3addI13ObjColorPanelEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEv
+// 0x0ad42a0 _ZNKSt3__110__function6__funcIZN10UpdateList3addI13ObjColorPanelEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEPNS0_6__baseISI_EE
+// 0x0ad42e0 _ZNSt3__110__function6__funcIZN10UpdateList3addI13ObjColorPanelEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7destroyEv
+// 0x0ad42f0 _ZNSt3__110__function6__funcIZN10UpdateList3addI13ObjColorPanelEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE18destroy_deallocateEv
+// 0x0ad4320 _ZNSt3__110__function6__funcIZN10UpdateList3addI13ObjColorPanelEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEEclEv
+// 0x0ad4440 _ZN13ObjColorPanel14staticTypeInfoEv
+// 0x0ad52f0 _ZNSt3__120__shared_ptr_emplaceI13ObjColorPanelNS_9allocatorIS1_EEED2Ev
+// 0x0ad5320 _ZNSt3__120__shared_ptr_emplaceI13ObjColorPanelNS_9allocatorIS1_EEED0Ev
+// 0x0ad5360 _ZNSt3__120__shared_ptr_emplaceI13ObjColorPanelNS_9allocatorIS1_EEE16__on_zero_sharedEv
+// 0x0ad5370 _ZNSt3__120__shared_ptr_emplaceI13ObjColorPanelNS_9allocatorIS1_EEE21__on_zero_shared_weakEv
+#include "game/ActorFactory.h"
+
+struct Type_1cab3c8 : SceneObject {
+    Type_1cab3c8();
+    TYPE_INFO(Type_1cab3c8, SceneObject);
+};
+
+struct Type_1cab3e8 : Type_1cab3c8 {
+    Type_1cab3e8();
+    TYPE_INFO(Type_1cab3e8, Type_1cab3c8);
+};
+
+struct ObjColorPanel : Type_1cab3e8 {
+    ObjColorPanel();
+    explicit ObjColorPanel(const ActorInit& init);  // 0x0ad20f0
+    TYPE_INFO(ObjColorPanel, Type_1cab3e8);
+    using Lists = InUpdateList;
+    void registerSelf() override;
+    void finish() override;
+    ~ObjColorPanel() override;
+    void update();
+    char _b0[0x4c0];
+};
+
+template std::shared_ptr<SceneObject> createActor<ActorKind::ObjColorPanel, ObjColorPanel>(const std::shared_ptr<Scene>&, const ActorParam*);
+
+ObjColorPanel::ObjColorPanel() {}
+DEFINE_REGISTER_SELF(ObjColorPanel)

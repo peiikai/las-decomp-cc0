@@ -1,0 +1,49 @@
+// 0x0bc0450 _ZN20ObjHorseNeckPedestal14staticTypeInfoEv
+// 0x0bc04a0 _ZNSt3__110shared_ptrI20ObjHorseNeckPedestalED2Ev
+// 0x0bc0d60 _Z11createActorIL9ActorKind532E20ObjHorseNeckPedestalENSt3__110shared_ptrI11SceneObjectEERKNS3_I5SceneEEPK10ActorParam
+// 0x0bc0ea0 _ZN12ActorFactory6createI20ObjHorseNeckPedestalEENSt3__110shared_ptrIT_EERKPK10ActorParamRKNS3_I5SceneEERKN3ore10StringViewE
+// 0x0bc12d0 _Z9makeActorI20ObjHorseNeckPedestalENSt3__110shared_ptrIT_EERKPK10ActorParamRKN9ActorInit5PlaceE
+// 0x0bc1e30 _ZNK20ObjHorseNeckPedestal6isTypeEPK8TypeInfo
+// 0x0bc1f60 _ZNK20ObjHorseNeckPedestal8typeInfoEv
+// 0x0bc1f80 _ZN20ObjHorseNeckPedestal12registerSelfEv
+// 0x0bc3070 _Z6lockAsI20ObjHorseNeckPedestal11SceneObjectENSt3__110shared_ptrIT_EERT0_
+// 0x0bc31a0 _ZN10UpdateList3addI20ObjHorseNeckPedestalEEvRKNSt3__110shared_ptrIT_EE
+// 0x0bc32e0 _ZNSt3__110__function6__funcIZN10UpdateList3addI20ObjHorseNeckPedestalEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED2Ev
+// 0x0bc3300 _ZNSt3__110__function6__funcIZN10UpdateList3addI20ObjHorseNeckPedestalEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED0Ev
+// 0x0bc3340 _ZNKSt3__110__function6__funcIZN10UpdateList3addI20ObjHorseNeckPedestalEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEv
+// 0x0bc33a0 _ZNKSt3__110__function6__funcIZN10UpdateList3addI20ObjHorseNeckPedestalEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEPNS0_6__baseISI_EE
+// 0x0bc33e0 _ZNSt3__110__function6__funcIZN10UpdateList3addI20ObjHorseNeckPedestalEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7destroyEv
+// 0x0bc33f0 _ZNSt3__110__function6__funcIZN10UpdateList3addI20ObjHorseNeckPedestalEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE18destroy_deallocateEv
+// 0x0bc3420 _ZNSt3__110__function6__funcIZN10UpdateList3addI20ObjHorseNeckPedestalEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEEclEv
+// 0x0bc3e70 _ZNSt3__120__shared_ptr_emplaceI20ObjHorseNeckPedestalNS_9allocatorIS1_EEED2Ev
+// 0x0bc3ea0 _ZNSt3__120__shared_ptr_emplaceI20ObjHorseNeckPedestalNS_9allocatorIS1_EEED0Ev
+// 0x0bc3ee0 _ZNSt3__120__shared_ptr_emplaceI20ObjHorseNeckPedestalNS_9allocatorIS1_EEE16__on_zero_sharedEv
+// 0x0bc3ef0 _ZNSt3__120__shared_ptr_emplaceI20ObjHorseNeckPedestalNS_9allocatorIS1_EEE21__on_zero_shared_weakEv
+#include "game/ActorFactory.h"
+
+struct Type_1cab3c8 : SceneObject {
+    Type_1cab3c8();
+    TYPE_INFO(Type_1cab3c8, SceneObject);
+};
+
+struct Type_1cab3e8 : Type_1cab3c8 {
+    Type_1cab3e8();
+    TYPE_INFO(Type_1cab3e8, Type_1cab3c8);
+};
+
+struct ObjHorseNeckPedestal : Type_1cab3e8 {
+    ObjHorseNeckPedestal();
+    explicit ObjHorseNeckPedestal(const ActorInit& init);
+    TYPE_INFO(ObjHorseNeckPedestal, Type_1cab3e8);
+    using Lists = InUpdateList;
+    void registerSelf() override;
+    void finish() override;
+    ~ObjHorseNeckPedestal() override;
+    void update();
+    char _b0[0x240];
+};
+
+template std::shared_ptr<SceneObject> createActor<ActorKind::ObjHorseNeckPedestal, ObjHorseNeckPedestal>(const std::shared_ptr<Scene>&, const ActorParam*);
+
+ObjHorseNeckPedestal::ObjHorseNeckPedestal() {}
+DEFINE_REGISTER_SELF(ObjHorseNeckPedestal)

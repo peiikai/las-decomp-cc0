@@ -1,0 +1,50 @@
+// 0x002e550 _ZN13TagPopChecker14staticTypeInfoEv
+// 0x002e5f0 _ZNSt3__110shared_ptrI13TagPopCheckerED2Ev
+// 0x0e272a0 _Z11createActorIL9ActorKind441E13TagPopCheckerENSt3__110shared_ptrI11SceneObjectEERKNS3_I5SceneEEPK10ActorParam
+// 0x0e273e0 _ZN12ActorFactory6createI13TagPopCheckerEENSt3__110shared_ptrIT_EERKPK10ActorParamRKNS3_I5SceneEERKN3ore10StringViewE
+// 0x0e27810 _Z9makeActorI13TagPopCheckerENSt3__110shared_ptrIT_EERKPK10ActorParamRKN9ActorInit5PlaceE
+// 0x0e27b10 _ZNK13TagPopChecker6isTypeEPK8TypeInfo
+// 0x0e27c40 _ZNK13TagPopChecker8typeInfoEv
+// 0x0e27c60 _ZN13TagPopChecker12registerSelfEv
+// 0x0e28570 _Z6lockAsI13TagPopChecker11SceneObjectENSt3__110shared_ptrIT_EERT0_
+// 0x0e286a0 _ZN10UpdateList3addI13TagPopCheckerEEvRKNSt3__110shared_ptrIT_EE
+// 0x0e287b0 _ZNSt3__110__function6__funcIZN10UpdateList3addI13TagPopCheckerEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED2Ev
+// 0x0e287d0 _ZNSt3__110__function6__funcIZN10UpdateList3addI13TagPopCheckerEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED0Ev
+// 0x0e28810 _ZNKSt3__110__function6__funcIZN10UpdateList3addI13TagPopCheckerEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEv
+// 0x0e28870 _ZNKSt3__110__function6__funcIZN10UpdateList3addI13TagPopCheckerEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEPNS0_6__baseISI_EE
+// 0x0e288b0 _ZNSt3__110__function6__funcIZN10UpdateList3addI13TagPopCheckerEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7destroyEv
+// 0x0e288c0 _ZNSt3__110__function6__funcIZN10UpdateList3addI13TagPopCheckerEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE18destroy_deallocateEv
+// 0x0e288f0 _ZNSt3__110__function6__funcIZN10UpdateList3addI13TagPopCheckerEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEEclEv
+// 0x0e29280 _ZNSt3__120__shared_ptr_emplaceI13TagPopCheckerNS_9allocatorIS1_EEED2Ev
+// 0x0e292b0 _ZNSt3__120__shared_ptr_emplaceI13TagPopCheckerNS_9allocatorIS1_EEED0Ev
+// 0x0e292f0 _ZNSt3__120__shared_ptr_emplaceI13TagPopCheckerNS_9allocatorIS1_EEE16__on_zero_sharedEv
+// 0x0e29300 _ZNSt3__120__shared_ptr_emplaceI13TagPopCheckerNS_9allocatorIS1_EEE21__on_zero_shared_weakEv
+#include "game/ActorFactory.h"
+
+struct Type_1cab3c8 : SceneObject {
+    Type_1cab3c8();
+    TYPE_INFO(Type_1cab3c8, SceneObject);
+};
+
+struct Type_1cab3e8 : Type_1cab3c8 {
+    Type_1cab3e8();
+    TYPE_INFO(Type_1cab3e8, Type_1cab3c8);
+};
+
+struct TagPopChecker final : Type_1cab3e8 {
+    TagPopChecker();
+    explicit TagPopChecker(const ActorInit& init);
+    TYPE_INFO(TagPopChecker, Type_1cab3e8);
+    using Lists = InUpdateList;
+    void registerSelf() override;
+    void finish() override;
+    ~TagPopChecker() override;
+    void update();
+    int priority() const final { return mPriority; }
+    char _b0[0x220];
+};
+
+template std::shared_ptr<SceneObject> createActor<ActorKind::TagPopChecker, TagPopChecker>(const std::shared_ptr<Scene>&, const ActorParam*);
+
+TagPopChecker::TagPopChecker() {}
+DEFINE_REGISTER_SELF(TagPopChecker)

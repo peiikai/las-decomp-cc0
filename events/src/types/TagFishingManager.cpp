@@ -1,0 +1,51 @@
+// 0x0db59a0 _ZNSt3__110shared_ptrI17TagFishingManagerED2Ev
+// 0x0db6ce0 _ZN17TagFishingManager14staticTypeInfoEv
+// 0x0e15d50 _Z11createActorIL9ActorKind527E17TagFishingManagerENSt3__110shared_ptrI11SceneObjectEERKNS3_I5SceneEEPK10ActorParam
+// 0x0e15e90 _ZN12ActorFactory6createI17TagFishingManagerEENSt3__110shared_ptrIT_EERKPK10ActorParamRKNS3_I5SceneEERKN3ore10StringViewE
+// 0x0e162c0 _Z9makeActorI17TagFishingManagerENSt3__110shared_ptrIT_EERKPK10ActorParamRKN9ActorInit5PlaceE
+// 0x0e16360 _ZNSt3__110shared_ptrI17TagFishingManagerE11make_sharedIJR9ActorInitEEES2_DpOT_
+// 0x0e17b10 _ZNK17TagFishingManager6isTypeEPK8TypeInfo
+// 0x0e17c40 _ZNK17TagFishingManager8typeInfoEv
+// 0x0e17c60 _ZN17TagFishingManager12registerSelfEv
+// 0x0e17d30 _Z6lockAsI17TagFishingManager11SceneObjectENSt3__110shared_ptrIT_EERT0_
+// 0x0e17e60 _ZN10UpdateList3addI17TagFishingManagerEEvRKNSt3__110shared_ptrIT_EE
+// 0x0e17f70 _ZNSt3__110__function6__funcIZN10UpdateList3addI17TagFishingManagerEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED2Ev
+// 0x0e17f90 _ZNSt3__110__function6__funcIZN10UpdateList3addI17TagFishingManagerEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED0Ev
+// 0x0e17fd0 _ZNKSt3__110__function6__funcIZN10UpdateList3addI17TagFishingManagerEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEv
+// 0x0e18030 _ZNKSt3__110__function6__funcIZN10UpdateList3addI17TagFishingManagerEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEPNS0_6__baseISI_EE
+// 0x0e18070 _ZNSt3__110__function6__funcIZN10UpdateList3addI17TagFishingManagerEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7destroyEv
+// 0x0e18080 _ZNSt3__110__function6__funcIZN10UpdateList3addI17TagFishingManagerEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE18destroy_deallocateEv
+// 0x0e180b0 _ZNSt3__110__function6__funcIZN10UpdateList3addI17TagFishingManagerEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEEclEv
+// 0x0e1eca0 _ZNSt3__120__shared_ptr_emplaceI17TagFishingManagerNS_9allocatorIS1_EEED2Ev
+// 0x0e1ecd0 _ZNSt3__120__shared_ptr_emplaceI17TagFishingManagerNS_9allocatorIS1_EEED0Ev
+// 0x0e1ed10 _ZNSt3__120__shared_ptr_emplaceI17TagFishingManagerNS_9allocatorIS1_EEE16__on_zero_sharedEv
+// 0x0e1ed20 _ZNSt3__120__shared_ptr_emplaceI17TagFishingManagerNS_9allocatorIS1_EEE21__on_zero_shared_weakEv
+#include "game/ActorFactory.h"
+
+struct Type_1cab3c8 : SceneObject {
+    Type_1cab3c8();
+    TYPE_INFO(Type_1cab3c8, SceneObject);
+};
+
+struct Type_1cab3e8 : Type_1cab3c8 {
+    Type_1cab3e8();
+    TYPE_INFO(Type_1cab3e8, Type_1cab3c8);
+};
+
+struct TagFishingManager final : Type_1cab3e8 {
+    TagFishingManager();
+    explicit TagFishingManager(const ActorInit& init);  // 0x0e16490
+    TYPE_INFO(TagFishingManager, Type_1cab3e8);
+    using Lists = InUpdateList;
+    void registerSelf() override;
+    void finish() override;
+    ~TagFishingManager() override;
+    void update();
+    int priority() const final { return mPriority; }
+    char _b0[0x520];
+};
+
+template std::shared_ptr<SceneObject> createActor<ActorKind::TagFishingManager, TagFishingManager>(const std::shared_ptr<Scene>&, const ActorParam*);
+
+TagFishingManager::TagFishingManager() {}
+DEFINE_REGISTER_SELF(TagFishingManager)

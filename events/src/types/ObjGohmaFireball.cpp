@@ -1,0 +1,54 @@
+// 0x039a140 _ZN16ObjGohmaFireball14staticTypeInfoEv
+// 0x039a190 _ZNSt3__110shared_ptrI16ObjGohmaFireballED2Ev
+// 0x0b99970 _Z11createActorIL9ActorKind522E16ObjGohmaFireballENSt3__110shared_ptrI11SceneObjectEERKNS3_I5SceneEEPK10ActorParam
+// 0x0b99ab0 _ZN12ActorFactory6createI16ObjGohmaFireballEENSt3__110shared_ptrIT_EERKPK10ActorParamRKNS3_I5SceneEERKN3ore10StringViewE
+// 0x0b99ee0 _Z9makeActorI16ObjGohmaFireballENSt3__110shared_ptrIT_EERKPK10ActorParamRKN9ActorInit5PlaceE
+// 0x0b9a570 _ZNK16ObjGohmaFireball6isTypeEPK8TypeInfo
+// 0x0b9a6f0 _ZNK16ObjGohmaFireball8typeInfoEv
+// 0x0b9a710 _ZN16ObjGohmaFireball12registerSelfEv
+// 0x0b9a980 _Z6lockAsI16ObjGohmaFireball11SceneObjectENSt3__110shared_ptrIT_EERT0_
+// 0x0b9aab0 _ZN10UpdateList3addI16ObjGohmaFireballEEvRKNSt3__110shared_ptrIT_EE
+// 0x0b9abf0 _ZNSt3__110__function6__funcIZN10UpdateList3addI16ObjGohmaFireballEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED2Ev
+// 0x0b9ac10 _ZNSt3__110__function6__funcIZN10UpdateList3addI16ObjGohmaFireballEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED0Ev
+// 0x0b9ac50 _ZNKSt3__110__function6__funcIZN10UpdateList3addI16ObjGohmaFireballEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEv
+// 0x0b9acb0 _ZNKSt3__110__function6__funcIZN10UpdateList3addI16ObjGohmaFireballEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEPNS0_6__baseISI_EE
+// 0x0b9acf0 _ZNSt3__110__function6__funcIZN10UpdateList3addI16ObjGohmaFireballEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7destroyEv
+// 0x0b9ad00 _ZNSt3__110__function6__funcIZN10UpdateList3addI16ObjGohmaFireballEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE18destroy_deallocateEv
+// 0x0b9ad30 _ZNSt3__110__function6__funcIZN10UpdateList3addI16ObjGohmaFireballEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEEclEv
+// 0x0b9ad70 _ZNSt3__120__shared_ptr_emplaceI16ObjGohmaFireballNS_9allocatorIS1_EEED2Ev
+// 0x0b9ada0 _ZNSt3__120__shared_ptr_emplaceI16ObjGohmaFireballNS_9allocatorIS1_EEED0Ev
+// 0x0b9ade0 _ZNSt3__120__shared_ptr_emplaceI16ObjGohmaFireballNS_9allocatorIS1_EEE16__on_zero_sharedEv
+// 0x0b9adf0 _ZNSt3__120__shared_ptr_emplaceI16ObjGohmaFireballNS_9allocatorIS1_EEE21__on_zero_shared_weakEv
+#include "game/ActorFactory.h"
+
+struct Type_1cab3c8 : SceneObject {
+    Type_1cab3c8();
+    TYPE_INFO(Type_1cab3c8, SceneObject);
+};
+
+struct Type_1cab3e8 : Type_1cab3c8 {
+    Type_1cab3e8();
+    TYPE_INFO(Type_1cab3e8, Type_1cab3c8);
+};
+
+struct Type_1cadfb8 : Type_1cab3e8 {
+    Type_1cadfb8();
+    TYPE_INFO(Type_1cadfb8, Type_1cab3e8);
+};
+
+struct ObjGohmaFireball : Type_1cadfb8 {
+    ObjGohmaFireball();
+    explicit ObjGohmaFireball(const ActorInit& init);
+    TYPE_INFO(ObjGohmaFireball, Type_1cadfb8);
+    using Lists = InUpdateList;
+    void registerSelf() override;
+    void finish() override;
+    ~ObjGohmaFireball() override;
+    void update();
+    char _b0[0x270];
+};
+
+template std::shared_ptr<SceneObject> createActor<ActorKind::ObjGohmaFireball, ObjGohmaFireball>(const std::shared_ptr<Scene>&, const ActorParam*);
+
+ObjGohmaFireball::ObjGohmaFireball() {}
+DEFINE_REGISTER_SELF(ObjGohmaFireball)

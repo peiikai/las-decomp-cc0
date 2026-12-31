@@ -1,0 +1,50 @@
+// 0x0a49760 _ZNSt3__110shared_ptrI11ObjShopItemED2Ev
+// 0x0a4de00 _ZN11ObjShopItem14staticTypeInfoEv
+// 0x0c5db30 _Z11createActorIL9ActorKind463E11ObjShopItemENSt3__110shared_ptrI11SceneObjectEERKNS3_I5SceneEEPK10ActorParam
+// 0x0c5dc70 _ZN12ActorFactory6createI11ObjShopItemEENSt3__110shared_ptrIT_EERKPK10ActorParamRKNS3_I5SceneEERKN3ore10StringViewE
+// 0x0c5e0a0 _Z9makeActorI11ObjShopItemENSt3__110shared_ptrIT_EERKPK10ActorParamRKN9ActorInit5PlaceE
+// 0x0c5e140 _ZNSt3__110shared_ptrI11ObjShopItemE11make_sharedIJR9ActorInitEEES2_DpOT_
+// 0x0c5f7b0 _ZNK11ObjShopItem6isTypeEPK8TypeInfo
+// 0x0c5f8e0 _ZNK11ObjShopItem8typeInfoEv
+// 0x0c5f900 _ZN11ObjShopItem12registerSelfEv
+// 0x0c5f9f0 _Z6lockAsI11ObjShopItem11SceneObjectENSt3__110shared_ptrIT_EERT0_
+// 0x0c5fb20 _ZN10UpdateList3addI11ObjShopItemEEvRKNSt3__110shared_ptrIT_EE
+// 0x0c5fc60 _ZNSt3__110__function6__funcIZN10UpdateList3addI11ObjShopItemEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED2Ev
+// 0x0c5fc80 _ZNSt3__110__function6__funcIZN10UpdateList3addI11ObjShopItemEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED0Ev
+// 0x0c5fcc0 _ZNKSt3__110__function6__funcIZN10UpdateList3addI11ObjShopItemEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEv
+// 0x0c5fd20 _ZNKSt3__110__function6__funcIZN10UpdateList3addI11ObjShopItemEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEPNS0_6__baseISI_EE
+// 0x0c5fd60 _ZNSt3__110__function6__funcIZN10UpdateList3addI11ObjShopItemEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7destroyEv
+// 0x0c5fd70 _ZNSt3__110__function6__funcIZN10UpdateList3addI11ObjShopItemEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE18destroy_deallocateEv
+// 0x0c5fda0 _ZNSt3__110__function6__funcIZN10UpdateList3addI11ObjShopItemEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEEclEv
+// 0x0c63e10 _ZNSt3__120__shared_ptr_emplaceI11ObjShopItemNS_9allocatorIS1_EEED2Ev
+// 0x0c63e40 _ZNSt3__120__shared_ptr_emplaceI11ObjShopItemNS_9allocatorIS1_EEED0Ev
+// 0x0c63e80 _ZNSt3__120__shared_ptr_emplaceI11ObjShopItemNS_9allocatorIS1_EEE16__on_zero_sharedEv
+// 0x0c63e90 _ZNSt3__120__shared_ptr_emplaceI11ObjShopItemNS_9allocatorIS1_EEE21__on_zero_shared_weakEv
+#include "game/ActorFactory.h"
+
+struct Type_1cab3c8 : SceneObject {
+    Type_1cab3c8();
+    TYPE_INFO(Type_1cab3c8, SceneObject);
+};
+
+struct Type_1cab3e8 : Type_1cab3c8 {
+    Type_1cab3e8();
+    TYPE_INFO(Type_1cab3e8, Type_1cab3c8);
+};
+
+struct ObjShopItem : Type_1cab3e8 {
+    ObjShopItem();
+    explicit ObjShopItem(const ActorInit& init);  // 0x0c5e270
+    TYPE_INFO(ObjShopItem, Type_1cab3e8);
+    using Lists = InUpdateList;
+    void registerSelf() override;
+    void finish() override;
+    ~ObjShopItem() override;
+    void update();
+    char _b0[0x540];
+};
+
+template std::shared_ptr<SceneObject> createActor<ActorKind::ObjShopItem, ObjShopItem>(const std::shared_ptr<Scene>&, const ActorParam*);
+
+ObjShopItem::ObjShopItem() {}
+DEFINE_REGISTER_SELF(ObjShopItem)

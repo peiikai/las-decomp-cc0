@@ -1,0 +1,28 @@
+// 0x0e38c30 _ZNK12Type_1cab3186isTypeEPK8TypeInfo
+// 0x0e38d70 _ZNK12Type_1cab3188typeInfoEv
+// 0x0e38dd0 _ZN12Type_1cab31812registerSelfEv
+// 0x0e38f00 _Z6lockAsI12Type_1cab31811SceneObjectENSt3__110shared_ptrIT_EERT0_
+// 0x0e39060 _ZN10UpdateList3addI12Type_1cab318EEvRKNSt3__110shared_ptrIT_EE
+// 0x0e391c0 _ZNSt3__110__function6__funcIZN10UpdateList3addI12Type_1cab318EEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED2Ev
+// 0x0e39230 _ZNSt3__110__function6__funcIZN10UpdateList3addI12Type_1cab318EEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED0Ev
+// 0x0e392a0 _ZNKSt3__110__function6__funcIZN10UpdateList3addI12Type_1cab318EEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEv
+// 0x0e39300 _ZNKSt3__110__function6__funcIZN10UpdateList3addI12Type_1cab318EEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEPNS0_6__baseISI_EE
+// 0x0e39340 _ZNSt3__110__function6__funcIZN10UpdateList3addI12Type_1cab318EEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7destroyEv
+// 0x0e393a0 _ZNSt3__110__function6__funcIZN10UpdateList3addI12Type_1cab318EEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE18destroy_deallocateEv
+// 0x0e39400 _ZNSt3__110__function6__funcIZN10UpdateList3addI12Type_1cab318EEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEEclEv
+#include "game/SceneObject.h"
+
+struct Type_1cab328 : SceneObject {
+    Type_1cab328();
+    TYPE_INFO(Type_1cab328, SceneObject);
+};
+
+struct Type_1cab318 : Type_1cab328 {
+    Type_1cab318();
+    TYPE_INFO(Type_1cab318, Type_1cab328);
+    REGISTER_SELF(Type_1cab318, InUpdateList)
+    void update();
+    int priority() const final { return mPriority; }
+};
+
+Type_1cab318::Type_1cab318() {}

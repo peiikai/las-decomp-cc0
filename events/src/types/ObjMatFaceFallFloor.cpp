@@ -1,0 +1,54 @@
+// 0x007a380 _ZN19ObjMatFaceFallFloor14staticTypeInfoEv
+// 0x007a4a0 _ZNSt3__110shared_ptrI19ObjMatFaceFallFloorED2Ev
+// 0x0c0c840 _Z11createActorIL9ActorKind520E19ObjMatFaceFallFloorENSt3__110shared_ptrI11SceneObjectEERKNS3_I5SceneEEPK10ActorParam
+// 0x0c0c980 _ZN12ActorFactory6createI19ObjMatFaceFallFloorEENSt3__110shared_ptrIT_EERKPK10ActorParamRKNS3_I5SceneEERKN3ore10StringViewE
+// 0x0c0cdb0 _Z9makeActorI19ObjMatFaceFallFloorENSt3__110shared_ptrIT_EERKPK10ActorParamRKN9ActorInit5PlaceE
+// 0x0c0ce50 _ZNSt3__110shared_ptrI19ObjMatFaceFallFloorE11make_sharedIJR9ActorInitEEES2_DpOT_
+// 0x0c0dd70 _ZNK19ObjMatFaceFallFloor6isTypeEPK8TypeInfo
+// 0x0c0dea0 _ZNK19ObjMatFaceFallFloor8typeInfoEv
+// 0x0c0dec0 _ZN19ObjMatFaceFallFloor12registerSelfEv
+// 0x0c0e470 _Z6lockAsI19ObjMatFaceFallFloor11SceneObjectENSt3__110shared_ptrIT_EERT0_
+// 0x0c0e5a0 _ZN10UpdateList3addI19ObjMatFaceFallFloorEEvRKNSt3__110shared_ptrIT_EE
+// 0x0c0e6e0 _ZNSt3__110__function6__funcIZN10UpdateList3addI19ObjMatFaceFallFloorEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED2Ev
+// 0x0c0e700 _ZNSt3__110__function6__funcIZN10UpdateList3addI19ObjMatFaceFallFloorEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED0Ev
+// 0x0c0e740 _ZNKSt3__110__function6__funcIZN10UpdateList3addI19ObjMatFaceFallFloorEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEv
+// 0x0c0e7a0 _ZNKSt3__110__function6__funcIZN10UpdateList3addI19ObjMatFaceFallFloorEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEPNS0_6__baseISI_EE
+// 0x0c0e7e0 _ZNSt3__110__function6__funcIZN10UpdateList3addI19ObjMatFaceFallFloorEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7destroyEv
+// 0x0c0e7f0 _ZNSt3__110__function6__funcIZN10UpdateList3addI19ObjMatFaceFallFloorEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE18destroy_deallocateEv
+// 0x0c0e820 _ZNSt3__110__function6__funcIZN10UpdateList3addI19ObjMatFaceFallFloorEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEEclEv
+// 0x0c0f4e0 _ZNSt3__120__shared_ptr_emplaceI19ObjMatFaceFallFloorNS_9allocatorIS1_EEED2Ev
+// 0x0c0f510 _ZNSt3__120__shared_ptr_emplaceI19ObjMatFaceFallFloorNS_9allocatorIS1_EEED0Ev
+// 0x0c0f550 _ZNSt3__120__shared_ptr_emplaceI19ObjMatFaceFallFloorNS_9allocatorIS1_EEE16__on_zero_sharedEv
+// 0x0c0f560 _ZNSt3__120__shared_ptr_emplaceI19ObjMatFaceFallFloorNS_9allocatorIS1_EEE21__on_zero_shared_weakEv
+#include "game/ActorFactory.h"
+#include "game/StateMachine.h"
+
+struct Type_1cab3c8 : SceneObject {
+    Type_1cab3c8();
+    TYPE_INFO(Type_1cab3c8, SceneObject);
+};
+
+struct Type_1cab3e8 : Type_1cab3c8 {
+    Type_1cab3e8();
+    TYPE_INFO(Type_1cab3e8, Type_1cab3c8);
+};
+
+class Owner_0c0e870;
+struct ObjMatFaceFallFloor : Type_1cab3e8 {
+    ObjMatFaceFallFloor();
+    explicit ObjMatFaceFallFloor(const ActorInit& init);  // 0x0c0cf80
+    TYPE_INFO(ObjMatFaceFallFloor, Type_1cab3e8);
+    using Lists = InUpdateList;
+    void registerSelf() override;
+    void finish() override;
+    ~ObjMatFaceFallFloor() override;
+    char _b0[0x200];
+    StateMachine<Owner_0c0e870, 5> mStates;  // 0x2b0
+    void update() { mStates.update(); }
+    char _end[0x230 - sizeof(mStates)];
+};
+
+template std::shared_ptr<SceneObject> createActor<ActorKind::ObjMatFaceFallFloor, ObjMatFaceFallFloor>(const std::shared_ptr<Scene>&, const ActorParam*);
+
+ObjMatFaceFallFloor::ObjMatFaceFallFloor() {}
+DEFINE_REGISTER_SELF(ObjMatFaceFallFloor)

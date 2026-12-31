@@ -1,0 +1,49 @@
+// 0x0d88e00 _Z11createActorIL9ActorKind508E15PlayerSwordBeamENSt3__110shared_ptrI11SceneObjectEERKNS3_I5SceneEEPK10ActorParam
+// 0x0d88f30 _ZN12ActorFactory6createI15PlayerSwordBeamEENSt3__110shared_ptrIT_EERKPK10ActorParamRKNS3_I5SceneEERKN3ore10StringViewE
+// 0x0d893e0 _Z9makeActorI15PlayerSwordBeamENSt3__110shared_ptrIT_EERKPK10ActorParamRKN9ActorInit5PlaceE
+// 0x0d89480 _ZNSt3__110shared_ptrI15PlayerSwordBeamE11make_sharedIJR9ActorInitEEES2_DpOT_
+// 0x0d8b340 _ZNK15PlayerSwordBeam6isTypeEPK8TypeInfo
+// 0x0d8b4d0 _ZNK15PlayerSwordBeam8typeInfoEv
+// 0x0d8b530 _ZN15PlayerSwordBeam12registerSelfEv
+// 0x0d8b7f0 _Z6lockAsI15PlayerSwordBeam11SceneObjectENSt3__110shared_ptrIT_EERT0_
+// 0x0d8b950 _ZN10UpdateList3addI15PlayerSwordBeamEEvRKNSt3__110shared_ptrIT_EE
+// 0x0d8bab0 _ZNSt3__110__function6__funcIZN10UpdateList3addI15PlayerSwordBeamEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED2Ev
+// 0x0d8bb20 _ZNSt3__110__function6__funcIZN10UpdateList3addI15PlayerSwordBeamEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED0Ev
+// 0x0d8bb90 _ZNKSt3__110__function6__funcIZN10UpdateList3addI15PlayerSwordBeamEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEv
+// 0x0d8bbf0 _ZNKSt3__110__function6__funcIZN10UpdateList3addI15PlayerSwordBeamEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEPNS0_6__baseISI_EE
+// 0x0d8bc30 _ZNSt3__110__function6__funcIZN10UpdateList3addI15PlayerSwordBeamEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7destroyEv
+// 0x0d8bc90 _ZNSt3__110__function6__funcIZN10UpdateList3addI15PlayerSwordBeamEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE18destroy_deallocateEv
+// 0x0d8bcf0 _ZNSt3__110__function6__funcIZN10UpdateList3addI15PlayerSwordBeamEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEEclEv
+// 0x0d8c6d0 _ZNSt3__120__shared_ptr_emplaceI15PlayerSwordBeamNS_9allocatorIS1_EEED2Ev
+// 0x0d8c700 _ZNSt3__120__shared_ptr_emplaceI15PlayerSwordBeamNS_9allocatorIS1_EEED0Ev
+// 0x0d8c740 _ZNSt3__120__shared_ptr_emplaceI15PlayerSwordBeamNS_9allocatorIS1_EEE16__on_zero_sharedEv
+// 0x0d8c750 _ZNSt3__120__shared_ptr_emplaceI15PlayerSwordBeamNS_9allocatorIS1_EEE21__on_zero_shared_weakEv
+#include "game/ActorFactory.h"
+
+struct Type_1cab3c8 : SceneObject {
+    Type_1cab3c8();
+    TYPE_INFO(Type_1cab3c8, SceneObject);
+};
+
+struct Type_1cab3e8 : Type_1cab3c8 {
+    Type_1cab3e8();
+    TYPE_INFO(Type_1cab3e8, Type_1cab3c8);
+};
+
+struct PlayerSwordBeam final : Type_1cab3e8 {
+    PlayerSwordBeam();
+    explicit PlayerSwordBeam(const ActorInit& init);  // 0x0d895b0
+    TYPE_INFO(PlayerSwordBeam, Type_1cab3e8);
+    using Lists = InUpdateList;
+    void registerSelf() override;
+    void finish() override;
+    ~PlayerSwordBeam() override;
+    void update();
+    int priority() const final { return mPriority; }
+    char _b0[0x3e0];
+};
+
+template std::shared_ptr<SceneObject> createActor<ActorKind::PlayerSwordBeam, PlayerSwordBeam>(const std::shared_ptr<Scene>&, const ActorParam*);
+
+PlayerSwordBeam::PlayerSwordBeam() {}
+DEFINE_REGISTER_SELF(PlayerSwordBeam)

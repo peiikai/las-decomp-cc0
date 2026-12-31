@@ -1,0 +1,50 @@
+// 0x0b34580 _Z11createActorIL9ActorKind243E18ObjDungeonWarpHoleENSt3__110shared_ptrI11SceneObjectEERKNS3_I5SceneEEPK10ActorParam
+// 0x0b346c0 _ZN12ActorFactory6createI18ObjDungeonWarpHoleEENSt3__110shared_ptrIT_EERKPK10ActorParamRKNS3_I5SceneEERKN3ore10StringViewE
+// 0x0b34af0 _ZNSt3__110shared_ptrI18ObjDungeonWarpHoleED2Ev
+// 0x0b34b50 _Z9makeActorI18ObjDungeonWarpHoleENSt3__110shared_ptrIT_EERKPK10ActorParamRKN9ActorInit5PlaceE
+// 0x0b34bf0 _ZNSt3__110shared_ptrI18ObjDungeonWarpHoleE11make_sharedIJR9ActorInitEEES2_DpOT_
+// 0x0b35e60 _ZNK18ObjDungeonWarpHole6isTypeEPK8TypeInfo
+// 0x0b35f90 _ZNK18ObjDungeonWarpHole8typeInfoEv
+// 0x0b35fb0 _ZN18ObjDungeonWarpHole12registerSelfEv
+// 0x0b367d0 _Z6lockAsI18ObjDungeonWarpHole11SceneObjectENSt3__110shared_ptrIT_EERT0_
+// 0x0b36900 _ZN10UpdateList3addI18ObjDungeonWarpHoleEEvRKNSt3__110shared_ptrIT_EE
+// 0x0b36a40 _ZNSt3__110__function6__funcIZN10UpdateList3addI18ObjDungeonWarpHoleEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED2Ev
+// 0x0b36a60 _ZNSt3__110__function6__funcIZN10UpdateList3addI18ObjDungeonWarpHoleEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED0Ev
+// 0x0b36aa0 _ZNKSt3__110__function6__funcIZN10UpdateList3addI18ObjDungeonWarpHoleEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEv
+// 0x0b36b00 _ZNKSt3__110__function6__funcIZN10UpdateList3addI18ObjDungeonWarpHoleEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEPNS0_6__baseISI_EE
+// 0x0b36b40 _ZNSt3__110__function6__funcIZN10UpdateList3addI18ObjDungeonWarpHoleEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7destroyEv
+// 0x0b36b50 _ZNSt3__110__function6__funcIZN10UpdateList3addI18ObjDungeonWarpHoleEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE18destroy_deallocateEv
+// 0x0b36b80 _ZNSt3__110__function6__funcIZN10UpdateList3addI18ObjDungeonWarpHoleEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEEclEv
+// 0x0b36cc0 _ZN18ObjDungeonWarpHole14staticTypeInfoEv
+// 0x0b3a0d0 _ZNSt3__120__shared_ptr_emplaceI18ObjDungeonWarpHoleNS_9allocatorIS1_EEED2Ev
+// 0x0b3a100 _ZNSt3__120__shared_ptr_emplaceI18ObjDungeonWarpHoleNS_9allocatorIS1_EEED0Ev
+// 0x0b3a140 _ZNSt3__120__shared_ptr_emplaceI18ObjDungeonWarpHoleNS_9allocatorIS1_EEE16__on_zero_sharedEv
+// 0x0b3a150 _ZNSt3__120__shared_ptr_emplaceI18ObjDungeonWarpHoleNS_9allocatorIS1_EEE21__on_zero_shared_weakEv
+#include "game/ActorFactory.h"
+
+struct Type_1cab3c8 : SceneObject {
+    Type_1cab3c8();
+    TYPE_INFO(Type_1cab3c8, SceneObject);
+};
+
+struct Type_1cab3e8 : Type_1cab3c8 {
+    Type_1cab3e8();
+    TYPE_INFO(Type_1cab3e8, Type_1cab3c8);
+};
+
+struct ObjDungeonWarpHole : Type_1cab3e8 {
+    ObjDungeonWarpHole();
+    explicit ObjDungeonWarpHole(const ActorInit& init);  // 0x0b34d20
+    TYPE_INFO(ObjDungeonWarpHole, Type_1cab3e8);
+    using Lists = InUpdateList;
+    void registerSelf() override;
+    void finish() override;
+    ~ObjDungeonWarpHole() override;
+    void update();
+    char _b0[0x4a0];
+};
+
+template std::shared_ptr<SceneObject> createActor<ActorKind::ObjDungeonWarpHole, ObjDungeonWarpHole>(const std::shared_ptr<Scene>&, const ActorParam*);
+
+ObjDungeonWarpHole::ObjDungeonWarpHole() {}
+DEFINE_REGISTER_SELF(ObjDungeonWarpHole)

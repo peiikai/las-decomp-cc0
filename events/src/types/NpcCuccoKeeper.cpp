@@ -1,0 +1,48 @@
+// 0x097d930 _ZNSt3__110shared_ptrI14NpcCuccoKeeperED2Ev
+// 0x097daa0 _ZN14NpcCuccoKeeper14staticTypeInfoEv
+// 0x0980370 _Z11createActorIL9ActorKind386E14NpcCuccoKeeperENSt3__110shared_ptrI11SceneObjectEERKNS3_I5SceneEEPK10ActorParam
+// 0x09804b0 _ZN12ActorFactory6createI14NpcCuccoKeeperEENSt3__110shared_ptrIT_EERKPK10ActorParamRKNS3_I5SceneEERKN3ore10StringViewE
+// 0x09808e0 _Z9makeActorI14NpcCuccoKeeperENSt3__110shared_ptrIT_EERKPK10ActorParamRKN9ActorInit5PlaceE
+// 0x0980980 _ZNSt3__110shared_ptrI14NpcCuccoKeeperE11make_sharedIJR9ActorInitEEES2_DpOT_
+// 0x09812f0 _ZNK14NpcCuccoKeeper6isTypeEPK8TypeInfo
+// 0x0981420 _ZNK14NpcCuccoKeeper8typeInfoEv
+// 0x0981440 _ZN14NpcCuccoKeeper12registerSelfEv
+// 0x0981980 _Z6lockAsI14NpcCuccoKeeper11SceneObjectENSt3__110shared_ptrIT_EERT0_
+// 0x0981ab0 _ZN10UpdateList3addI14NpcCuccoKeeperEEvRKNSt3__110shared_ptrIT_EE
+// 0x0981bf0 _ZNSt3__110__function6__funcIZN10UpdateList3addI14NpcCuccoKeeperEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED2Ev
+// 0x0981c10 _ZNSt3__110__function6__funcIZN10UpdateList3addI14NpcCuccoKeeperEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED0Ev
+// 0x0981c50 _ZNKSt3__110__function6__funcIZN10UpdateList3addI14NpcCuccoKeeperEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEv
+// 0x0981cb0 _ZNKSt3__110__function6__funcIZN10UpdateList3addI14NpcCuccoKeeperEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEPNS0_6__baseISI_EE
+// 0x0981cf0 _ZNSt3__110__function6__funcIZN10UpdateList3addI14NpcCuccoKeeperEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7destroyEv
+// 0x0981d00 _ZNSt3__110__function6__funcIZN10UpdateList3addI14NpcCuccoKeeperEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE18destroy_deallocateEv
+// 0x0981d30 _ZNSt3__110__function6__funcIZN10UpdateList3addI14NpcCuccoKeeperEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEEclEv
+// 0x0984bc0 _ZNSt3__120__shared_ptr_emplaceI14NpcCuccoKeeperNS_9allocatorIS1_EEE16__on_zero_sharedEv
+// 0x0984bd0 _ZNSt3__120__shared_ptr_emplaceI14NpcCuccoKeeperNS_9allocatorIS1_EEE21__on_zero_shared_weakEv
+#include "game/ActorFactory.h"
+
+struct Type_1cab3c8 : SceneObject {
+    Type_1cab3c8();
+    TYPE_INFO(Type_1cab3c8, SceneObject);
+};
+
+struct Type_1cab3e8 : Type_1cab3c8 {
+    Type_1cab3e8();
+    TYPE_INFO(Type_1cab3e8, Type_1cab3c8);
+};
+
+struct NpcCuccoKeeper : Type_1cab3e8 {
+    NpcCuccoKeeper();
+    explicit NpcCuccoKeeper(const ActorInit& init);  // 0x0980ab0
+    TYPE_INFO(NpcCuccoKeeper, Type_1cab3e8);
+    using Lists = InUpdateList;
+    void registerSelf() override;
+    void finish() override;
+    ~NpcCuccoKeeper() override;
+    void update();
+    char _b0[0x350];
+};
+
+template std::shared_ptr<SceneObject> createActor<ActorKind::NpcCuccoKeeper, NpcCuccoKeeper>(const std::shared_ptr<Scene>&, const ActorParam*);
+
+NpcCuccoKeeper::NpcCuccoKeeper() {}
+DEFINE_REGISTER_SELF(NpcCuccoKeeper)

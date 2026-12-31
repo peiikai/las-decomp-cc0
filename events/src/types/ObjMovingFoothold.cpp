@@ -1,0 +1,50 @@
+// 0x0c157f0 _Z11createActorIL9ActorKind270E17ObjMovingFootholdENSt3__110shared_ptrI11SceneObjectEERKNS3_I5SceneEEPK10ActorParam
+// 0x0c15930 _ZN12ActorFactory6createI17ObjMovingFootholdEENSt3__110shared_ptrIT_EERKPK10ActorParamRKNS3_I5SceneEERKN3ore10StringViewE
+// 0x0c15d60 _ZNSt3__110shared_ptrI17ObjMovingFootholdED2Ev
+// 0x0c15dc0 _Z9makeActorI17ObjMovingFootholdENSt3__110shared_ptrIT_EERKPK10ActorParamRKN9ActorInit5PlaceE
+// 0x0c15e60 _ZNSt3__110shared_ptrI17ObjMovingFootholdE11make_sharedIJR9ActorInitEEES2_DpOT_
+// 0x0c17070 _ZNK17ObjMovingFoothold6isTypeEPK8TypeInfo
+// 0x0c171a0 _ZNK17ObjMovingFoothold8typeInfoEv
+// 0x0c171c0 _ZN17ObjMovingFoothold12registerSelfEv
+// 0x0c17290 _Z6lockAsI17ObjMovingFoothold11SceneObjectENSt3__110shared_ptrIT_EERT0_
+// 0x0c173c0 _ZN10UpdateList3addI17ObjMovingFootholdEEvRKNSt3__110shared_ptrIT_EE
+// 0x0c17500 _ZNSt3__110__function6__funcIZN10UpdateList3addI17ObjMovingFootholdEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED2Ev
+// 0x0c17520 _ZNSt3__110__function6__funcIZN10UpdateList3addI17ObjMovingFootholdEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED0Ev
+// 0x0c17560 _ZNKSt3__110__function6__funcIZN10UpdateList3addI17ObjMovingFootholdEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEv
+// 0x0c175c0 _ZNKSt3__110__function6__funcIZN10UpdateList3addI17ObjMovingFootholdEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEPNS0_6__baseISI_EE
+// 0x0c17600 _ZNSt3__110__function6__funcIZN10UpdateList3addI17ObjMovingFootholdEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7destroyEv
+// 0x0c17610 _ZNSt3__110__function6__funcIZN10UpdateList3addI17ObjMovingFootholdEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE18destroy_deallocateEv
+// 0x0c17640 _ZNSt3__110__function6__funcIZN10UpdateList3addI17ObjMovingFootholdEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEEclEv
+// 0x0c17fc0 _ZN17ObjMovingFoothold14staticTypeInfoEv
+// 0x0c18530 _ZNSt3__120__shared_ptr_emplaceI17ObjMovingFootholdNS_9allocatorIS1_EEED2Ev
+// 0x0c18560 _ZNSt3__120__shared_ptr_emplaceI17ObjMovingFootholdNS_9allocatorIS1_EEED0Ev
+// 0x0c185a0 _ZNSt3__120__shared_ptr_emplaceI17ObjMovingFootholdNS_9allocatorIS1_EEE16__on_zero_sharedEv
+// 0x0c185b0 _ZNSt3__120__shared_ptr_emplaceI17ObjMovingFootholdNS_9allocatorIS1_EEE21__on_zero_shared_weakEv
+#include "game/ActorFactory.h"
+
+struct Type_1cab3c8 : SceneObject {
+    Type_1cab3c8();
+    TYPE_INFO(Type_1cab3c8, SceneObject);
+};
+
+struct Type_1cab3e8 : Type_1cab3c8 {
+    Type_1cab3e8();
+    TYPE_INFO(Type_1cab3e8, Type_1cab3c8);
+};
+
+struct ObjMovingFoothold : Type_1cab3e8 {
+    ObjMovingFoothold();
+    explicit ObjMovingFoothold(const ActorInit& init);  // 0x0c15f90
+    TYPE_INFO(ObjMovingFoothold, Type_1cab3e8);
+    using Lists = InUpdateList;
+    void registerSelf() override;
+    void finish() override;
+    ~ObjMovingFoothold() override;
+    void update();
+    char _b0[0x340];
+};
+
+template std::shared_ptr<SceneObject> createActor<ActorKind::ObjMovingFoothold, ObjMovingFoothold>(const std::shared_ptr<Scene>&, const ActorParam*);
+
+ObjMovingFoothold::ObjMovingFoothold() {}
+DEFINE_REGISTER_SELF(ObjMovingFoothold)

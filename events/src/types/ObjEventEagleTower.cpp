@@ -1,0 +1,54 @@
+// 0x0b3dd90 _Z11createActorIL9ActorKind603E18ObjEventEagleTowerENSt3__110shared_ptrI11SceneObjectEERKNS3_I5SceneEEPK10ActorParam
+// 0x0b3ded0 _ZN12ActorFactory6createI18ObjEventEagleTowerEENSt3__110shared_ptrIT_EERKPK10ActorParamRKNS3_I5SceneEERKN3ore10StringViewE
+// 0x0b3e300 _ZNSt3__110shared_ptrI18ObjEventEagleTowerED2Ev
+// 0x0b3e360 _Z9makeActorI18ObjEventEagleTowerENSt3__110shared_ptrIT_EERKPK10ActorParamRKN9ActorInit5PlaceE
+// 0x0b3e400 _ZNSt3__110shared_ptrI18ObjEventEagleTowerE11make_sharedIJR9ActorInitEEES2_DpOT_
+// 0x0b3f470 _ZNK18ObjEventEagleTower6isTypeEPK8TypeInfo
+// 0x0b3f5a0 _ZNK18ObjEventEagleTower8typeInfoEv
+// 0x0b3f5c0 _ZN18ObjEventEagleTower12registerSelfEv
+// 0x0b3f6b0 _Z6lockAsI18ObjEventEagleTower11SceneObjectENSt3__110shared_ptrIT_EERT0_
+// 0x0b3f7e0 _ZN10UpdateList3addI18ObjEventEagleTowerEEvRKNSt3__110shared_ptrIT_EE
+// 0x0b3f920 _ZNSt3__110__function6__funcIZN10UpdateList3addI18ObjEventEagleTowerEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED2Ev
+// 0x0b3f940 _ZNSt3__110__function6__funcIZN10UpdateList3addI18ObjEventEagleTowerEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED0Ev
+// 0x0b3f980 _ZNKSt3__110__function6__funcIZN10UpdateList3addI18ObjEventEagleTowerEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEv
+// 0x0b3f9e0 _ZNKSt3__110__function6__funcIZN10UpdateList3addI18ObjEventEagleTowerEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEPNS0_6__baseISI_EE
+// 0x0b3fa20 _ZNSt3__110__function6__funcIZN10UpdateList3addI18ObjEventEagleTowerEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7destroyEv
+// 0x0b3fa30 _ZNSt3__110__function6__funcIZN10UpdateList3addI18ObjEventEagleTowerEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE18destroy_deallocateEv
+// 0x0b3fa60 _ZNSt3__110__function6__funcIZN10UpdateList3addI18ObjEventEagleTowerEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEEclEv
+// 0x0b3fd40 _ZN18ObjEventEagleTower14staticTypeInfoEv
+// 0x0b40100 _ZNSt3__120__shared_ptr_emplaceI18ObjEventEagleTowerNS_9allocatorIS1_EEED2Ev
+// 0x0b40130 _ZNSt3__120__shared_ptr_emplaceI18ObjEventEagleTowerNS_9allocatorIS1_EEED0Ev
+// 0x0b40170 _ZNSt3__120__shared_ptr_emplaceI18ObjEventEagleTowerNS_9allocatorIS1_EEE16__on_zero_sharedEv
+// 0x0b40180 _ZNSt3__120__shared_ptr_emplaceI18ObjEventEagleTowerNS_9allocatorIS1_EEE21__on_zero_shared_weakEv
+#include "game/ActorFactory.h"
+#include "game/StateMachine.h"
+
+struct Type_1cab3c8 : SceneObject {
+    Type_1cab3c8();
+    TYPE_INFO(Type_1cab3c8, SceneObject);
+};
+
+struct Type_1cab3e8 : Type_1cab3c8 {
+    Type_1cab3e8();
+    TYPE_INFO(Type_1cab3e8, Type_1cab3c8);
+};
+
+class Owner_0b3fab0;
+struct ObjEventEagleTower : Type_1cab3e8 {
+    ObjEventEagleTower();
+    explicit ObjEventEagleTower(const ActorInit& init);  // 0x0b3e530
+    TYPE_INFO(ObjEventEagleTower, Type_1cab3e8);
+    using Lists = InUpdateList;
+    void registerSelf() override;
+    void finish() override;
+    ~ObjEventEagleTower() override;
+    char _b0[0x230];
+    StateMachine<Owner_0b3fab0, 3> mStates;  // 0x2e0
+    void update() { mStates.update(); }
+    char _end[0x130 - sizeof(mStates)];
+};
+
+template std::shared_ptr<SceneObject> createActor<ActorKind::ObjEventEagleTower, ObjEventEagleTower>(const std::shared_ptr<Scene>&, const ActorParam*);
+
+ObjEventEagleTower::ObjEventEagleTower() {}
+DEFINE_REGISTER_SELF(ObjEventEagleTower)

@@ -1,0 +1,55 @@
+// 0x0b44410 _ZN19ObjEyegoreLightBall14staticTypeInfoEv
+// 0x0b44460 _ZNSt3__110shared_ptrI19ObjEyegoreLightBallED2Ev
+// 0x0b44d40 _Z11createActorIL9ActorKind475E19ObjEyegoreLightBallENSt3__110shared_ptrI11SceneObjectEERKNS3_I5SceneEEPK10ActorParam
+// 0x0b44e80 _ZN12ActorFactory6createI19ObjEyegoreLightBallEENSt3__110shared_ptrIT_EERKPK10ActorParamRKNS3_I5SceneEERKN3ore10StringViewE
+// 0x0b452b0 _Z9makeActorI19ObjEyegoreLightBallENSt3__110shared_ptrIT_EERKPK10ActorParamRKN9ActorInit5PlaceE
+// 0x0b457f0 _ZNK19ObjEyegoreLightBall6isTypeEPK8TypeInfo
+// 0x0b45970 _ZNK19ObjEyegoreLightBall8typeInfoEv
+// 0x0b45990 _ZN19ObjEyegoreLightBall12registerSelfEv
+// 0x0b45b40 _Z6lockAsI19ObjEyegoreLightBall11SceneObjectENSt3__110shared_ptrIT_EERT0_
+// 0x0b45c70 _ZN10UpdateList3addI19ObjEyegoreLightBallEEvRKNSt3__110shared_ptrIT_EE
+// 0x0b45d80 _ZNSt3__110__function6__funcIZN10UpdateList3addI19ObjEyegoreLightBallEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED2Ev
+// 0x0b45da0 _ZNSt3__110__function6__funcIZN10UpdateList3addI19ObjEyegoreLightBallEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED0Ev
+// 0x0b45de0 _ZNKSt3__110__function6__funcIZN10UpdateList3addI19ObjEyegoreLightBallEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEv
+// 0x0b45e40 _ZNKSt3__110__function6__funcIZN10UpdateList3addI19ObjEyegoreLightBallEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEPNS0_6__baseISI_EE
+// 0x0b45e80 _ZNSt3__110__function6__funcIZN10UpdateList3addI19ObjEyegoreLightBallEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7destroyEv
+// 0x0b45e90 _ZNSt3__110__function6__funcIZN10UpdateList3addI19ObjEyegoreLightBallEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE18destroy_deallocateEv
+// 0x0b45ec0 _ZNSt3__110__function6__funcIZN10UpdateList3addI19ObjEyegoreLightBallEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEEclEv
+// 0x0b467b0 _ZNSt3__120__shared_ptr_emplaceI19ObjEyegoreLightBallNS_9allocatorIS1_EEED2Ev
+// 0x0b467e0 _ZNSt3__120__shared_ptr_emplaceI19ObjEyegoreLightBallNS_9allocatorIS1_EEED0Ev
+// 0x0b46820 _ZNSt3__120__shared_ptr_emplaceI19ObjEyegoreLightBallNS_9allocatorIS1_EEE16__on_zero_sharedEv
+// 0x0b46830 _ZNSt3__120__shared_ptr_emplaceI19ObjEyegoreLightBallNS_9allocatorIS1_EEE21__on_zero_shared_weakEv
+#include "game/ActorFactory.h"
+
+struct Type_1cab3c8 : SceneObject {
+    Type_1cab3c8();
+    TYPE_INFO(Type_1cab3c8, SceneObject);
+};
+
+struct Type_1cab3e8 : Type_1cab3c8 {
+    Type_1cab3e8();
+    TYPE_INFO(Type_1cab3e8, Type_1cab3c8);
+};
+
+struct Type_1cadfb8 : Type_1cab3e8 {
+    Type_1cadfb8();
+    TYPE_INFO(Type_1cadfb8, Type_1cab3e8);
+};
+
+struct ObjEyegoreLightBall final : Type_1cadfb8 {
+    ObjEyegoreLightBall();
+    explicit ObjEyegoreLightBall(const ActorInit& init);
+    TYPE_INFO(ObjEyegoreLightBall, Type_1cadfb8);
+    using Lists = InUpdateList;
+    void registerSelf() override;
+    void finish() override;
+    ~ObjEyegoreLightBall() override;
+    void update();
+    int priority() const final { return mPriority; }
+    char _b0[0x280];
+};
+
+template std::shared_ptr<SceneObject> createActor<ActorKind::ObjEyegoreLightBall, ObjEyegoreLightBall>(const std::shared_ptr<Scene>&, const ActorParam*);
+
+ObjEyegoreLightBall::ObjEyegoreLightBall() {}
+DEFINE_REGISTER_SELF(ObjEyegoreLightBall)

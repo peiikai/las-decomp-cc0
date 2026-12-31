@@ -1,0 +1,56 @@
+// 0x0a79e20 _ZN21ObjPurpleUnevenSwitch14staticTypeInfoEv
+// 0x0a79e70 _ZNSt3__110shared_ptrI21ObjPurpleUnevenSwitchED2Ev
+// 0x0cb5160 _Z11createActorIL9ActorKind426E21ObjPurpleUnevenSwitchENSt3__110shared_ptrI11SceneObjectEERKNS3_I5SceneEEPK10ActorParam
+// 0x0cb52a0 _ZN12ActorFactory6createI21ObjPurpleUnevenSwitchEENSt3__110shared_ptrIT_EERKPK10ActorParamRKNS3_I5SceneEERKN3ore10StringViewE
+// 0x0cb56d0 _Z9makeActorI21ObjPurpleUnevenSwitchENSt3__110shared_ptrIT_EERKPK10ActorParamRKN9ActorInit5PlaceE
+// 0x0cb5770 _ZNSt3__110shared_ptrI21ObjPurpleUnevenSwitchE11make_sharedIJR9ActorInitEEES2_DpOT_
+// 0x0cb6b10 _ZNK21ObjPurpleUnevenSwitch6isTypeEPK8TypeInfo
+// 0x0cb6c40 _ZNK21ObjPurpleUnevenSwitch8typeInfoEv
+// 0x0cb6c60 _ZN21ObjPurpleUnevenSwitch12registerSelfEv
+// 0x0cb6fb0 _Z6lockAsI21ObjPurpleUnevenSwitch11SceneObjectENSt3__110shared_ptrIT_EERT0_
+// 0x0cb70e0 _ZN10UpdateList3addI21ObjPurpleUnevenSwitchEEvRKNSt3__110shared_ptrIT_EE
+// 0x0cb74e0 _ZNSt3__110__function6__funcIZN10UpdateList3addI21ObjPurpleUnevenSwitchEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED2Ev
+// 0x0cb7500 _ZNSt3__110__function6__funcIZN10UpdateList3addI21ObjPurpleUnevenSwitchEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED0Ev
+// 0x0cb7540 _ZNKSt3__110__function6__funcIZN10UpdateList3addI21ObjPurpleUnevenSwitchEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEv
+// 0x0cb75a0 _ZNKSt3__110__function6__funcIZN10UpdateList3addI21ObjPurpleUnevenSwitchEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEPNS0_6__baseISI_EE
+// 0x0cb75e0 _ZNSt3__110__function6__funcIZN10UpdateList3addI21ObjPurpleUnevenSwitchEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7destroyEv
+// 0x0cb75f0 _ZNSt3__110__function6__funcIZN10UpdateList3addI21ObjPurpleUnevenSwitchEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE18destroy_deallocateEv
+// 0x0cb7620 _ZNSt3__110__function6__funcIZN10UpdateList3addI21ObjPurpleUnevenSwitchEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEEclEv
+// 0x0cb7fc0 _ZNSt3__120__shared_ptr_emplaceI21ObjPurpleUnevenSwitchNS_9allocatorIS1_EEED2Ev
+// 0x0cb7ff0 _ZNSt3__120__shared_ptr_emplaceI21ObjPurpleUnevenSwitchNS_9allocatorIS1_EEED0Ev
+// 0x0cb8030 _ZNSt3__120__shared_ptr_emplaceI21ObjPurpleUnevenSwitchNS_9allocatorIS1_EEE16__on_zero_sharedEv
+// 0x0cb8040 _ZNSt3__120__shared_ptr_emplaceI21ObjPurpleUnevenSwitchNS_9allocatorIS1_EEE21__on_zero_shared_weakEv
+// 0x0cb8050 _Z11createActorIL9ActorKind427E21ObjPurpleUnevenSwitchENSt3__110shared_ptrI11SceneObjectEERKNS3_I5SceneEEPK10ActorParam
+#include "game/ActorFactory.h"
+#include "game/StateMachine.h"
+
+struct Type_1cab3c8 : SceneObject {
+    Type_1cab3c8();
+    TYPE_INFO(Type_1cab3c8, SceneObject);
+};
+
+struct Type_1cab3e8 : Type_1cab3c8 {
+    Type_1cab3e8();
+    TYPE_INFO(Type_1cab3e8, Type_1cab3c8);
+};
+
+class Owner_0cb7670;
+struct ObjPurpleUnevenSwitch : Type_1cab3e8 {
+    ObjPurpleUnevenSwitch();
+    explicit ObjPurpleUnevenSwitch(const ActorInit& init);  // 0x0cb58a0
+    TYPE_INFO(ObjPurpleUnevenSwitch, Type_1cab3e8);
+    using Lists = InUpdateList;
+    void registerSelf() override;
+    void finish() override;
+    ~ObjPurpleUnevenSwitch() override;
+    char _b0[0x200];
+    StateMachine<Owner_0cb7670, 2> mStates;  // 0x2b0
+    void update() { mStates.update(); }
+    char _end[0x2d0 - sizeof(mStates)];
+};
+
+template std::shared_ptr<SceneObject> createActor<ActorKind::ObjPurpleUnevenSwitch, ObjPurpleUnevenSwitch>(const std::shared_ptr<Scene>&, const ActorParam*);
+template std::shared_ptr<SceneObject> createActor<ActorKind::ObjOrangeUnevenSwitch, ObjPurpleUnevenSwitch>(const std::shared_ptr<Scene>&, const ActorParam*);
+
+ObjPurpleUnevenSwitch::ObjPurpleUnevenSwitch() {}
+DEFINE_REGISTER_SELF(ObjPurpleUnevenSwitch)

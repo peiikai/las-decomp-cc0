@@ -1,0 +1,54 @@
+// 0x0036730 _Z11createActorIL9ActorKind286E18AreaAmbienceSphereENSt3__110shared_ptrI11SceneObjectEERKNS3_I5SceneEEPK10ActorParam
+// 0x0036870 _ZN12ActorFactory6createI18AreaAmbienceSphereEENSt3__110shared_ptrIT_EERKPK10ActorParamRKNS3_I5SceneEERKN3ore10StringViewE
+// 0x0036ca0 _ZNSt3__110shared_ptrI18AreaAmbienceSphereED2Ev
+// 0x0036d00 _Z9makeActorI18AreaAmbienceSphereENSt3__110shared_ptrIT_EERKPK10ActorParamRKN9ActorInit5PlaceE
+// 0x00370d0 _ZNK18AreaAmbienceSphere6isTypeEPK8TypeInfo
+// 0x0037250 _ZNK18AreaAmbienceSphere8typeInfoEv
+// 0x0037270 _ZN18AreaAmbienceSphere12registerSelfEv
+// 0x0037360 _Z6lockAsI18AreaAmbienceSphere11SceneObjectENSt3__110shared_ptrIT_EERT0_
+// 0x0037490 _ZN10UpdateList3addI18AreaAmbienceSphereEEvRKNSt3__110shared_ptrIT_EE
+// 0x00375d0 _ZNSt3__110__function6__funcIZN10UpdateList3addI18AreaAmbienceSphereEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED2Ev
+// 0x00375f0 _ZNSt3__110__function6__funcIZN10UpdateList3addI18AreaAmbienceSphereEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED0Ev
+// 0x0037630 _ZNKSt3__110__function6__funcIZN10UpdateList3addI18AreaAmbienceSphereEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEv
+// 0x0037690 _ZNKSt3__110__function6__funcIZN10UpdateList3addI18AreaAmbienceSphereEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEPNS0_6__baseISI_EE
+// 0x00376d0 _ZNSt3__110__function6__funcIZN10UpdateList3addI18AreaAmbienceSphereEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7destroyEv
+// 0x00376e0 _ZNSt3__110__function6__funcIZN10UpdateList3addI18AreaAmbienceSphereEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE18destroy_deallocateEv
+// 0x0037710 _ZNSt3__110__function6__funcIZN10UpdateList3addI18AreaAmbienceSphereEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEEclEv
+// 0x00378c0 _ZN18AreaAmbienceSphere14staticTypeInfoEv
+// 0x0037910 _ZNSt3__120__shared_ptr_emplaceI18AreaAmbienceSphereNS_9allocatorIS1_EEED2Ev
+// 0x0037940 _ZNSt3__120__shared_ptr_emplaceI18AreaAmbienceSphereNS_9allocatorIS1_EEED0Ev
+// 0x0037980 _ZNSt3__120__shared_ptr_emplaceI18AreaAmbienceSphereNS_9allocatorIS1_EEE16__on_zero_sharedEv
+// 0x0037990 _ZNSt3__120__shared_ptr_emplaceI18AreaAmbienceSphereNS_9allocatorIS1_EEE21__on_zero_shared_weakEv
+#include "game/ActorFactory.h"
+
+struct Type_1cab3c8 : SceneObject {
+    Type_1cab3c8();
+    TYPE_INFO(Type_1cab3c8, SceneObject);
+};
+
+struct Type_1cab3e8 : Type_1cab3c8 {
+    Type_1cab3e8();
+    TYPE_INFO(Type_1cab3e8, Type_1cab3c8);
+};
+
+struct Type_1cab480 : Type_1cab3e8 {
+    Type_1cab480() {}
+    TYPE_INFO(Type_1cab480, Type_1cab3e8);
+};
+
+struct AreaAmbienceSphere : Type_1cab480 {
+    AreaAmbienceSphere();
+    explicit AreaAmbienceSphere(const ActorInit& init);
+    TYPE_INFO(AreaAmbienceSphere, Type_1cab480);
+    using Lists = InUpdateList;
+    void registerSelf() override;
+    void finish() override;
+    ~AreaAmbienceSphere() override;
+    void update();
+    char _b0[0x210];
+};
+
+template std::shared_ptr<SceneObject> createActor<ActorKind::AreaAmbienceSphere, AreaAmbienceSphere>(const std::shared_ptr<Scene>&, const ActorParam*);
+
+AreaAmbienceSphere::AreaAmbienceSphere() {}
+DEFINE_REGISTER_SELF(AreaAmbienceSphere)

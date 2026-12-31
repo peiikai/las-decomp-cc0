@@ -1,0 +1,48 @@
+// 0x0c99120 _Z11createActorIL9ActorKind268E14ObjTowerPillarENSt3__110shared_ptrI11SceneObjectEERKNS3_I5SceneEEPK10ActorParam
+// 0x0c99260 _ZN12ActorFactory6createI14ObjTowerPillarEENSt3__110shared_ptrIT_EERKPK10ActorParamRKNS3_I5SceneEERKN3ore10StringViewE
+// 0x0c99690 _ZNSt3__110shared_ptrI14ObjTowerPillarED2Ev
+// 0x0c996f0 _Z9makeActorI14ObjTowerPillarENSt3__110shared_ptrIT_EERKPK10ActorParamRKN9ActorInit5PlaceE
+// 0x0c99790 _ZNSt3__110shared_ptrI14ObjTowerPillarE11make_sharedIJR9ActorInitEEES2_DpOT_
+// 0x0c9a4a0 _ZNK14ObjTowerPillar6isTypeEPK8TypeInfo
+// 0x0c9a5d0 _ZNK14ObjTowerPillar8typeInfoEv
+// 0x0c9a5f0 _ZN14ObjTowerPillar12registerSelfEv
+// 0x0c9b0c0 _Z6lockAsI14ObjTowerPillar11SceneObjectENSt3__110shared_ptrIT_EERT0_
+// 0x0c9b1f0 _ZN10UpdateList3addI14ObjTowerPillarEEvRKNSt3__110shared_ptrIT_EE
+// 0x0c9b330 _ZNSt3__110__function6__funcIZN10UpdateList3addI14ObjTowerPillarEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED2Ev
+// 0x0c9b350 _ZNSt3__110__function6__funcIZN10UpdateList3addI14ObjTowerPillarEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED0Ev
+// 0x0c9b390 _ZNKSt3__110__function6__funcIZN10UpdateList3addI14ObjTowerPillarEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEv
+// 0x0c9b3f0 _ZNKSt3__110__function6__funcIZN10UpdateList3addI14ObjTowerPillarEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEPNS0_6__baseISI_EE
+// 0x0c9b430 _ZNSt3__110__function6__funcIZN10UpdateList3addI14ObjTowerPillarEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7destroyEv
+// 0x0c9b440 _ZNSt3__110__function6__funcIZN10UpdateList3addI14ObjTowerPillarEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE18destroy_deallocateEv
+// 0x0c9b470 _ZNSt3__110__function6__funcIZN10UpdateList3addI14ObjTowerPillarEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEEclEv
+// 0x0c9c220 _ZN14ObjTowerPillar14staticTypeInfoEv
+// 0x0c9e800 _ZNSt3__120__shared_ptr_emplaceI14ObjTowerPillarNS_9allocatorIS1_EEE16__on_zero_sharedEv
+// 0x0c9e810 _ZNSt3__120__shared_ptr_emplaceI14ObjTowerPillarNS_9allocatorIS1_EEE21__on_zero_shared_weakEv
+#include "game/ActorFactory.h"
+
+struct Type_1cab3c8 : SceneObject {
+    Type_1cab3c8();
+    TYPE_INFO(Type_1cab3c8, SceneObject);
+};
+
+struct Type_1cab3e8 : Type_1cab3c8 {
+    Type_1cab3e8();
+    TYPE_INFO(Type_1cab3e8, Type_1cab3c8);
+};
+
+struct ObjTowerPillar : Type_1cab3e8 {
+    ObjTowerPillar();
+    explicit ObjTowerPillar(const ActorInit& init);  // 0x0c998c0
+    TYPE_INFO(ObjTowerPillar, Type_1cab3e8);
+    using Lists = InUpdateList;
+    void registerSelf() override;
+    void finish() override;
+    ~ObjTowerPillar() override;
+    void update();
+    char _b0[0x280];
+};
+
+template std::shared_ptr<SceneObject> createActor<ActorKind::ObjTowerPillar, ObjTowerPillar>(const std::shared_ptr<Scene>&, const ActorParam*);
+
+ObjTowerPillar::ObjTowerPillar() {}
+DEFINE_REGISTER_SELF(ObjTowerPillar)

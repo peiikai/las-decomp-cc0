@@ -1,0 +1,9 @@
+build/
+toolchains/
+external/
+pylib/
+__pycache__/
+.DS_Store
+zz_*
+config/slots
+config/remote

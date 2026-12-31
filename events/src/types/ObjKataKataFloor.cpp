@@ -1,0 +1,50 @@
+// 0x0bdf490 _ZNSt3__110shared_ptrI16ObjKataKataFloorED2Ev
+// 0x0be03f0 _ZN16ObjKataKataFloor14staticTypeInfoEv
+// 0x0be1420 _Z11createActorIL9ActorKind565E16ObjKataKataFloorENSt3__110shared_ptrI11SceneObjectEERKNS3_I5SceneEEPK10ActorParam
+// 0x0be1560 _ZN12ActorFactory6createI16ObjKataKataFloorEENSt3__110shared_ptrIT_EERKPK10ActorParamRKNS3_I5SceneEERKN3ore10StringViewE
+// 0x0be1990 _Z9makeActorI16ObjKataKataFloorENSt3__110shared_ptrIT_EERKPK10ActorParamRKN9ActorInit5PlaceE
+// 0x0be1a30 _ZNSt3__110shared_ptrI16ObjKataKataFloorE11make_sharedIJR9ActorInitEEES2_DpOT_
+// 0x0be2190 _ZNK16ObjKataKataFloor6isTypeEPK8TypeInfo
+// 0x0be22c0 _ZNK16ObjKataKataFloor8typeInfoEv
+// 0x0be22e0 _ZN16ObjKataKataFloor12registerSelfEv
+// 0x0be23c0 _Z6lockAsI16ObjKataKataFloor11SceneObjectENSt3__110shared_ptrIT_EERT0_
+// 0x0be24f0 _ZN10UpdateList3addI16ObjKataKataFloorEEvRKNSt3__110shared_ptrIT_EE
+// 0x0be2630 _ZNSt3__110__function6__funcIZN10UpdateList3addI16ObjKataKataFloorEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED2Ev
+// 0x0be2650 _ZNSt3__110__function6__funcIZN10UpdateList3addI16ObjKataKataFloorEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED0Ev
+// 0x0be2690 _ZNKSt3__110__function6__funcIZN10UpdateList3addI16ObjKataKataFloorEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEv
+// 0x0be26f0 _ZNKSt3__110__function6__funcIZN10UpdateList3addI16ObjKataKataFloorEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEPNS0_6__baseISI_EE
+// 0x0be2730 _ZNSt3__110__function6__funcIZN10UpdateList3addI16ObjKataKataFloorEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7destroyEv
+// 0x0be2740 _ZNSt3__110__function6__funcIZN10UpdateList3addI16ObjKataKataFloorEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE18destroy_deallocateEv
+// 0x0be2770 _ZNSt3__110__function6__funcIZN10UpdateList3addI16ObjKataKataFloorEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEEclEv
+// 0x0be3d00 _ZNSt3__120__shared_ptr_emplaceI16ObjKataKataFloorNS_9allocatorIS1_EEED2Ev
+// 0x0be3d30 _ZNSt3__120__shared_ptr_emplaceI16ObjKataKataFloorNS_9allocatorIS1_EEED0Ev
+// 0x0be3d70 _ZNSt3__120__shared_ptr_emplaceI16ObjKataKataFloorNS_9allocatorIS1_EEE16__on_zero_sharedEv
+// 0x0be3d80 _ZNSt3__120__shared_ptr_emplaceI16ObjKataKataFloorNS_9allocatorIS1_EEE21__on_zero_shared_weakEv
+#include "game/ActorFactory.h"
+
+struct Type_1cab3c8 : SceneObject {
+    Type_1cab3c8();
+    TYPE_INFO(Type_1cab3c8, SceneObject);
+};
+
+struct Type_1cab3e8 : Type_1cab3c8 {
+    Type_1cab3e8();
+    TYPE_INFO(Type_1cab3e8, Type_1cab3c8);
+};
+
+struct ObjKataKataFloor : Type_1cab3e8 {
+    ObjKataKataFloor();
+    explicit ObjKataKataFloor(const ActorInit& init);  // 0x0be1b60
+    TYPE_INFO(ObjKataKataFloor, Type_1cab3e8);
+    using Lists = InUpdateList;
+    void registerSelf() override;
+    void finish() override;
+    ~ObjKataKataFloor() override;
+    void update();
+    char _b0[0x370];
+};
+
+template std::shared_ptr<SceneObject> createActor<ActorKind::ObjKataKataFloor, ObjKataKataFloor>(const std::shared_ptr<Scene>&, const ActorParam*);
+
+ObjKataKataFloor::ObjKataKataFloor() {}
+DEFINE_REGISTER_SELF(ObjKataKataFloor)

@@ -1,0 +1,54 @@
+// 0x0e126c0 _Z11createActorIL9ActorKind323E28TagChangeEnvLampCheckerPanelENSt3__110shared_ptrI11SceneObjectEERKNS3_I5SceneEEPK10ActorParam
+// 0x0e12800 _ZN12ActorFactory6createI28TagChangeEnvLampCheckerPanelEENSt3__110shared_ptrIT_EERKPK10ActorParamRKNS3_I5SceneEERKN3ore10StringViewE
+// 0x0e12c30 _ZNSt3__110shared_ptrI28TagChangeEnvLampCheckerPanelED2Ev
+// 0x0e12c90 _Z9makeActorI28TagChangeEnvLampCheckerPanelENSt3__110shared_ptrIT_EERKPK10ActorParamRKN9ActorInit5PlaceE
+// 0x0e12ed0 _ZNK28TagChangeEnvLampCheckerPanel6isTypeEPK8TypeInfo
+// 0x0e12ee0 _ZNK28TagChangeEnvLampCheckerPanel8typeInfoEv
+// 0x0e12f00 _ZN28TagChangeEnvLampCheckerPanel12registerSelfEv
+// 0x0e13010 _Z6lockAsI28TagChangeEnvLampCheckerPanel11SceneObjectENSt3__110shared_ptrIT_EERT0_
+// 0x0e13140 _ZN10UpdateList3addI28TagChangeEnvLampCheckerPanelEEvRKNSt3__110shared_ptrIT_EE
+// 0x0e13250 _ZNSt3__110__function6__funcIZN10UpdateList3addI28TagChangeEnvLampCheckerPanelEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED2Ev
+// 0x0e13270 _ZNSt3__110__function6__funcIZN10UpdateList3addI28TagChangeEnvLampCheckerPanelEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED0Ev
+// 0x0e132b0 _ZNKSt3__110__function6__funcIZN10UpdateList3addI28TagChangeEnvLampCheckerPanelEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEv
+// 0x0e13310 _ZNKSt3__110__function6__funcIZN10UpdateList3addI28TagChangeEnvLampCheckerPanelEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEPNS0_6__baseISI_EE
+// 0x0e13350 _ZNSt3__110__function6__funcIZN10UpdateList3addI28TagChangeEnvLampCheckerPanelEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7destroyEv
+// 0x0e13360 _ZNSt3__110__function6__funcIZN10UpdateList3addI28TagChangeEnvLampCheckerPanelEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE18destroy_deallocateEv
+// 0x0e13390 _ZNSt3__110__function6__funcIZN10UpdateList3addI28TagChangeEnvLampCheckerPanelEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEEclEv
+// 0x0e13400 _ZN28TagChangeEnvLampCheckerPanel14staticTypeInfoEv
+// 0x0e134a0 _ZN28TagChangeEnvLampCheckerPanel9checkTypeEPK8TypeInfo
+// 0x0e13690 _ZNSt3__120__shared_ptr_emplaceI28TagChangeEnvLampCheckerPanelNS_9allocatorIS1_EEE16__on_zero_sharedEv
+// 0x0e136d0 _ZNSt3__120__shared_ptr_emplaceI28TagChangeEnvLampCheckerPanelNS_9allocatorIS1_EEE21__on_zero_shared_weakEv
+#include "game/ActorFactory.h"
+
+struct Type_1cab3c8 : SceneObject {
+    Type_1cab3c8();
+    TYPE_INFO(Type_1cab3c8, SceneObject);
+};
+
+struct Type_1cab3e8 : Type_1cab3c8 {
+    Type_1cab3e8();
+    TYPE_INFO(Type_1cab3e8, Type_1cab3c8);
+};
+
+struct TagChangeEnvironmentLampChecker : Type_1cab3e8 {
+    TagChangeEnvironmentLampChecker();
+    TYPE_INFO(TagChangeEnvironmentLampChecker, Type_1cab3e8);
+};
+
+struct TagChangeEnvLampCheckerPanel : TagChangeEnvironmentLampChecker {
+    TagChangeEnvLampCheckerPanel();
+    explicit TagChangeEnvLampCheckerPanel(const ActorInit& init);
+    TYPE_INFO(TagChangeEnvLampCheckerPanel, TagChangeEnvironmentLampChecker);
+    using Lists = InUpdateList;
+    void registerSelf() override;
+    void finish() override;
+    ~TagChangeEnvLampCheckerPanel() override;
+    void update();
+    int priority() const final { return mPriority; }
+    char _b0[0x220];
+};
+
+template std::shared_ptr<SceneObject> createActor<ActorKind::TagChangeEnvLampCheckerPanel, TagChangeEnvLampCheckerPanel>(const std::shared_ptr<Scene>&, const ActorParam*);
+
+TagChangeEnvLampCheckerPanel::TagChangeEnvLampCheckerPanel() {}
+DEFINE_REGISTER_SELF(TagChangeEnvLampCheckerPanel)

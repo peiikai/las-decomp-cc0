@@ -1,0 +1,45 @@
+// 0x09c9270 _Z11createActorIL9ActorKind352E13NpcGreatFairyENSt3__110shared_ptrI11SceneObjectEERKNS3_I5SceneEEPK10ActorParam
+// 0x09c93a0 _ZN12ActorFactory6createI13NpcGreatFairyEENSt3__110shared_ptrIT_EERKPK10ActorParamRKNS3_I5SceneEERKN3ore10StringViewE
+// 0x09c9850 _Z9makeActorI13NpcGreatFairyENSt3__110shared_ptrIT_EERKPK10ActorParamRKN9ActorInit5PlaceE
+// 0x09ca390 _ZNK13NpcGreatFairy6isTypeEPK8TypeInfo
+// 0x09ca520 _ZNK13NpcGreatFairy8typeInfoEv
+// 0x09ca580 _ZN13NpcGreatFairy12registerSelfEv
+// 0x09ca6d0 _Z6lockAsI13NpcGreatFairy11SceneObjectENSt3__110shared_ptrIT_EERT0_
+// 0x09ca830 _ZN10UpdateList3addI13NpcGreatFairyEEvRKNSt3__110shared_ptrIT_EE
+// 0x09ca9c0 _ZNSt3__110__function6__funcIZN10UpdateList3addI13NpcGreatFairyEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED2Ev
+// 0x09caa30 _ZNSt3__110__function6__funcIZN10UpdateList3addI13NpcGreatFairyEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED0Ev
+// 0x09caaa0 _ZNKSt3__110__function6__funcIZN10UpdateList3addI13NpcGreatFairyEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEv
+// 0x09cab00 _ZNKSt3__110__function6__funcIZN10UpdateList3addI13NpcGreatFairyEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEPNS0_6__baseISI_EE
+// 0x09cab40 _ZNSt3__110__function6__funcIZN10UpdateList3addI13NpcGreatFairyEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7destroyEv
+// 0x09caba0 _ZNSt3__110__function6__funcIZN10UpdateList3addI13NpcGreatFairyEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE18destroy_deallocateEv
+// 0x09cac00 _ZNSt3__110__function6__funcIZN10UpdateList3addI13NpcGreatFairyEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEEclEv
+// 0x09cbe00 _ZNSt3__120__shared_ptr_emplaceI13NpcGreatFairyNS_9allocatorIS1_EEE16__on_zero_sharedEv
+// 0x09cbe10 _ZNSt3__120__shared_ptr_emplaceI13NpcGreatFairyNS_9allocatorIS1_EEE21__on_zero_shared_weakEv
+#include "game/ActorFactory.h"
+
+struct Type_1cab3c8 : SceneObject {
+    Type_1cab3c8();
+    TYPE_INFO(Type_1cab3c8, SceneObject);
+};
+
+struct Type_1cab3e8 : Type_1cab3c8 {
+    Type_1cab3e8();
+    TYPE_INFO(Type_1cab3e8, Type_1cab3c8);
+};
+
+struct NpcGreatFairy : Type_1cab3e8 {
+    NpcGreatFairy();
+    explicit NpcGreatFairy(const ActorInit& init);
+    TYPE_INFO(NpcGreatFairy, Type_1cab3e8);
+    using Lists = InUpdateList;
+    void registerSelf() override;
+    void finish() override;
+    ~NpcGreatFairy() override;
+    void update();
+    char _b0[0x210];
+};
+
+template std::shared_ptr<SceneObject> createActor<ActorKind::NpcGreatFairy, NpcGreatFairy>(const std::shared_ptr<Scene>&, const ActorParam*);
+
+NpcGreatFairy::NpcGreatFairy() {}
+DEFINE_REGISTER_SELF(NpcGreatFairy)

@@ -1,0 +1,52 @@
+// 0x0bb5ea0 _Z11createActorIL9ActorKind592E12ObjHorseNeckENSt3__110shared_ptrI11SceneObjectEERKNS3_I5SceneEEPK10ActorParam
+// 0x0bb5fe0 _ZN12ActorFactory6createI12ObjHorseNeckEENSt3__110shared_ptrIT_EERKPK10ActorParamRKNS3_I5SceneEERKN3ore10StringViewE
+// 0x0bb6410 _ZNSt3__110shared_ptrI12ObjHorseNeckED2Ev
+// 0x0bb6470 _Z9makeActorI12ObjHorseNeckENSt3__110shared_ptrIT_EERKPK10ActorParamRKN9ActorInit5PlaceE
+// 0x0bb6510 _ZNSt3__110shared_ptrI12ObjHorseNeckE11make_sharedIJR9ActorInitEEES2_DpOT_
+// 0x0bb80d0 _ZNK12ObjHorseNeck6isTypeEPK8TypeInfo
+// 0x0bb8200 _ZNK12ObjHorseNeck8typeInfoEv
+// 0x0bb8220 _ZN12ObjHorseNeck12registerSelfEv
+// 0x0bb89b0 _Z6lockAsI12ObjHorseNeck11SceneObjectENSt3__110shared_ptrIT_EERT0_
+// 0x0bb8ae0 _ZN10UpdateList3addI12ObjHorseNeckEEvRKNSt3__110shared_ptrIT_EE
+// 0x0bb8c20 _ZNSt3__110__function6__funcIZN10UpdateList3addI12ObjHorseNeckEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED2Ev
+// 0x0bb8c40 _ZNSt3__110__function6__funcIZN10UpdateList3addI12ObjHorseNeckEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED0Ev
+// 0x0bb8c80 _ZNKSt3__110__function6__funcIZN10UpdateList3addI12ObjHorseNeckEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEv
+// 0x0bb8ce0 _ZNKSt3__110__function6__funcIZN10UpdateList3addI12ObjHorseNeckEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEPNS0_6__baseISI_EE
+// 0x0bb8d20 _ZNSt3__110__function6__funcIZN10UpdateList3addI12ObjHorseNeckEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7destroyEv
+// 0x0bb8d30 _ZNSt3__110__function6__funcIZN10UpdateList3addI12ObjHorseNeckEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE18destroy_deallocateEv
+// 0x0bb8d60 _ZNSt3__110__function6__funcIZN10UpdateList3addI12ObjHorseNeckEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEEclEv
+// 0x0bb9620 _ZN12ObjHorseNeck14staticTypeInfoEv
+// 0x0bc0b90 _ZNSt3__120__shared_ptr_emplaceI12ObjHorseNeckNS_9allocatorIS1_EEED2Ev
+// 0x0bc0bc0 _ZNSt3__120__shared_ptr_emplaceI12ObjHorseNeckNS_9allocatorIS1_EEED0Ev
+// 0x0bc0c00 _ZNSt3__120__shared_ptr_emplaceI12ObjHorseNeckNS_9allocatorIS1_EEE16__on_zero_sharedEv
+// 0x0bc0c10 _ZNSt3__120__shared_ptr_emplaceI12ObjHorseNeckNS_9allocatorIS1_EEE21__on_zero_shared_weakEv
+// 0x0bc0c20 _Z11createActorIL9ActorKind593E12ObjHorseNeckENSt3__110shared_ptrI11SceneObjectEERKNS3_I5SceneEEPK10ActorParam
+#include "game/ActorFactory.h"
+
+struct Type_1cab3c8 : SceneObject {
+    Type_1cab3c8();
+    TYPE_INFO(Type_1cab3c8, SceneObject);
+};
+
+struct Type_1cab3e8 : Type_1cab3c8 {
+    Type_1cab3e8();
+    TYPE_INFO(Type_1cab3e8, Type_1cab3c8);
+};
+
+struct ObjHorseNeck : Type_1cab3e8 {
+    ObjHorseNeck();
+    explicit ObjHorseNeck(const ActorInit& init);  // 0x0bb6640
+    TYPE_INFO(ObjHorseNeck, Type_1cab3e8);
+    using Lists = InUpdateList;
+    void registerSelf() override;
+    void finish() override;
+    ~ObjHorseNeck() override;
+    void update();
+    char _b0[0x5c0];
+};
+
+template std::shared_ptr<SceneObject> createActor<ActorKind::ObjHorseNeckL, ObjHorseNeck>(const std::shared_ptr<Scene>&, const ActorParam*);
+template std::shared_ptr<SceneObject> createActor<ActorKind::ObjHorseNeckR, ObjHorseNeck>(const std::shared_ptr<Scene>&, const ActorParam*);
+
+ObjHorseNeck::ObjHorseNeck() {}
+DEFINE_REGISTER_SELF(ObjHorseNeck)

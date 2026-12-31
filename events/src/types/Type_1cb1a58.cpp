@@ -1,0 +1,33 @@
+// 0x07dd1a0 _ZNK12Type_1cb1a586isTypeEPK8TypeInfo
+// 0x07dd330 _ZNK12Type_1cb1a588typeInfoEv
+// 0x07dd390 _ZN12Type_1cb1a5812registerSelfEv
+// 0x07dd4f0 _Z6lockAsI12Type_1cb1a5811SceneObjectENSt3__110shared_ptrIT_EERT0_
+// 0x07dd650 _ZN10UpdateList3addI12Type_1cb1a58EEvRKNSt3__110shared_ptrIT_EE
+// 0x07dd7b0 _ZNSt3__110__function6__funcIZN10UpdateList3addI12Type_1cb1a58EEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED2Ev
+// 0x07dd820 _ZNSt3__110__function6__funcIZN10UpdateList3addI12Type_1cb1a58EEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED0Ev
+// 0x07dd890 _ZNKSt3__110__function6__funcIZN10UpdateList3addI12Type_1cb1a58EEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEv
+// 0x07dd8f0 _ZNKSt3__110__function6__funcIZN10UpdateList3addI12Type_1cb1a58EEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEPNS0_6__baseISI_EE
+// 0x07dd930 _ZNSt3__110__function6__funcIZN10UpdateList3addI12Type_1cb1a58EEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7destroyEv
+// 0x07dd990 _ZNSt3__110__function6__funcIZN10UpdateList3addI12Type_1cb1a58EEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE18destroy_deallocateEv
+// 0x07dd9f0 _ZNSt3__110__function6__funcIZN10UpdateList3addI12Type_1cb1a58EEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEEclEv
+#include "game/SceneObject.h"
+
+struct Type_1cab3c8 : SceneObject {
+    Type_1cab3c8();
+    TYPE_INFO(Type_1cab3c8, SceneObject);
+};
+
+struct Type_1cab3e8 : Type_1cab3c8 {
+    Type_1cab3e8();
+    TYPE_INFO(Type_1cab3e8, Type_1cab3c8);
+};
+
+struct Type_1cb1a58 : Type_1cab3e8 {
+    Type_1cb1a58();
+    TYPE_INFO(Type_1cb1a58, Type_1cab3e8);
+    REGISTER_SELF(Type_1cb1a58, InUpdateList)
+    void update();
+    int priority() const final { return mPriority; }
+};
+
+Type_1cb1a58::Type_1cb1a58() {}

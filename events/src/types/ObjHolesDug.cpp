@@ -1,0 +1,47 @@
+// 0x0badb10 _Z11createActorIL9ActorKind461E11ObjHolesDugENSt3__110shared_ptrI11SceneObjectEERKNS3_I5SceneEEPK10ActorParam
+// 0x0badc50 _ZN12ActorFactory6createI11ObjHolesDugEENSt3__110shared_ptrIT_EERKPK10ActorParamRKNS3_I5SceneEERKN3ore10StringViewE
+// 0x0bae080 _ZNSt3__110shared_ptrI11ObjHolesDugED2Ev
+// 0x0bae0e0 _Z9makeActorI11ObjHolesDugENSt3__110shared_ptrIT_EERKPK10ActorParamRKN9ActorInit5PlaceE
+// 0x0baf1c0 _ZNK11ObjHolesDug6isTypeEPK8TypeInfo
+// 0x0baf2f0 _ZNK11ObjHolesDug8typeInfoEv
+// 0x0baf310 _ZN11ObjHolesDug12registerSelfEv
+// 0x0baf420 _Z6lockAsI11ObjHolesDug11SceneObjectENSt3__110shared_ptrIT_EERT0_
+// 0x0baf550 _ZN10UpdateList3addI11ObjHolesDugEEvRKNSt3__110shared_ptrIT_EE
+// 0x0baf690 _ZNSt3__110__function6__funcIZN10UpdateList3addI11ObjHolesDugEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED2Ev
+// 0x0baf6b0 _ZNSt3__110__function6__funcIZN10UpdateList3addI11ObjHolesDugEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED0Ev
+// 0x0baf6f0 _ZNKSt3__110__function6__funcIZN10UpdateList3addI11ObjHolesDugEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEv
+// 0x0baf750 _ZNKSt3__110__function6__funcIZN10UpdateList3addI11ObjHolesDugEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEPNS0_6__baseISI_EE
+// 0x0baf790 _ZNSt3__110__function6__funcIZN10UpdateList3addI11ObjHolesDugEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7destroyEv
+// 0x0baf7a0 _ZNSt3__110__function6__funcIZN10UpdateList3addI11ObjHolesDugEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE18destroy_deallocateEv
+// 0x0baf7d0 _ZNSt3__110__function6__funcIZN10UpdateList3addI11ObjHolesDugEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEEclEv
+// 0x0bb0230 _ZN11ObjHolesDug14staticTypeInfoEv
+// 0x0bb07f0 _ZNSt3__120__shared_ptr_emplaceI11ObjHolesDugNS_9allocatorIS1_EEE16__on_zero_sharedEv
+// 0x0bb0800 _ZNSt3__120__shared_ptr_emplaceI11ObjHolesDugNS_9allocatorIS1_EEE21__on_zero_shared_weakEv
+#include "game/ActorFactory.h"
+
+struct Type_1cab3c8 : SceneObject {
+    Type_1cab3c8();
+    TYPE_INFO(Type_1cab3c8, SceneObject);
+};
+
+struct Type_1cab3e8 : Type_1cab3c8 {
+    Type_1cab3e8();
+    TYPE_INFO(Type_1cab3e8, Type_1cab3c8);
+};
+
+struct ObjHolesDug : Type_1cab3e8 {
+    ObjHolesDug();
+    explicit ObjHolesDug(const ActorInit& init);
+    TYPE_INFO(ObjHolesDug, Type_1cab3e8);
+    using Lists = InUpdateList;
+    void registerSelf() override;
+    void finish() override;
+    ~ObjHolesDug() override;
+    void update();
+    char _b0[0x240];
+};
+
+template std::shared_ptr<SceneObject> createActor<ActorKind::ObjHolesDug, ObjHolesDug>(const std::shared_ptr<Scene>&, const ActorParam*);
+
+ObjHolesDug::ObjHolesDug() {}
+DEFINE_REGISTER_SELF(ObjHolesDug)

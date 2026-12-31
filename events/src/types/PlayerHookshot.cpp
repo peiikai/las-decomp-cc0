@@ -1,0 +1,49 @@
+// 0x0d7dfd0 _Z11createActorIL9ActorKind481E14PlayerHookshotENSt3__110shared_ptrI11SceneObjectEERKNS3_I5SceneEEPK10ActorParam
+// 0x0d7e100 _ZN12ActorFactory6createI14PlayerHookshotEENSt3__110shared_ptrIT_EERKPK10ActorParamRKNS3_I5SceneEERKN3ore10StringViewE
+// 0x0d7e5b0 _Z9makeActorI14PlayerHookshotENSt3__110shared_ptrIT_EERKPK10ActorParamRKN9ActorInit5PlaceE
+// 0x0d7e650 _ZNSt3__110shared_ptrI14PlayerHookshotE11make_sharedIJR9ActorInitEEES2_DpOT_
+// 0x0d80130 _ZNK14PlayerHookshot6isTypeEPK8TypeInfo
+// 0x0d802c0 _ZNK14PlayerHookshot8typeInfoEv
+// 0x0d80320 _ZN14PlayerHookshot12registerSelfEv
+// 0x0d80460 _Z6lockAsI14PlayerHookshot11SceneObjectENSt3__110shared_ptrIT_EERT0_
+// 0x0d805c0 _ZN10UpdateList3addI14PlayerHookshotEEvRKNSt3__110shared_ptrIT_EE
+// 0x0d80720 _ZNSt3__110__function6__funcIZN10UpdateList3addI14PlayerHookshotEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED2Ev
+// 0x0d80790 _ZNSt3__110__function6__funcIZN10UpdateList3addI14PlayerHookshotEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED0Ev
+// 0x0d80800 _ZNKSt3__110__function6__funcIZN10UpdateList3addI14PlayerHookshotEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEv
+// 0x0d80860 _ZNKSt3__110__function6__funcIZN10UpdateList3addI14PlayerHookshotEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEPNS0_6__baseISI_EE
+// 0x0d808a0 _ZNSt3__110__function6__funcIZN10UpdateList3addI14PlayerHookshotEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7destroyEv
+// 0x0d80900 _ZNSt3__110__function6__funcIZN10UpdateList3addI14PlayerHookshotEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE18destroy_deallocateEv
+// 0x0d80960 _ZNSt3__110__function6__funcIZN10UpdateList3addI14PlayerHookshotEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEEclEv
+// 0x0d80b70 _ZNSt3__120__shared_ptr_emplaceI14PlayerHookshotNS_9allocatorIS1_EEED2Ev
+// 0x0d80ba0 _ZNSt3__120__shared_ptr_emplaceI14PlayerHookshotNS_9allocatorIS1_EEED0Ev
+// 0x0d80be0 _ZNSt3__120__shared_ptr_emplaceI14PlayerHookshotNS_9allocatorIS1_EEE16__on_zero_sharedEv
+// 0x0d80bf0 _ZNSt3__120__shared_ptr_emplaceI14PlayerHookshotNS_9allocatorIS1_EEE21__on_zero_shared_weakEv
+#include "game/ActorFactory.h"
+
+struct Type_1cab3c8 : SceneObject {
+    Type_1cab3c8();
+    TYPE_INFO(Type_1cab3c8, SceneObject);
+};
+
+struct Type_1cab3e8 : Type_1cab3c8 {
+    Type_1cab3e8();
+    TYPE_INFO(Type_1cab3e8, Type_1cab3c8);
+};
+
+struct PlayerHookshot final : Type_1cab3e8 {
+    PlayerHookshot();
+    explicit PlayerHookshot(const ActorInit& init);  // 0x0d7e780
+    TYPE_INFO(PlayerHookshot, Type_1cab3e8);
+    using Lists = InUpdateList;
+    void registerSelf() override;
+    void finish() override;
+    ~PlayerHookshot() override;
+    void update();
+    int priority() const final { return mPriority; }
+    char _b0[0x470];
+};
+
+template std::shared_ptr<SceneObject> createActor<ActorKind::PlayerHookshot, PlayerHookshot>(const std::shared_ptr<Scene>&, const ActorParam*);
+
+PlayerHookshot::PlayerHookshot() {}
+DEFINE_REGISTER_SELF(PlayerHookshot)

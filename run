@@ -1,0 +1,11 @@
+#!/bin/sh
+# ./run <tool> [args]: run tools/<tool>.py with the project's Python: 3.13 with the packages in pylib/ (capstone, unicorn, a small lz4 stand-in),
+# or the older 3.9 of LARecomp when 3.13 is missing. LASD_PYTHON names another one.
+cd "$(dirname "$0")" || exit 1
+PY="$LASD_PYTHON"
+if [ -z "$PY" ]; then
+    PY=/opt/homebrew/bin/python3.13
+    if [ -x "$PY" ] && [ -d pylib ]; then export PYTHONPATH="$PWD/pylib"; else PY="$HOME/Developer/LARecomp/tools/venv/bin/python"; fi
+fi
+t="$1"; shift
+exec "$PY" "tools/$t.py" "$@"

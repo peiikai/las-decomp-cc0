@@ -1,0 +1,60 @@
+// 0x0b56e60 _Z11createActorIL9ActorKind525E12ObjSmallFishENSt3__110shared_ptrI11SceneObjectEERKNS3_I5SceneEEPK10ActorParam
+// 0x0b56fa0 _ZN12ActorFactory6createI12ObjSmallFishEENSt3__110shared_ptrIT_EERKPK10ActorParamRKNS3_I5SceneEERKN3ore10StringViewE
+// 0x0b573d0 _ZNSt3__110shared_ptrI12ObjSmallFishED2Ev
+// 0x0b57430 _Z9makeActorI12ObjSmallFishENSt3__110shared_ptrIT_EERKPK10ActorParamRKN9ActorInit5PlaceE
+// 0x0b574d0 _ZNSt3__110shared_ptrI12ObjSmallFishE11make_sharedIJR9ActorInitEEES2_DpOT_
+// 0x0b58d30 _ZNK12ObjSmallFish6isTypeEPK8TypeInfo
+// 0x0b58e60 _ZNK12ObjSmallFish8typeInfoEv
+// 0x0b58e80 _ZN12ObjSmallFish12registerSelfEv
+// 0x0b5be80 _ZN12ObjSmallFish14staticTypeInfoEv
+// 0x0b5bed0 _ZNK15DerivedTypeInfoI14Middle_1cab3e8E9isDerivedEPK8TypeInfo
+// 0x0b5cb60 _Z6lockAsI12ObjSmallFish11SceneObjectENSt3__110shared_ptrIT_EERT0_
+// 0x0b5d580 _ZN10UpdateList3addI12ObjSmallFishEEvRKNSt3__110shared_ptrIT_EE
+// 0x0b5d6c0 _ZNSt3__110__function6__funcIZN10UpdateList3addI12ObjSmallFishEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED2Ev
+// 0x0b5d6e0 _ZNSt3__110__function6__funcIZN10UpdateList3addI12ObjSmallFishEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED0Ev
+// 0x0b5d720 _ZNKSt3__110__function6__funcIZN10UpdateList3addI12ObjSmallFishEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEv
+// 0x0b5d780 _ZNKSt3__110__function6__funcIZN10UpdateList3addI12ObjSmallFishEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEPNS0_6__baseISI_EE
+// 0x0b5d7c0 _ZNSt3__110__function6__funcIZN10UpdateList3addI12ObjSmallFishEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7destroyEv
+// 0x0b5d7d0 _ZNSt3__110__function6__funcIZN10UpdateList3addI12ObjSmallFishEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE18destroy_deallocateEv
+// 0x0b5d800 _ZNSt3__110__function6__funcIZN10UpdateList3addI12ObjSmallFishEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEEclEv
+// 0x0b639d0 _ZNSt3__120__shared_ptr_emplaceI12ObjSmallFishNS_9allocatorIS1_EEED2Ev
+// 0x0b63a00 _ZNSt3__120__shared_ptr_emplaceI12ObjSmallFishNS_9allocatorIS1_EEED0Ev
+// 0x0b63a40 _ZNSt3__120__shared_ptr_emplaceI12ObjSmallFishNS_9allocatorIS1_EEE16__on_zero_sharedEv
+// 0x0b63a50 _ZNSt3__120__shared_ptr_emplaceI12ObjSmallFishNS_9allocatorIS1_EEE21__on_zero_shared_weakEv
+// 0x0b63a60 _Z11createActorIL9ActorKind526E12ObjSmallFishENSt3__110shared_ptrI11SceneObjectEERKNS3_I5SceneEEPK10ActorParam
+// 0x0b63ba0 _Z11createActorIL9ActorKind556E12ObjSmallFishENSt3__110shared_ptrI11SceneObjectEERKNS3_I5SceneEEPK10ActorParam
+// 0x0b63ce0 _Z11createActorIL9ActorKind558E12ObjSmallFishENSt3__110shared_ptrI11SceneObjectEERKNS3_I5SceneEEPK10ActorParam
+// 0x0b68130 _ZNK15DerivedTypeInfoI12ObjSmallFishE9isDerivedEPK8TypeInfo
+#include "game/ActorFactory.h"
+
+struct Type_1cab3c8 : SceneObject {
+    Type_1cab3c8();
+    TYPE_INFO(Type_1cab3c8, SceneObject);
+};
+
+struct Type_1cab3e8 : Type_1cab3c8 {
+    Type_1cab3e8();
+    TYPE_INFO(Type_1cab3e8, Type_1cab3c8);
+};
+
+struct Middle_1cab3e8 : Type_1cab3e8 {};
+
+struct ObjSmallFish : Middle_1cab3e8 {
+    ObjSmallFish();
+    explicit ObjSmallFish(const ActorInit& init);  // 0x0b57600
+    TYPE_INFO(ObjSmallFish, Middle_1cab3e8);
+    using Lists = InUpdateList;
+    void registerSelf() override;
+    void finish() override;
+    ~ObjSmallFish() override;
+    void update();
+    char _b0[0x980];
+};
+
+template std::shared_ptr<SceneObject> createActor<ActorKind::ObjSmallFish, ObjSmallFish>(const std::shared_ptr<Scene>&, const ActorParam*);
+template std::shared_ptr<SceneObject> createActor<ActorKind::ObjBigFish, ObjSmallFish>(const std::shared_ptr<Scene>&, const ActorParam*);
+template std::shared_ptr<SceneObject> createActor<ActorKind::ObjFishingPukuPuku, ObjSmallFish>(const std::shared_ptr<Scene>&, const ActorParam*);
+template std::shared_ptr<SceneObject> createActor<ActorKind::ObjFishingManbosFish, ObjSmallFish>(const std::shared_ptr<Scene>&, const ActorParam*);
+
+ObjSmallFish::ObjSmallFish() {}
+DEFINE_REGISTER_SELF(ObjSmallFish)

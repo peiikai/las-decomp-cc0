@@ -1,0 +1,54 @@
+// 0x0a5b8e0 _ZN21ObjAgahnimBulletPiece14staticTypeInfoEv
+// 0x0a5b930 _ZNSt3__110shared_ptrI21ObjAgahnimBulletPieceED2Ev
+// 0x0a5cae0 _Z11createActorIL9ActorKind586E21ObjAgahnimBulletPieceENSt3__110shared_ptrI11SceneObjectEERKNS3_I5SceneEEPK10ActorParam
+// 0x0a5cc20 _ZN12ActorFactory6createI21ObjAgahnimBulletPieceEENSt3__110shared_ptrIT_EERKPK10ActorParamRKNS3_I5SceneEERKN3ore10StringViewE
+// 0x0a5d050 _Z9makeActorI21ObjAgahnimBulletPieceENSt3__110shared_ptrIT_EERKPK10ActorParamRKN9ActorInit5PlaceE
+// 0x0a5d4e0 _ZNK21ObjAgahnimBulletPiece6isTypeEPK8TypeInfo
+// 0x0a5d660 _ZNK21ObjAgahnimBulletPiece8typeInfoEv
+// 0x0a5d680 _ZN21ObjAgahnimBulletPiece12registerSelfEv
+// 0x0a5d870 _Z6lockAsI21ObjAgahnimBulletPiece11SceneObjectENSt3__110shared_ptrIT_EERT0_
+// 0x0a5d9a0 _ZN10UpdateList3addI21ObjAgahnimBulletPieceEEvRKNSt3__110shared_ptrIT_EE
+// 0x0a5dae0 _ZNSt3__110__function6__funcIZN10UpdateList3addI21ObjAgahnimBulletPieceEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED2Ev
+// 0x0a5db00 _ZNSt3__110__function6__funcIZN10UpdateList3addI21ObjAgahnimBulletPieceEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED0Ev
+// 0x0a5db40 _ZNKSt3__110__function6__funcIZN10UpdateList3addI21ObjAgahnimBulletPieceEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEv
+// 0x0a5dba0 _ZNKSt3__110__function6__funcIZN10UpdateList3addI21ObjAgahnimBulletPieceEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEPNS0_6__baseISI_EE
+// 0x0a5dbe0 _ZNSt3__110__function6__funcIZN10UpdateList3addI21ObjAgahnimBulletPieceEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7destroyEv
+// 0x0a5dbf0 _ZNSt3__110__function6__funcIZN10UpdateList3addI21ObjAgahnimBulletPieceEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE18destroy_deallocateEv
+// 0x0a5dc20 _ZNSt3__110__function6__funcIZN10UpdateList3addI21ObjAgahnimBulletPieceEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEEclEv
+// 0x0a5dd40 _ZNSt3__120__shared_ptr_emplaceI21ObjAgahnimBulletPieceNS_9allocatorIS1_EEED2Ev
+// 0x0a5dd70 _ZNSt3__120__shared_ptr_emplaceI21ObjAgahnimBulletPieceNS_9allocatorIS1_EEED0Ev
+// 0x0a5ddb0 _ZNSt3__120__shared_ptr_emplaceI21ObjAgahnimBulletPieceNS_9allocatorIS1_EEE16__on_zero_sharedEv
+// 0x0a5ddc0 _ZNSt3__120__shared_ptr_emplaceI21ObjAgahnimBulletPieceNS_9allocatorIS1_EEE21__on_zero_shared_weakEv
+#include "game/ActorFactory.h"
+
+struct Type_1cab3c8 : SceneObject {
+    Type_1cab3c8();
+    TYPE_INFO(Type_1cab3c8, SceneObject);
+};
+
+struct Type_1cab3e8 : Type_1cab3c8 {
+    Type_1cab3e8();
+    TYPE_INFO(Type_1cab3e8, Type_1cab3c8);
+};
+
+struct Type_1cadfb8 : Type_1cab3e8 {
+    Type_1cadfb8();
+    TYPE_INFO(Type_1cadfb8, Type_1cab3e8);
+};
+
+struct ObjAgahnimBulletPiece : Type_1cadfb8 {
+    ObjAgahnimBulletPiece();
+    explicit ObjAgahnimBulletPiece(const ActorInit& init);
+    TYPE_INFO(ObjAgahnimBulletPiece, Type_1cadfb8);
+    using Lists = InUpdateList;
+    void registerSelf() override;
+    void finish() override;
+    ~ObjAgahnimBulletPiece() override;
+    void update();
+    char _b0[0x270];
+};
+
+template std::shared_ptr<SceneObject> createActor<ActorKind::ObjAgahnimBulletPiece, ObjAgahnimBulletPiece>(const std::shared_ptr<Scene>&, const ActorParam*);
+
+ObjAgahnimBulletPiece::ObjAgahnimBulletPiece() {}
+DEFINE_REGISTER_SELF(ObjAgahnimBulletPiece)

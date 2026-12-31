@@ -1,0 +1,640 @@
+// Functions lifted from machine code. Written by tools/lift.py; see there what is known about names (nothing) and layouts (what is used).
+// flags: -g
+#include <memory>
+#include <math.h>
+extern "C" { int __cxa_guard_acquire(void*) noexcept; void __cxa_guard_release(void*) noexcept; void __cxa_guard_abort(void*) noexcept; }
+#define unset(guard) __builtin_expect(!(__atomic_load_n(guard, __ATOMIC_ACQUIRE) & 1), 0)         // a local static that has no value yet
+template <class T> inline T& itself(T& x) { return x; }     // an object by reference: its virtual functions are looked up
+struct Pair { unsigned long a, b; };          // a result in two registers
+// An object made on first use, with a function that destroys it: Class::instance() in the game, see PlayerManager.h. N is its size.
+template<int N> struct Single { char _[N]; Single(void* make) { ((void (*)(void*))make)(this); } };
+template<int N> inline Single<N>* single(void* at, void* make, void* end) {
+    auto& p = *(std::unique_ptr<Single<N>, void (*)(Single<N>*)>*)at;
+    if (!p) { p.reset(new Single<N>(make)); p.get_deleter() = (void (*)(Single<N>*))end; }
+    return p.get();
+}
+#define pairA(p) (p).a
+#define pairB(p) (p).b
+struct Ret { unsigned long a[4]; Ret(const Ret&); };          // a result that is handed on in memory
+typedef float V4 __attribute__((vector_size(16)));
+using Owner = std::__shared_weak_count;          // the counts of an object that is shared
+// What has to be undone when a call throws; stands for local objects with destructors that are not known yet.
+#define INLINE __attribute__((always_inline))
+#define ELSEWHERE __attribute__((weak))          // stands for a function of another source file: put in only at link time
+#define HIDDEN __attribute__((nodebug))      // the compiler's own flag of a `new T(...)`: it has no name in the debug info, which decides where it is set
+template<int N, class... A> inline INLINE void put(void* to, void* self, A... a) { new (to) Ret(((Ret (*)(void*, A...))(*(void***)self)[N])(self, a...)); }          // the same for a virtual function
+// The function has a local object that leaves no code but keeps its last call from becoming a jump (see docs/MATCHING.md, "Helpers in another file").
+#define LOCAL __attribute__((disable_tail_calls))
+template<class T, class U> static inline INLINE T bits(U u) { T t; __builtin_memcpy(&t, &u, sizeof t); return t; }
+inline bool isAlive(const void* object) { return object && !(((const unsigned*)object)[16] & 0x40000000); }      // see lib/states.h
+inline bool isActive(const void* object) { return (((const unsigned*)object)[16] & 0x40000017) == 0x17; }
+// a shared_ptr made for one call; see lib/states.h
+struct Two { unsigned char a, b; };      // two small numbers given back together
+struct Made : Two { inline Made(int x, int y) { a = x; b = y; } };
+struct Thing { char _0[0x40]; unsigned flags; };
+struct Copy {
+    alignas(8) char raw[16];
+    inline INLINE Copy(const void* object, Owner* owner) { __builtin_memcpy(raw, &object, 8); __builtin_memcpy(raw + 8, &owner, 8); }
+    inline INLINE operator const std::shared_ptr<Thing>&() const { return *reinterpret_cast<const std::shared_ptr<Thing>*>(raw); }
+};
+inline bool isAlive(std::shared_ptr<Thing> p) { return p && !(p->flags & 0x40000000); }
+struct Rare { char _0[0x40]; unsigned flags; };          // the same for a kind of object that is mostly not there
+struct RareCopy {
+    alignas(8) char raw[16];
+    inline INLINE RareCopy(const void* object, Owner* owner) { __builtin_memcpy(raw, &object, 8); __builtin_memcpy(raw + 8, &owner, 8); }
+    inline INLINE operator const std::shared_ptr<Rare>&() const { return *reinterpret_cast<const std::shared_ptr<Rare>*>(raw); }
+};
+inline bool isAlive(std::shared_ptr<Rare> p) { return p && !(p->flags & 0x40000000); }
+template<class S, int K> struct Item { char _0[0x40]; unsigned flags; };          // the same with a class for each place, so that each has counts of its own (style 'own')
+template<class S, int K> struct ItemCopy {
+    alignas(8) char raw[16];
+    inline INLINE ItemCopy(const void* object, Owner* owner) { __builtin_memcpy(raw, &object, 8); __builtin_memcpy(raw + 8, &owner, 8); }
+    inline INLINE operator const std::shared_ptr<Item<S, K>>&() const { return *reinterpret_cast<const std::shared_ptr<Item<S, K>>*>(raw); }
+};
+template<class S, int K> union Held {          // what weak_ptr::lock() gives, when it is let go of by a function that was not put in place
+    std::shared_ptr<Item<S, K>> p; Owner* raw[2];
+    inline INLINE Held(void* weak) : p(reinterpret_cast<std::weak_ptr<Item<S, K>>*>(weak)->lock()) {}
+    inline INLINE ~Held() {}
+    inline INLINE operator const std::shared_ptr<Item<S, K>>&() const { return p; }
+};
+template<class S, int K> inline bool isAlive(std::shared_ptr<Item<S, K>> p) { return p && !(p->flags & 0x40000000); }
+struct Any; typedef void (Any::*Method)();
+inline INLINE float notSet() { float f; return f; }
+#define fundef notSet()          // a decimal argument the caller does not set
+template<class F> struct Guard { F f; bool on; inline INLINE ~Guard() { if (on) f(); } };
+#include "lib/vec.h"
+
+namespace per {
+namespace at_723a10 {
+struct C_723a10_3;
+struct C_723a10_2;
+struct C_723a10;
+struct C_723a10_1;
+struct C_723a10_4;
+struct C_723a10_3 {
+    void sub_0724350(unsigned);
+};
+struct C_723a10_2 {
+};
+struct C_723a10 {
+    void f_723a10();
+    char _0[0x80];
+    C_723a10_1* m80;
+    char _88[0x1d8];
+    C_723a10_2 m260;
+    char _261[0xd8f];
+    C_723a10_3 mff0;
+    char _ff1[0x37f];
+    C_723a10_4* m1370;
+};
+struct C_723a10_1 {
+    void sub_0fb68e0(void*);
+};
+struct C_723a10_4 {
+    virtual void v0();
+    virtual void v1();
+    virtual void v2();
+    virtual void v3();
+    virtual void v4();
+    virtual void v5();
+    virtual void v6();
+    virtual void v7();
+    virtual void v8();
+    virtual void v9();
+    virtual void v10();
+    virtual void v11();
+    virtual void v12();
+    virtual void v13();
+    virtual void v14();
+    virtual void v15();
+    virtual void v16();
+    virtual void v17();
+    virtual void v18();
+    virtual void v19();
+    virtual void v20();
+    virtual void v21();
+    virtual void v22();
+    virtual void v23();
+    virtual void v24();
+};
+void C_723a10::f_723a10() {
+    mff0.sub_0724350(0);
+    m1370->v24();
+    C_723a10_1* x0_3 = m80;
+    if (x0_3) {
+        x0_3->sub_0fb68e0(&m260);
+        return;
+    }
+}
+}
+
+namespace at_725080 {
+struct C_725080;
+struct C_725080_1;
+struct C_725080_2;
+struct C_725080 {
+    void f_725080();
+    char _0[0x136a];
+    unsigned char m136a;
+    char _136b[0x105];
+    C_725080_1* m1470;
+    char _1478[0x28];
+    void* m14a0;
+    Owner* m14a8;
+};
+struct C_725080_1 {
+    virtual void v0();
+    virtual void v1();
+    virtual void v2();
+    virtual void v3();
+    virtual void v4();
+    virtual void v5();
+    virtual void v6();
+    virtual void v7();
+    virtual void v8();
+    virtual void v9();
+    virtual void v10();
+    virtual void v11();
+    virtual void v12();
+    virtual void v13();
+    virtual void v14();
+    virtual void v15();
+    virtual void v16();
+    virtual void v17(void*, float, float);
+};
+struct C_725080_2 {
+    void* m0;
+    Owner* m8;
+};
+void C_725080::f_725080() {
+    C_725080_1* x0_1;
+    Owner* x20_1;
+    Owner* x8_2;
+    C_725080_2 fr0;
+    x0_1 = m1470;
+    fr0.m0 = m14a0;
+    x8_2 = m14a8;
+    fr0.m8 = x8_2;
+    if (x8_2) {
+        x8_2->__add_shared();
+    }
+    {
+    auto c4_ = [&]() INLINE {
+        Owner* x20_2e = fr0.m8;
+        if (x20_2e) {
+            x20_2e->__release_shared();
+        }
+    };
+    Guard<decltype(c4_)> c4{c4_, true};
+    x0_1->v17(&fr0, 0.0f, 0.0f);
+    c4.on = false;
+    }
+    x20_1 = fr0.m8;
+    if (x20_1) {
+        x20_1->__release_shared();
+    }
+    m136a = 0;
+}
+}
+
+namespace at_725290 {
+struct C_725290 {
+    void f_725290();
+    char _0[0x1460];
+    unsigned m1460;
+};
+void C_725290::f_725290() {
+    m1460 = m1460 & 0xfffffffe;
+}
+}
+
+namespace at_7252a0 {
+struct C_7252a0;
+struct C_7252a0_1;
+struct C_7252a0_2;
+struct C_7252a0 {
+    void f_7252a0();
+    char _0[0x13d4];
+    unsigned short m13d4;
+    char _13d6[0x8a];
+    unsigned m1460;
+    char _1464[0x9c];
+    C_7252a0_1* m1500;
+    char _1508[0x8];
+    void* m1510;
+    Owner* m1518;
+};
+struct C_7252a0_1 {
+    virtual void v0();
+    virtual void v1();
+    virtual void v2();
+    virtual void v3();
+    virtual void v4();
+    virtual void v5();
+    virtual void v6();
+    virtual void v7();
+    virtual void v8();
+    virtual void v9();
+    virtual void v10();
+    virtual void v11();
+    virtual void v12();
+    virtual void v13();
+    virtual void v14();
+    virtual void v15();
+    virtual void v16();
+    virtual void v17(void*, float, float);
+    virtual void v18();
+    virtual void v19();
+    virtual void v20();
+    virtual void v21();
+    virtual void v22();
+    virtual void v23();
+    virtual void v24(float);
+};
+struct C_7252a0_2 {
+    void* m0;
+    Owner* m8;
+};
+void C_7252a0::f_7252a0() {
+    C_7252a0_1* x0_1;
+    Owner* x20_1;
+    Owner* x8_2;
+    C_7252a0_2 fr0;
+    x0_1 = m1500;
+    fr0.m0 = m1510;
+    x8_2 = m1518;
+    fr0.m8 = x8_2;
+    if (x8_2) {
+        x8_2->__add_shared();
+    }
+    {
+    auto c4_ = [&]() INLINE {
+        Owner* x20_2e = fr0.m8;
+        if (x20_2e) {
+            x20_2e->__release_shared();
+        }
+    };
+    Guard<decltype(c4_)> c4{c4_, true};
+    x0_1->v17(&fr0, 0.0f, 0.0f);
+    c4.on = false;
+    }
+    x20_1 = fr0.m8;
+    if (x20_1) {
+        x20_1->__release_shared();
+    }
+    m1500->v24(0.0f);
+    m1460 = m1460 & 0xfffffff3 | 1;
+    m13d4 = 120;
+}
+}
+
+namespace at_7255e0 {
+struct C_7255e0;
+struct C_7255e0_1;
+struct C_7255e0 {
+    void sub_0fac040();
+    void f_7255e0();
+    char _0[0x1470];
+    C_7255e0_1* m1470;
+};
+struct C_7255e0_1 {
+    virtual void v0();
+    virtual void v1();
+    virtual void v2();
+    virtual void v3();
+    virtual void v4();
+    virtual void v5();
+    virtual void v6();
+    virtual void v7();
+    virtual void v8();
+    virtual void v9();
+    virtual void v10();
+    virtual void v11();
+    virtual void v12();
+    virtual void v13();
+    virtual void v14();
+    virtual void v15();
+    virtual void v16();
+    virtual void v17();
+    virtual void v18();
+    virtual void v19();
+    virtual void v20();
+    virtual void v21();
+    virtual void v22();
+    virtual unsigned v23(unsigned);
+};
+void C_7255e0::f_7255e0() {
+    if (m1470->v23(0) >> 0 & 1) {
+        sub_0fac040();
+        return;
+    }
+}
+}
+
+namespace at_726e00 {
+struct C_726e00;
+struct C_726e00_2;
+struct C_726e00_1;
+struct C_726e00 {
+    void f_726e00(void* x1);
+    char _0[0x8];
+    C_726e00_1* m8;
+};
+struct C_726e00_2 {
+    void sub_0f9ec50(void*);
+};
+struct C_726e00_1 {
+    char _0[0x13a0];
+    C_726e00_2 m13a0;
+};
+void C_726e00::f_726e00(void* x1) {
+    m8->m13a0.sub_0f9ec50(x1);
+}
+}
+
+namespace at_729fb0 {
+struct C_729fb0;
+struct C_729fb0_2;
+struct C_729fb0_1;
+struct C_729fb0 {
+    void f_729fb0();
+    C_729fb0_1* m0;
+    void* m8;
+    char _10[0x30];
+    void* m40;
+    Owner* m48;
+};
+struct C_729fb0_2 {
+};
+struct C_729fb0_1 {
+    char _0[0x48];
+    C_729fb0_2 m48;
+};
+extern C_729fb0_1 data_1bb33b0;
+void C_729fb0::f_729fb0() {
+    m40 = nullptr;
+    m0 = &data_1bb33b0;
+    m8 = &data_1bb33b0.m48;
+    Owner* x0_1 = m48;
+    m48 = nullptr;
+    if (!x0_1) {
+        return;
+    }
+    x0_1->__release_weak();
+    Owner* x0_2 = m48;
+    if (x0_2) {
+        x0_2->__release_weak();
+        return;
+    }
+}
+}
+
+namespace at_72b230 {
+struct C_72b230 {
+    V4 f_72b230(float s0);
+    char _0[0x10];
+    V4 m10;
+    V4 m20;
+    char _30[0x80];
+    V4 mb0;
+    V4 mc0;
+};
+V4 C_72b230::f_72b230(float s0) {
+    V4 q0 = vOne(s0);
+    V4 q1_2 = vOne(1.0f - vGet(q0, 0));
+    V4 q2_1 = vOne(vGet(q1_2, 0) * vGet(q1_2, 0));
+    V4 q4_2 = vMake(3.0f, 3.0f, 3.0f, 3.0f);
+    V4 q3_4 = vOne(vGet(q0, 0) * vGet(q0, 0));
+    V4 q1_5 = vAdd(vAdd(vMul(m10, vDup(vOne(vGet(q1_2, 0) * vGet(q2_1, 0)), 0)), vMul(vMul(vMul(mb0, q4_2), vDup(q2_1, 0)), vDup(q0, 0))), vMul(vMul(vMul(mc0, q4_2), vDup(q1_2, 0)), vDup(q3_4, 0)));
+    return vAdd(vMul(m20, vDup(vOne(vGet(q3_4, 0) * vGet(q0, 0)), 0)), q1_5);
+}
+}
+
+namespace at_72b7e0 {
+struct C_72b7e0;
+struct C_72b7e0_1;
+struct C_72b7e0_2;
+struct C_72b7e0 {
+    void f_72b7e0(C_72b7e0_2* x1);
+    char _0[0x40];
+    C_72b7e0_1* m40;
+    Owner* m48;
+};
+struct C_72b7e0_1 {
+    char _0[0x160];
+    unsigned char m160;
+};
+struct C_72b7e0_2 {
+    void sub_07c7690();
+};
+void C_72b7e0::f_72b7e0(C_72b7e0_2* x1) {
+    Owner* x0_1;
+    Owner* x0_2;
+    Owner* x19_1;
+    C_72b7e0_1* x8_1;
+    auto cw_ = [&]() INLINE {
+        if (x19_1) {
+            x19_1->__release_shared();
+        }
+    };
+    Guard<decltype(cw_)> cw{cw_, false};
+    x0_1 = m48;
+    if (!x0_1) {
+        goto L72b858;
+    }
+n1:;
+    x0_2 = x0_1->lock();
+    x19_1 = x0_2;
+    if (!x0_2) {
+        goto L72b85c;
+    }
+n2:;
+    x8_1 = m40;
+    if (!x8_1 || x8_1->m160 == 0) {
+        goto L72b85c;
+    }
+L72b81c:;
+    x19_1->__release_shared();
+    goto L72b868;
+L72b858:;
+    x19_1 = nullptr;
+L72b85c:;
+    cw.on = true;
+    x1->sub_07c7690();
+    cw.on = false;
+    if (x19_1) {
+        goto L72b81c;
+    }
+L72b868:;
+}
+}
+
+namespace at_72bd90 {
+struct C_72bd90;
+struct C_72bd90_1;
+struct C_72bd90_2;
+struct C_72bd90_3;
+struct C_72bd90_4;
+struct C_72bd90_5;
+struct C_72bd90 {
+    unsigned sub_072bf50();
+    void sub_072c0f0(void*, void*, unsigned);
+    void f_72bd90(C_72bd90_5* x1);
+    char _0[0x80];
+    void* m80;
+    void* m88;
+    char _90[0x8];
+    void* m98;
+    void* ma0;
+};
+struct C_72bd90_1 {
+    virtual void v0();
+    virtual void v1();
+    virtual void v2();
+    virtual void v3();
+    virtual void v4() noexcept;
+    virtual void v5() noexcept;
+};
+struct C_72bd90_2 {
+    virtual void v0();
+    virtual void v1();
+    virtual C_72bd90_1* v2();
+    virtual void v3(void*);
+    virtual void v4() noexcept;
+    virtual void v5() noexcept;
+    virtual void v6();
+};
+struct C_72bd90_3 {
+    void sub_072bb10(void*, void*, void*, void*);
+    char _0[0x20];
+    C_72bd90_2* m20;
+    char _28[0x8];
+};
+struct C_72bd90_4 {
+    char _0[0x20];
+    C_72bd90_1* m20;
+    char _28[0x8];
+};
+struct C_72bd90_5 {
+    void* m0;
+    void* m8;
+};
+void C_72bd90::f_72bd90(C_72bd90_5* x1) {
+    C_72bd90_1* x0_10;
+    C_72bd90_2* x0_3;
+    C_72bd90_2* x0_4p;
+    C_72bd90_2* x0_6;
+    C_72bd90_1* x0_8p;
+    C_72bd90_2* x0_9p;
+    C_72bd90_3 fr30;
+    C_72bd90_4 fr0;
+    if (sub_072bf50() >> 0 & 1) {
+        fr30.sub_072bb10(m80, m88, x1->m0, x1->m8);
+        x0_3 = fr30.m20;
+        if (x0_3) {
+            {
+            auto c15_ = [&]() INLINE {
+                C_72bd90_2* x0_12pe = fr30.m20;
+                if ((void*)&fr30 == (void*)x0_12pe) {
+                    x0_12pe->v4();
+                } else {
+                    if (x0_12pe) {
+                        x0_12pe->v5();
+                    }
+                }
+            };
+            Guard<decltype(c15_)> c15{c15_, true};
+            x0_3->v6();
+            c15.on = false;
+            }
+            x0_4p = fr30.m20;
+            if ((void*)&fr30 == (void*)x0_4p) {
+                x0_4p->v4();
+            } else {
+                if (x0_4p) {
+                    x0_4p->v5();
+                }
+            }
+        }
+        fr30.sub_072bb10(m98, ma0, x1->m0, x1->m8);
+        x0_6 = fr30.m20;
+        if (x0_6) {
+            auto cw_ = [&]() INLINE {
+                C_72bd90_2* x0_12pe = fr30.m20;
+                if ((void*)&fr30 == (void*)x0_12pe) {
+                    x0_12pe->v4();
+                } else {
+                    if (x0_12pe) {
+                        x0_12pe->v5();
+                    }
+                }
+            };
+            Guard<decltype(cw_)> cw{cw_, false};
+            if ((void*)&fr30 == (void*)x0_6) {
+                fr0.m20 = (C_72bd90_1*)&fr0;
+                cw.on = true;
+                x0_6->v3(&fr0);
+                cw.on = false;
+            } else {
+                cw.on = true;
+                x0_10 = x0_6->v2();
+                cw.on = false;
+                fr0.m20 = x0_10;
+            }
+        } else {
+            fr0.m20 = nullptr;
+        }
+        {
+        auto c16_ = [&]() INLINE {
+            C_72bd90_1* x0_14e = fr0.m20;
+            if ((void*)&fr0 == (void*)x0_14e) {
+                x0_14e->v4();
+            } else {
+                if (x0_14e) {
+                    x0_14e->v5();
+                }
+            }
+            C_72bd90_2* x0_12pe = fr30.m20;
+            if ((void*)&fr30 == (void*)x0_12pe) {
+                x0_12pe->v4();
+            } else {
+                if (x0_12pe) {
+                    x0_12pe->v5();
+                }
+            }
+        };
+        Guard<decltype(c16_)> c16{c16_, true};
+        sub_072c0f0(x1, &fr0, 3);
+        c16.on = false;
+        }
+        x0_8p = fr0.m20;
+        if ((void*)&fr0 == (void*)x0_8p) {
+            x0_8p->v4();
+        } else {
+            if (x0_8p) {
+                x0_8p->v5();
+            }
+        }
+        x0_9p = fr30.m20;
+        if ((void*)&fr30 == (void*)x0_9p) {
+            x0_9p->v4();
+        } else {
+            if (x0_9p) {
+                x0_9p->v5();
+            }
+        }
+    }
+}
+}
+
+}
+// family 0x0723a10 _ZN3per9at_723a108C_723a108f_723a10Ev
+// family 0x0725080 _ZN3per9at_7250808C_7250808f_725080Ev
+// family 0x0725290 _ZN3per9at_7252908C_7252908f_725290Ev
+// family 0x07252a0 _ZN3per9at_7252a08C_7252a08f_7252a0Ev
+// family 0x07255e0 _ZN3per9at_7255e08C_7255e08f_7255e0Ev
+// family 0x0726e00 _ZN3per9at_726e008C_726e008f_726e00EPv
+// family 0x0729fb0 _ZN3per9at_729fb08C_729fb08f_729fb0Ev
+// family 0x072b230 _ZN3per9at_72b2308C_72b2308f_72b230Ef
+// family 0x072b7e0 _ZN3per9at_72b7e08C_72b7e08f_72b7e0EPNS0_10C_72b7e0_2E
+// family 0x072bd90 _ZN3per9at_72bd908C_72bd908f_72bd90EPNS0_10C_72bd90_5E

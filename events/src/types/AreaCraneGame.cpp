@@ -1,0 +1,50 @@
+// 0x004eff0 _Z11createActorIL9ActorKind521E13AreaCraneGameENSt3__110shared_ptrI11SceneObjectEERKNS3_I5SceneEEPK10ActorParam
+// 0x004f130 _ZN12ActorFactory6createI13AreaCraneGameEENSt3__110shared_ptrIT_EERKPK10ActorParamRKNS3_I5SceneEERKN3ore10StringViewE
+// 0x004f560 _ZNSt3__110shared_ptrI13AreaCraneGameED2Ev
+// 0x004f5c0 _Z9makeActorI13AreaCraneGameENSt3__110shared_ptrIT_EERKPK10ActorParamRKN9ActorInit5PlaceE
+// 0x004f660 _ZNSt3__110shared_ptrI13AreaCraneGameE11make_sharedIJR9ActorInitEEES2_DpOT_
+// 0x0050430 _ZNK13AreaCraneGame6isTypeEPK8TypeInfo
+// 0x0050560 _ZNK13AreaCraneGame8typeInfoEv
+// 0x0050580 _ZN13AreaCraneGame12registerSelfEv
+// 0x0050670 _Z6lockAsI13AreaCraneGame11SceneObjectENSt3__110shared_ptrIT_EERT0_
+// 0x00507a0 _ZN10UpdateList3addI13AreaCraneGameEEvRKNSt3__110shared_ptrIT_EE
+// 0x00508e0 _ZNSt3__110__function6__funcIZN10UpdateList3addI13AreaCraneGameEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED2Ev
+// 0x0050900 _ZNSt3__110__function6__funcIZN10UpdateList3addI13AreaCraneGameEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED0Ev
+// 0x0050940 _ZNKSt3__110__function6__funcIZN10UpdateList3addI13AreaCraneGameEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEv
+// 0x00509a0 _ZNKSt3__110__function6__funcIZN10UpdateList3addI13AreaCraneGameEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEPNS0_6__baseISI_EE
+// 0x00509e0 _ZNSt3__110__function6__funcIZN10UpdateList3addI13AreaCraneGameEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7destroyEv
+// 0x00509f0 _ZNSt3__110__function6__funcIZN10UpdateList3addI13AreaCraneGameEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE18destroy_deallocateEv
+// 0x0050a20 _ZNSt3__110__function6__funcIZN10UpdateList3addI13AreaCraneGameEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEEclEv
+// 0x00535f0 _ZN13AreaCraneGame14staticTypeInfoEv
+// 0x0059020 _ZNSt3__120__shared_ptr_emplaceI13AreaCraneGameNS_9allocatorIS1_EEED2Ev
+// 0x0059050 _ZNSt3__120__shared_ptr_emplaceI13AreaCraneGameNS_9allocatorIS1_EEED0Ev
+// 0x0059090 _ZNSt3__120__shared_ptr_emplaceI13AreaCraneGameNS_9allocatorIS1_EEE16__on_zero_sharedEv
+// 0x00590a0 _ZNSt3__120__shared_ptr_emplaceI13AreaCraneGameNS_9allocatorIS1_EEE21__on_zero_shared_weakEv
+#include "game/ActorFactory.h"
+
+struct Type_1cab3c8 : SceneObject {
+    Type_1cab3c8();
+    TYPE_INFO(Type_1cab3c8, SceneObject);
+};
+
+struct Type_1cab3e8 : Type_1cab3c8 {
+    Type_1cab3e8();
+    TYPE_INFO(Type_1cab3e8, Type_1cab3c8);
+};
+
+struct AreaCraneGame : Type_1cab3e8 {
+    AreaCraneGame();
+    explicit AreaCraneGame(const ActorInit& init);  // 0x004f790
+    TYPE_INFO(AreaCraneGame, Type_1cab3e8);
+    using Lists = InUpdateList;
+    void registerSelf() override;
+    void finish() override;
+    ~AreaCraneGame() override;
+    void update();
+    char _b0[0x400];
+};
+
+template std::shared_ptr<SceneObject> createActor<ActorKind::AreaCraneGame, AreaCraneGame>(const std::shared_ptr<Scene>&, const ActorParam*);
+
+AreaCraneGame::AreaCraneGame() {}
+DEFINE_REGISTER_SELF(AreaCraneGame)

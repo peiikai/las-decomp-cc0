@@ -1,0 +1,50 @@
+// 0x004dc20 _Z11createActorIL9ActorKind584E22AreaCameraOffsetChangeENSt3__110shared_ptrI11SceneObjectEERKNS3_I5SceneEEPK10ActorParam
+// 0x004dd60 _ZN12ActorFactory6createI22AreaCameraOffsetChangeEENSt3__110shared_ptrIT_EERKPK10ActorParamRKNS3_I5SceneEERKN3ore10StringViewE
+// 0x004e190 _ZNSt3__110shared_ptrI22AreaCameraOffsetChangeED2Ev
+// 0x004e1f0 _Z9makeActorI22AreaCameraOffsetChangeENSt3__110shared_ptrIT_EERKPK10ActorParamRKN9ActorInit5PlaceE
+// 0x004e4e0 _ZNK22AreaCameraOffsetChange6isTypeEPK8TypeInfo
+// 0x004e610 _ZNK22AreaCameraOffsetChange8typeInfoEv
+// 0x004e630 _ZN22AreaCameraOffsetChange12registerSelfEv
+// 0x004e710 _Z6lockAsI22AreaCameraOffsetChange11SceneObjectENSt3__110shared_ptrIT_EERT0_
+// 0x004e840 _ZN10UpdateList3addI22AreaCameraOffsetChangeEEvRKNSt3__110shared_ptrIT_EE
+// 0x004e950 _ZNSt3__110__function6__funcIZN10UpdateList3addI22AreaCameraOffsetChangeEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED2Ev
+// 0x004e970 _ZNSt3__110__function6__funcIZN10UpdateList3addI22AreaCameraOffsetChangeEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED0Ev
+// 0x004e9b0 _ZNKSt3__110__function6__funcIZN10UpdateList3addI22AreaCameraOffsetChangeEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEv
+// 0x004ea10 _ZNKSt3__110__function6__funcIZN10UpdateList3addI22AreaCameraOffsetChangeEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEPNS0_6__baseISI_EE
+// 0x004ea50 _ZNSt3__110__function6__funcIZN10UpdateList3addI22AreaCameraOffsetChangeEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7destroyEv
+// 0x004ea60 _ZNSt3__110__function6__funcIZN10UpdateList3addI22AreaCameraOffsetChangeEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE18destroy_deallocateEv
+// 0x004ea90 _ZNSt3__110__function6__funcIZN10UpdateList3addI22AreaCameraOffsetChangeEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEEclEv
+// 0x004ef10 _ZN22AreaCameraOffsetChange14staticTypeInfoEv
+// 0x004ef60 _ZNSt3__120__shared_ptr_emplaceI22AreaCameraOffsetChangeNS_9allocatorIS1_EEED2Ev
+// 0x004ef90 _ZNSt3__120__shared_ptr_emplaceI22AreaCameraOffsetChangeNS_9allocatorIS1_EEED0Ev
+// 0x004efd0 _ZNSt3__120__shared_ptr_emplaceI22AreaCameraOffsetChangeNS_9allocatorIS1_EEE16__on_zero_sharedEv
+// 0x004efe0 _ZNSt3__120__shared_ptr_emplaceI22AreaCameraOffsetChangeNS_9allocatorIS1_EEE21__on_zero_shared_weakEv
+#include "game/ActorFactory.h"
+
+struct Type_1cab3c8 : SceneObject {
+    Type_1cab3c8();
+    TYPE_INFO(Type_1cab3c8, SceneObject);
+};
+
+struct Type_1cab3e8 : Type_1cab3c8 {
+    Type_1cab3e8();
+    TYPE_INFO(Type_1cab3e8, Type_1cab3c8);
+};
+
+struct AreaCameraOffsetChange final : Type_1cab3e8 {
+    AreaCameraOffsetChange();
+    explicit AreaCameraOffsetChange(const ActorInit& init);
+    TYPE_INFO(AreaCameraOffsetChange, Type_1cab3e8);
+    using Lists = InUpdateList;
+    void registerSelf() override;
+    void finish() override;
+    ~AreaCameraOffsetChange() override;
+    void update();
+    int priority() const final { return mPriority; }
+    char _b0[0x240];
+};
+
+template std::shared_ptr<SceneObject> createActor<ActorKind::AreaCameraOffsetChange, AreaCameraOffsetChange>(const std::shared_ptr<Scene>&, const ActorParam*);
+
+AreaCameraOffsetChange::AreaCameraOffsetChange() {}
+DEFINE_REGISTER_SELF(AreaCameraOffsetChange)

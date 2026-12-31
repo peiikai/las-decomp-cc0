@@ -1,0 +1,55 @@
+// 0x05e12f0 _ZNSt3__110shared_ptrI20ObjPotDemonKingMagicED2Ev
+// 0x05e9830 _ZN20ObjPotDemonKingMagic14staticTypeInfoEv
+// 0x0c306e0 _Z11createActorIL9ActorKind488E20ObjPotDemonKingMagicENSt3__110shared_ptrI11SceneObjectEERKNS3_I5SceneEEPK10ActorParam
+// 0x0c30820 _ZN12ActorFactory6createI20ObjPotDemonKingMagicEENSt3__110shared_ptrIT_EERKPK10ActorParamRKNS3_I5SceneEERKN3ore10StringViewE
+// 0x0c30c50 _Z9makeActorI20ObjPotDemonKingMagicENSt3__110shared_ptrIT_EERKPK10ActorParamRKN9ActorInit5PlaceE
+// 0x0c30cf0 _ZNSt3__110shared_ptrI20ObjPotDemonKingMagicE11make_sharedIJR9ActorInitEEES2_DpOT_
+// 0x0c317f0 _ZNK20ObjPotDemonKingMagic6isTypeEPK8TypeInfo
+// 0x0c31970 _ZNK20ObjPotDemonKingMagic8typeInfoEv
+// 0x0c31990 _ZN20ObjPotDemonKingMagic12registerSelfEv
+// 0x0c31db0 _Z6lockAsI20ObjPotDemonKingMagic11SceneObjectENSt3__110shared_ptrIT_EERT0_
+// 0x0c31ee0 _ZN10UpdateList3addI20ObjPotDemonKingMagicEEvRKNSt3__110shared_ptrIT_EE
+// 0x0c32020 _ZNSt3__110__function6__funcIZN10UpdateList3addI20ObjPotDemonKingMagicEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED2Ev
+// 0x0c32040 _ZNSt3__110__function6__funcIZN10UpdateList3addI20ObjPotDemonKingMagicEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED0Ev
+// 0x0c32080 _ZNKSt3__110__function6__funcIZN10UpdateList3addI20ObjPotDemonKingMagicEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEv
+// 0x0c320e0 _ZNKSt3__110__function6__funcIZN10UpdateList3addI20ObjPotDemonKingMagicEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEPNS0_6__baseISI_EE
+// 0x0c32120 _ZNSt3__110__function6__funcIZN10UpdateList3addI20ObjPotDemonKingMagicEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7destroyEv
+// 0x0c32130 _ZNSt3__110__function6__funcIZN10UpdateList3addI20ObjPotDemonKingMagicEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE18destroy_deallocateEv
+// 0x0c32160 _ZNSt3__110__function6__funcIZN10UpdateList3addI20ObjPotDemonKingMagicEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEEclEv
+// 0x0c330f0 _ZNSt3__120__shared_ptr_emplaceI20ObjPotDemonKingMagicNS_9allocatorIS1_EEED2Ev
+// 0x0c33120 _ZNSt3__120__shared_ptr_emplaceI20ObjPotDemonKingMagicNS_9allocatorIS1_EEED0Ev
+// 0x0c33160 _ZNSt3__120__shared_ptr_emplaceI20ObjPotDemonKingMagicNS_9allocatorIS1_EEE16__on_zero_sharedEv
+// 0x0c33170 _ZNSt3__120__shared_ptr_emplaceI20ObjPotDemonKingMagicNS_9allocatorIS1_EEE21__on_zero_shared_weakEv
+#include "game/ActorFactory.h"
+
+struct Type_1cab3c8 : SceneObject {
+    Type_1cab3c8();
+    TYPE_INFO(Type_1cab3c8, SceneObject);
+};
+
+struct Type_1cab3e8 : Type_1cab3c8 {
+    Type_1cab3e8();
+    TYPE_INFO(Type_1cab3e8, Type_1cab3c8);
+};
+
+struct Type_1cadfb8 : Type_1cab3e8 {
+    Type_1cadfb8();
+    TYPE_INFO(Type_1cadfb8, Type_1cab3e8);
+};
+
+struct ObjPotDemonKingMagic : Type_1cadfb8 {
+    ObjPotDemonKingMagic();
+    explicit ObjPotDemonKingMagic(const ActorInit& init);  // 0x0c30e20
+    TYPE_INFO(ObjPotDemonKingMagic, Type_1cadfb8);
+    using Lists = InUpdateList;
+    void registerSelf() override;
+    void finish() override;
+    ~ObjPotDemonKingMagic() override;
+    void update();
+    char _b0[0x380];
+};
+
+template std::shared_ptr<SceneObject> createActor<ActorKind::ObjPotDemonKingMagic, ObjPotDemonKingMagic>(const std::shared_ptr<Scene>&, const ActorParam*);
+
+ObjPotDemonKingMagic::ObjPotDemonKingMagic() {}
+DEFINE_REGISTER_SELF(ObjPotDemonKingMagic)

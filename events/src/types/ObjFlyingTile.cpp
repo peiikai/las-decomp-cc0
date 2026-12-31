@@ -1,0 +1,52 @@
+// 0x00796a0 _ZN13ObjFlyingTile14staticTypeInfoEv
+// 0x007b5e0 _ZNSt3__110shared_ptrI13ObjFlyingTileED2Ev
+// 0x0b8ace0 _Z11createActorIL9ActorKind292E13ObjFlyingTileENSt3__110shared_ptrI11SceneObjectEERKNS3_I5SceneEEPK10ActorParam
+// 0x0b8ae20 _ZN12ActorFactory6createI13ObjFlyingTileEENSt3__110shared_ptrIT_EERKPK10ActorParamRKNS3_I5SceneEERKN3ore10StringViewE
+// 0x0b8b250 _Z9makeActorI13ObjFlyingTileENSt3__110shared_ptrIT_EERKPK10ActorParamRKN9ActorInit5PlaceE
+// 0x0b8b2f0 _ZNSt3__110shared_ptrI13ObjFlyingTileE11make_sharedIJR9ActorInitEEES2_DpOT_
+// 0x0b8d130 _ZNK13ObjFlyingTile6isTypeEPK8TypeInfo
+// 0x0b8d260 _ZNK13ObjFlyingTile8typeInfoEv
+// 0x0b8d280 _ZN13ObjFlyingTile12registerSelfEv
+// 0x0b8d550 _Z6lockAsI13ObjFlyingTile11SceneObjectENSt3__110shared_ptrIT_EERT0_
+// 0x0b8d680 _ZN10UpdateList3addI13ObjFlyingTileEEvRKNSt3__110shared_ptrIT_EE
+// 0x0b8d7c0 _ZNSt3__110__function6__funcIZN10UpdateList3addI13ObjFlyingTileEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED2Ev
+// 0x0b8d7e0 _ZNSt3__110__function6__funcIZN10UpdateList3addI13ObjFlyingTileEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED0Ev
+// 0x0b8d820 _ZNKSt3__110__function6__funcIZN10UpdateList3addI13ObjFlyingTileEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEv
+// 0x0b8d880 _ZNKSt3__110__function6__funcIZN10UpdateList3addI13ObjFlyingTileEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEPNS0_6__baseISI_EE
+// 0x0b8d8c0 _ZNSt3__110__function6__funcIZN10UpdateList3addI13ObjFlyingTileEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7destroyEv
+// 0x0b8d8d0 _ZNSt3__110__function6__funcIZN10UpdateList3addI13ObjFlyingTileEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE18destroy_deallocateEv
+// 0x0b8d900 _ZNSt3__110__function6__funcIZN10UpdateList3addI13ObjFlyingTileEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEEclEv
+// 0x0b8fa50 _ZNSt3__120__shared_ptr_emplaceI13ObjFlyingTileNS_9allocatorIS1_EEED2Ev
+// 0x0b8fa80 _ZNSt3__120__shared_ptr_emplaceI13ObjFlyingTileNS_9allocatorIS1_EEED0Ev
+// 0x0b8fac0 _ZNSt3__120__shared_ptr_emplaceI13ObjFlyingTileNS_9allocatorIS1_EEE16__on_zero_sharedEv
+// 0x0b8fad0 _ZNSt3__120__shared_ptr_emplaceI13ObjFlyingTileNS_9allocatorIS1_EEE21__on_zero_shared_weakEv
+// 0x0b8fae0 _Z11createActorIL9ActorKind490E13ObjFlyingTileENSt3__110shared_ptrI11SceneObjectEERKNS3_I5SceneEEPK10ActorParam
+#include "game/ActorFactory.h"
+
+struct Type_1cab3c8 : SceneObject {
+    Type_1cab3c8();
+    TYPE_INFO(Type_1cab3c8, SceneObject);
+};
+
+struct Type_1cab3e8 : Type_1cab3c8 {
+    Type_1cab3e8();
+    TYPE_INFO(Type_1cab3e8, Type_1cab3c8);
+};
+
+struct ObjFlyingTile : Type_1cab3e8 {
+    ObjFlyingTile();
+    explicit ObjFlyingTile(const ActorInit& init);  // 0x0b8b420
+    TYPE_INFO(ObjFlyingTile, Type_1cab3e8);
+    using Lists = InUpdateList;
+    void registerSelf() override;
+    void finish() override;
+    ~ObjFlyingTile() override;
+    void update();
+    char _b0[0x3c0];
+};
+
+template std::shared_ptr<SceneObject> createActor<ActorKind::ObjFlyingTile, ObjFlyingTile>(const std::shared_ptr<Scene>&, const ActorParam*);
+template std::shared_ptr<SceneObject> createActor<ActorKind::ObjMatFaceFlyingTile, ObjFlyingTile>(const std::shared_ptr<Scene>&, const ActorParam*);
+
+ObjFlyingTile::ObjFlyingTile() {}
+DEFINE_REGISTER_SELF(ObjFlyingTile)

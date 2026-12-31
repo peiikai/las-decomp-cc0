@@ -1,0 +1,48 @@
+// 0x0c3eb70 _Z11createActorIL9ActorKind549E12ObjRiverGateENSt3__110shared_ptrI11SceneObjectEERKNS3_I5SceneEEPK10ActorParam
+// 0x0c3eca0 _ZN12ActorFactory6createI12ObjRiverGateEENSt3__110shared_ptrIT_EERKPK10ActorParamRKNS3_I5SceneEERKN3ore10StringViewE
+// 0x0c3f150 _Z9makeActorI12ObjRiverGateENSt3__110shared_ptrIT_EERKPK10ActorParamRKN9ActorInit5PlaceE
+// 0x0c3f1f0 _ZNSt3__110shared_ptrI12ObjRiverGateE11make_sharedIJR9ActorInitEEES2_DpOT_
+// 0x0c3fb30 _ZNK12ObjRiverGate6isTypeEPK8TypeInfo
+// 0x0c3fcc0 _ZNK12ObjRiverGate8typeInfoEv
+// 0x0c3fd20 _ZN12ObjRiverGate12registerSelfEv
+// 0x0c401d0 _Z6lockAsI12ObjRiverGate11SceneObjectENSt3__110shared_ptrIT_EERT0_
+// 0x0c40330 _ZN10UpdateList3addI12ObjRiverGateEEvRKNSt3__110shared_ptrIT_EE
+// 0x0c404c0 _ZNSt3__110__function6__funcIZN10UpdateList3addI12ObjRiverGateEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED2Ev
+// 0x0c40530 _ZNSt3__110__function6__funcIZN10UpdateList3addI12ObjRiverGateEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED0Ev
+// 0x0c405a0 _ZNKSt3__110__function6__funcIZN10UpdateList3addI12ObjRiverGateEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEv
+// 0x0c40600 _ZNKSt3__110__function6__funcIZN10UpdateList3addI12ObjRiverGateEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEPNS0_6__baseISI_EE
+// 0x0c40640 _ZNSt3__110__function6__funcIZN10UpdateList3addI12ObjRiverGateEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7destroyEv
+// 0x0c406a0 _ZNSt3__110__function6__funcIZN10UpdateList3addI12ObjRiverGateEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE18destroy_deallocateEv
+// 0x0c40700 _ZNSt3__110__function6__funcIZN10UpdateList3addI12ObjRiverGateEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEEclEv
+// 0x0c43dd0 _ZNSt3__120__shared_ptr_emplaceI12ObjRiverGateNS_9allocatorIS1_EEED2Ev
+// 0x0c43e00 _ZNSt3__120__shared_ptr_emplaceI12ObjRiverGateNS_9allocatorIS1_EEED0Ev
+// 0x0c43e40 _ZNSt3__120__shared_ptr_emplaceI12ObjRiverGateNS_9allocatorIS1_EEE16__on_zero_sharedEv
+// 0x0c43e50 _ZNSt3__120__shared_ptr_emplaceI12ObjRiverGateNS_9allocatorIS1_EEE21__on_zero_shared_weakEv
+#include "game/ActorFactory.h"
+
+struct Type_1cab3c8 : SceneObject {
+    Type_1cab3c8();
+    TYPE_INFO(Type_1cab3c8, SceneObject);
+};
+
+struct Type_1cab3e8 : Type_1cab3c8 {
+    Type_1cab3e8();
+    TYPE_INFO(Type_1cab3e8, Type_1cab3c8);
+};
+
+struct ObjRiverGate : Type_1cab3e8 {
+    ObjRiverGate();
+    explicit ObjRiverGate(const ActorInit& init);  // 0x0c3f320
+    TYPE_INFO(ObjRiverGate, Type_1cab3e8);
+    using Lists = InUpdateList;
+    void registerSelf() override;
+    void finish() override;
+    ~ObjRiverGate() override;
+    void update();
+    char _b0[0x330];
+};
+
+template std::shared_ptr<SceneObject> createActor<ActorKind::ObjRiverGate, ObjRiverGate>(const std::shared_ptr<Scene>&, const ActorParam*);
+
+ObjRiverGate::ObjRiverGate() {}
+DEFINE_REGISTER_SELF(ObjRiverGate)

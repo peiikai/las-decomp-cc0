@@ -1,0 +1,51 @@
+// 0x03d41d0 _ZN14ObjHiploopMask14staticTypeInfoEv
+// 0x03d4220 _ZNSt3__110shared_ptrI14ObjHiploopMaskED2Ev
+// 0x0baabb0 _Z11createActorIL9ActorKind448E14ObjHiploopMaskENSt3__110shared_ptrI11SceneObjectEERKNS3_I5SceneEEPK10ActorParam
+// 0x0baacf0 _ZN12ActorFactory6createI14ObjHiploopMaskEENSt3__110shared_ptrIT_EERKPK10ActorParamRKNS3_I5SceneEERKN3ore10StringViewE
+// 0x0bab120 _Z9makeActorI14ObjHiploopMaskENSt3__110shared_ptrIT_EERKPK10ActorParamRKN9ActorInit5PlaceE
+// 0x0bab1c0 _ZNSt3__110shared_ptrI14ObjHiploopMaskE11make_sharedIJR9ActorInitEEES2_DpOT_
+// 0x0bab710 _ZNK14ObjHiploopMask6isTypeEPK8TypeInfo
+// 0x0bab840 _ZNK14ObjHiploopMask8typeInfoEv
+// 0x0bab860 _ZN14ObjHiploopMask12registerSelfEv
+// 0x0babb10 _Z6lockAsI14ObjHiploopMask11SceneObjectENSt3__110shared_ptrIT_EERT0_
+// 0x0babc40 _ZN10UpdateList3addI14ObjHiploopMaskEEvRKNSt3__110shared_ptrIT_EE
+// 0x0babd50 _ZNSt3__110__function6__funcIZN10UpdateList3addI14ObjHiploopMaskEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED2Ev
+// 0x0babd70 _ZNSt3__110__function6__funcIZN10UpdateList3addI14ObjHiploopMaskEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED0Ev
+// 0x0babdb0 _ZNKSt3__110__function6__funcIZN10UpdateList3addI14ObjHiploopMaskEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEv
+// 0x0babe10 _ZNKSt3__110__function6__funcIZN10UpdateList3addI14ObjHiploopMaskEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEPNS0_6__baseISI_EE
+// 0x0babe50 _ZNSt3__110__function6__funcIZN10UpdateList3addI14ObjHiploopMaskEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7destroyEv
+// 0x0babe60 _ZNSt3__110__function6__funcIZN10UpdateList3addI14ObjHiploopMaskEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE18destroy_deallocateEv
+// 0x0babe90 _ZNSt3__110__function6__funcIZN10UpdateList3addI14ObjHiploopMaskEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEEclEv
+// 0x0bac660 _ZNSt3__120__shared_ptr_emplaceI14ObjHiploopMaskNS_9allocatorIS1_EEED2Ev
+// 0x0bac690 _ZNSt3__120__shared_ptr_emplaceI14ObjHiploopMaskNS_9allocatorIS1_EEED0Ev
+// 0x0bac6d0 _ZNSt3__120__shared_ptr_emplaceI14ObjHiploopMaskNS_9allocatorIS1_EEE16__on_zero_sharedEv
+// 0x0bac6e0 _ZNSt3__120__shared_ptr_emplaceI14ObjHiploopMaskNS_9allocatorIS1_EEE21__on_zero_shared_weakEv
+#include "game/ActorFactory.h"
+
+struct Type_1cab3c8 : SceneObject {
+    Type_1cab3c8();
+    TYPE_INFO(Type_1cab3c8, SceneObject);
+};
+
+struct Type_1cab3e8 : Type_1cab3c8 {
+    Type_1cab3e8();
+    TYPE_INFO(Type_1cab3e8, Type_1cab3c8);
+};
+
+struct ObjHiploopMask final : Type_1cab3e8 {
+    ObjHiploopMask();
+    explicit ObjHiploopMask(const ActorInit& init);  // 0x0bab2f0
+    TYPE_INFO(ObjHiploopMask, Type_1cab3e8);
+    using Lists = InUpdateList;
+    void registerSelf() override;
+    void finish() override;
+    ~ObjHiploopMask() override;
+    void update();
+    int priority() const final { return mPriority; }
+    char _b0[0x320];
+};
+
+template std::shared_ptr<SceneObject> createActor<ActorKind::ObjHiploopMask, ObjHiploopMask>(const std::shared_ptr<Scene>&, const ActorParam*);
+
+ObjHiploopMask::ObjHiploopMask() {}
+DEFINE_REGISTER_SELF(ObjHiploopMask)

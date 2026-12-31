@@ -1,0 +1,54 @@
+// 0x0475a10 _ZN15ObjKyoroboMagic14staticTypeInfoEv
+// 0x0475a60 _ZNSt3__110shared_ptrI15ObjKyoroboMagicED2Ev
+// 0x0be7fd0 _Z11createActorIL9ActorKind476E15ObjKyoroboMagicENSt3__110shared_ptrI11SceneObjectEERKNS3_I5SceneEEPK10ActorParam
+// 0x0be8110 _ZN12ActorFactory6createI15ObjKyoroboMagicEENSt3__110shared_ptrIT_EERKPK10ActorParamRKNS3_I5SceneEERKN3ore10StringViewE
+// 0x0be8540 _Z9makeActorI15ObjKyoroboMagicENSt3__110shared_ptrIT_EERKPK10ActorParamRKN9ActorInit5PlaceE
+// 0x0be8cd0 _ZNK15ObjKyoroboMagic6isTypeEPK8TypeInfo
+// 0x0be8e50 _ZNK15ObjKyoroboMagic8typeInfoEv
+// 0x0be8e70 _ZN15ObjKyoroboMagic12registerSelfEv
+// 0x0be9070 _Z6lockAsI15ObjKyoroboMagic11SceneObjectENSt3__110shared_ptrIT_EERT0_
+// 0x0be91a0 _ZN10UpdateList3addI15ObjKyoroboMagicEEvRKNSt3__110shared_ptrIT_EE
+// 0x0be92e0 _ZNSt3__110__function6__funcIZN10UpdateList3addI15ObjKyoroboMagicEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED2Ev
+// 0x0be9300 _ZNSt3__110__function6__funcIZN10UpdateList3addI15ObjKyoroboMagicEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED0Ev
+// 0x0be9340 _ZNKSt3__110__function6__funcIZN10UpdateList3addI15ObjKyoroboMagicEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEv
+// 0x0be93a0 _ZNKSt3__110__function6__funcIZN10UpdateList3addI15ObjKyoroboMagicEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEPNS0_6__baseISI_EE
+// 0x0be93e0 _ZNSt3__110__function6__funcIZN10UpdateList3addI15ObjKyoroboMagicEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7destroyEv
+// 0x0be93f0 _ZNSt3__110__function6__funcIZN10UpdateList3addI15ObjKyoroboMagicEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE18destroy_deallocateEv
+// 0x0be9420 _ZNSt3__110__function6__funcIZN10UpdateList3addI15ObjKyoroboMagicEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEEclEv
+// 0x0be9460 _ZNSt3__120__shared_ptr_emplaceI15ObjKyoroboMagicNS_9allocatorIS1_EEED2Ev
+// 0x0be9490 _ZNSt3__120__shared_ptr_emplaceI15ObjKyoroboMagicNS_9allocatorIS1_EEED0Ev
+// 0x0be94d0 _ZNSt3__120__shared_ptr_emplaceI15ObjKyoroboMagicNS_9allocatorIS1_EEE16__on_zero_sharedEv
+// 0x0be94e0 _ZNSt3__120__shared_ptr_emplaceI15ObjKyoroboMagicNS_9allocatorIS1_EEE21__on_zero_shared_weakEv
+#include "game/ActorFactory.h"
+
+struct Type_1cab3c8 : SceneObject {
+    Type_1cab3c8();
+    TYPE_INFO(Type_1cab3c8, SceneObject);
+};
+
+struct Type_1cab3e8 : Type_1cab3c8 {
+    Type_1cab3e8();
+    TYPE_INFO(Type_1cab3e8, Type_1cab3c8);
+};
+
+struct Type_1cadfb8 : Type_1cab3e8 {
+    Type_1cadfb8();
+    TYPE_INFO(Type_1cadfb8, Type_1cab3e8);
+};
+
+struct ObjKyoroboMagic : Type_1cadfb8 {
+    ObjKyoroboMagic();
+    explicit ObjKyoroboMagic(const ActorInit& init);
+    TYPE_INFO(ObjKyoroboMagic, Type_1cadfb8);
+    using Lists = InUpdateList;
+    void registerSelf() override;
+    void finish() override;
+    ~ObjKyoroboMagic() override;
+    void update();
+    char _b0[0x270];
+};
+
+template std::shared_ptr<SceneObject> createActor<ActorKind::ObjKyoroboMagic, ObjKyoroboMagic>(const std::shared_ptr<Scene>&, const ActorParam*);
+
+ObjKyoroboMagic::ObjKyoroboMagic() {}
+DEFINE_REGISTER_SELF(ObjKyoroboMagic)

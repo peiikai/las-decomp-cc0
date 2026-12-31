@@ -1,0 +1,40 @@
+// 0x0094410 _ZNK15DerivedTypeInfoI12Type_1cab8c8E9isDerivedEPK8TypeInfo
+// 0x00944a0 _ZN12Type_1cab8c89checkTypeEPK8TypeInfo
+// 0x00946d0 _ZNK12Type_1cab8c86isTypeEPK8TypeInfo
+// 0x00946e0 _ZNK12Type_1cab8c88typeInfoEv
+// 0x0094740 _ZN12Type_1cab8c812registerSelfEv
+// 0x0094810 _Z6lockAsI12Type_1cab8c811SceneObjectENSt3__110shared_ptrIT_EERT0_
+// 0x0094970 _ZN10UpdateList3addI12Type_1cab8c8EEvRKNSt3__110shared_ptrIT_EE
+// 0x0094ab0 _ZNSt3__110shared_ptrI12Type_1cab8c8ED2Ev
+// 0x0094b10 _ZNSt3__110__function6__funcIZN10UpdateList3addI12Type_1cab8c8EEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED2Ev
+// 0x0094b30 _ZNSt3__110__function6__funcIZN10UpdateList3addI12Type_1cab8c8EEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED0Ev
+// 0x0094b70 _ZNKSt3__110__function6__funcIZN10UpdateList3addI12Type_1cab8c8EEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEv
+// 0x0094bd0 _ZNKSt3__110__function6__funcIZN10UpdateList3addI12Type_1cab8c8EEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEPNS0_6__baseISI_EE
+// 0x0094c10 _ZNSt3__110__function6__funcIZN10UpdateList3addI12Type_1cab8c8EEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7destroyEv
+// 0x0094c20 _ZNSt3__110__function6__funcIZN10UpdateList3addI12Type_1cab8c8EEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE18destroy_deallocateEv
+// 0x0094c50 _ZNSt3__110__function6__funcIZN10UpdateList3addI12Type_1cab8c8EEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEEclEv
+#include "game/SceneObject.h"
+
+struct Type_1cab3c8 : SceneObject {
+    Type_1cab3c8();
+    TYPE_INFO(Type_1cab3c8, SceneObject);
+};
+
+struct Type_1cab3e8 : Type_1cab3c8 {
+    Type_1cab3e8();
+    TYPE_INFO(Type_1cab3e8, Type_1cab3c8);
+};
+
+struct Type_1cab690 : Type_1cab3e8 {
+    Type_1cab690();
+    TYPE_INFO(Type_1cab690, Type_1cab3e8);
+};
+
+struct Type_1cab8c8 : Type_1cab690 {
+    Type_1cab8c8();
+    TYPE_INFO(Type_1cab8c8, Type_1cab690);
+    REGISTER_SELF(Type_1cab8c8, InUpdateList)
+    void update();
+};
+
+Type_1cab8c8::Type_1cab8c8() {}

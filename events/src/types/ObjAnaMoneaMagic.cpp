@@ -1,0 +1,51 @@
+// 0x0a60530 _Z11createActorIL9ActorKind471E16ObjAnaMoneaMagicENSt3__110shared_ptrI11SceneObjectEERKNS3_I5SceneEEPK10ActorParam
+// 0x0a60670 _ZN12ActorFactory6createI16ObjAnaMoneaMagicEENSt3__110shared_ptrIT_EERKPK10ActorParamRKNS3_I5SceneEERKN3ore10StringViewE
+// 0x0a60aa0 _ZNSt3__110shared_ptrI16ObjAnaMoneaMagicED2Ev
+// 0x0a60b00 _Z9makeActorI16ObjAnaMoneaMagicENSt3__110shared_ptrIT_EERKPK10ActorParamRKN9ActorInit5PlaceE
+// 0x0a60ba0 _ZNSt3__110shared_ptrI16ObjAnaMoneaMagicE11make_sharedIJR9ActorInitEEES2_DpOT_
+// 0x0a61b20 _ZNK16ObjAnaMoneaMagic6isTypeEPK8TypeInfo
+// 0x0a61c50 _ZNK16ObjAnaMoneaMagic8typeInfoEv
+// 0x0a61c70 _ZN16ObjAnaMoneaMagic12registerSelfEv
+// 0x0a61d40 _Z6lockAsI16ObjAnaMoneaMagic11SceneObjectENSt3__110shared_ptrIT_EERT0_
+// 0x0a61e70 _ZN10UpdateList3addI16ObjAnaMoneaMagicEEvRKNSt3__110shared_ptrIT_EE
+// 0x0a61f80 _ZNSt3__110__function6__funcIZN10UpdateList3addI16ObjAnaMoneaMagicEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED2Ev
+// 0x0a61fa0 _ZNSt3__110__function6__funcIZN10UpdateList3addI16ObjAnaMoneaMagicEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED0Ev
+// 0x0a61fe0 _ZNKSt3__110__function6__funcIZN10UpdateList3addI16ObjAnaMoneaMagicEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEv
+// 0x0a62040 _ZNKSt3__110__function6__funcIZN10UpdateList3addI16ObjAnaMoneaMagicEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEPNS0_6__baseISI_EE
+// 0x0a62080 _ZNSt3__110__function6__funcIZN10UpdateList3addI16ObjAnaMoneaMagicEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7destroyEv
+// 0x0a62090 _ZNSt3__110__function6__funcIZN10UpdateList3addI16ObjAnaMoneaMagicEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE18destroy_deallocateEv
+// 0x0a620c0 _ZNSt3__110__function6__funcIZN10UpdateList3addI16ObjAnaMoneaMagicEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEEclEv
+// 0x0a62400 _ZN16ObjAnaMoneaMagic14staticTypeInfoEv
+// 0x0a636e0 _ZNSt3__120__shared_ptr_emplaceI16ObjAnaMoneaMagicNS_9allocatorIS1_EEED2Ev
+// 0x0a63710 _ZNSt3__120__shared_ptr_emplaceI16ObjAnaMoneaMagicNS_9allocatorIS1_EEED0Ev
+// 0x0a63750 _ZNSt3__120__shared_ptr_emplaceI16ObjAnaMoneaMagicNS_9allocatorIS1_EEE16__on_zero_sharedEv
+// 0x0a63760 _ZNSt3__120__shared_ptr_emplaceI16ObjAnaMoneaMagicNS_9allocatorIS1_EEE21__on_zero_shared_weakEv
+#include "game/ActorFactory.h"
+
+struct Type_1cab3c8 : SceneObject {
+    Type_1cab3c8();
+    TYPE_INFO(Type_1cab3c8, SceneObject);
+};
+
+struct Type_1cab3e8 : Type_1cab3c8 {
+    Type_1cab3e8();
+    TYPE_INFO(Type_1cab3e8, Type_1cab3c8);
+};
+
+struct ObjAnaMoneaMagic final : Type_1cab3e8 {
+    ObjAnaMoneaMagic();
+    explicit ObjAnaMoneaMagic(const ActorInit& init);  // 0x0a60cd0
+    TYPE_INFO(ObjAnaMoneaMagic, Type_1cab3e8);
+    using Lists = InUpdateList;
+    void registerSelf() override;
+    void finish() override;
+    ~ObjAnaMoneaMagic() override;
+    void update();
+    int priority() const final { return mPriority; }
+    char _b0[0x380];
+};
+
+template std::shared_ptr<SceneObject> createActor<ActorKind::ObjAnaMoneaMagic, ObjAnaMoneaMagic>(const std::shared_ptr<Scene>&, const ActorParam*);
+
+ObjAnaMoneaMagic::ObjAnaMoneaMagic() {}
+DEFINE_REGISTER_SELF(ObjAnaMoneaMagic)

@@ -1,0 +1,34 @@
+// 0x012bd80 _ZNK12Type_1cacda86isTypeEPK8TypeInfo
+// 0x012beb0 _ZNK12Type_1cacda88typeInfoEv
+// 0x012bed0 _ZN12Type_1cacda812registerSelfEv
+// 0x012bfa0 _Z6lockAsI12Type_1cacda811SceneObjectENSt3__110shared_ptrIT_EERT0_
+// 0x012c0d0 _ZN10UpdateList3addI12Type_1cacda8EEvRKNSt3__110shared_ptrIT_EE
+// 0x012c210 _ZNSt3__110shared_ptrI12Type_1cacda8ED2Ev
+// 0x012c270 _ZNSt3__110__function6__funcIZN10UpdateList3addI12Type_1cacda8EEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED2Ev
+// 0x012c290 _ZNSt3__110__function6__funcIZN10UpdateList3addI12Type_1cacda8EEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED0Ev
+// 0x012c2d0 _ZNKSt3__110__function6__funcIZN10UpdateList3addI12Type_1cacda8EEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEv
+// 0x012c330 _ZNKSt3__110__function6__funcIZN10UpdateList3addI12Type_1cacda8EEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEPNS0_6__baseISI_EE
+// 0x012c370 _ZNSt3__110__function6__funcIZN10UpdateList3addI12Type_1cacda8EEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7destroyEv
+// 0x012c380 _ZNSt3__110__function6__funcIZN10UpdateList3addI12Type_1cacda8EEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE18destroy_deallocateEv
+// 0x012c3b0 _ZNSt3__110__function6__funcIZN10UpdateList3addI12Type_1cacda8EEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEEclEv
+// 0x012c6f0 _ZN12Type_1cacda814staticTypeInfoEv
+#include "game/SceneObject.h"
+
+struct Type_1cab328 : SceneObject {
+    Type_1cab328();
+    TYPE_INFO(Type_1cab328, SceneObject);
+};
+
+struct Type_1cab348 : Type_1cab328 {
+    Type_1cab348();
+    TYPE_INFO(Type_1cab348, Type_1cab328);
+};
+
+struct Type_1cacda8 : Type_1cab348 {
+    Type_1cacda8();
+    TYPE_INFO(Type_1cacda8, Type_1cab348);
+    REGISTER_SELF(Type_1cacda8, InUpdateList)
+    void update();
+};
+
+Type_1cacda8::Type_1cacda8() {}

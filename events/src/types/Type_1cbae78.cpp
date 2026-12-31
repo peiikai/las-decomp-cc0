@@ -1,0 +1,45 @@
+// 0x0d08730 _ZNSt3__110shared_ptrI12Type_1cbae78ED2Ev
+// 0x0d1ba10 _ZNK12Type_1cbae786isTypeEPK8TypeInfo
+// 0x0d1ba60 _ZNK12Type_1cbae788typeInfoEv
+// 0x0d1ba80 _ZN12Type_1cbae7812registerSelfEv
+// 0x0d1bfc0 _Z6lockAsI12Type_1cbae7811SceneObjectENSt3__110shared_ptrIT_EERT0_
+// 0x0d1c0f0 _ZN12Type_1cbae7814staticTypeInfoEv
+#include "game/SceneObject.h"
+
+struct Type_1cab328 : SceneObject {
+    Type_1cab328();
+    TYPE_INFO(Type_1cab328, SceneObject);
+};
+
+struct Type_1cab348 : Type_1cab328 {
+    Type_1cab348();
+    TYPE_INFO(Type_1cab348, Type_1cab328);
+};
+
+struct Type_1cab3b8 : Type_1cab348 {
+    Type_1cab3b8() {}
+    TYPE_INFO(Type_1cab3b8, Type_1cab348);
+};
+
+struct Type_1cab4a0 : Type_1cab3b8 {
+    Type_1cab4a0();
+    TYPE_INFO(Type_1cab4a0, Type_1cab3b8);
+};
+
+struct Type_1caccd8 : Type_1cab4a0 {
+    Type_1caccd8();
+    TYPE_INFO(Type_1caccd8, Type_1cab4a0);
+};
+
+struct Type_1cae060 : Type_1caccd8 {
+    Type_1cae060();
+    TYPE_INFO(Type_1cae060, Type_1caccd8);
+};
+
+struct Type_1cbae78 : Type_1cae060 {
+    Type_1cbae78();
+    TYPE_INFO(Type_1cbae78, Type_1cae060);
+    REGISTER_SELF(Type_1cbae78, NoList)
+};
+
+Type_1cbae78::Type_1cbae78() {}

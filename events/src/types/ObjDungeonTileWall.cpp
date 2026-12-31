@@ -1,0 +1,49 @@
+// 0x0b32f10 _Z11createActorIL9ActorKind601E18ObjDungeonTileWallENSt3__110shared_ptrI11SceneObjectEERKNS3_I5SceneEEPK10ActorParam
+// 0x0b33050 _ZN12ActorFactory6createI18ObjDungeonTileWallEENSt3__110shared_ptrIT_EERKPK10ActorParamRKNS3_I5SceneEERKN3ore10StringViewE
+// 0x0b33480 _ZNSt3__110shared_ptrI18ObjDungeonTileWallED2Ev
+// 0x0b334e0 _Z9makeActorI18ObjDungeonTileWallENSt3__110shared_ptrIT_EERKPK10ActorParamRKN9ActorInit5PlaceE
+// 0x0b33cd0 _ZNK18ObjDungeonTileWall6isTypeEPK8TypeInfo
+// 0x0b33e00 _ZNK18ObjDungeonTileWall8typeInfoEv
+// 0x0b33e20 _ZN18ObjDungeonTileWall12registerSelfEv
+// 0x0b33f00 _Z6lockAsI18ObjDungeonTileWall11SceneObjectENSt3__110shared_ptrIT_EERT0_
+// 0x0b34030 _ZN10UpdateList3addI18ObjDungeonTileWallEEvRKNSt3__110shared_ptrIT_EE
+// 0x0b34170 _ZNSt3__110__function6__funcIZN10UpdateList3addI18ObjDungeonTileWallEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED2Ev
+// 0x0b34190 _ZNSt3__110__function6__funcIZN10UpdateList3addI18ObjDungeonTileWallEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED0Ev
+// 0x0b341d0 _ZNKSt3__110__function6__funcIZN10UpdateList3addI18ObjDungeonTileWallEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEv
+// 0x0b34230 _ZNKSt3__110__function6__funcIZN10UpdateList3addI18ObjDungeonTileWallEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEPNS0_6__baseISI_EE
+// 0x0b34270 _ZNSt3__110__function6__funcIZN10UpdateList3addI18ObjDungeonTileWallEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7destroyEv
+// 0x0b34280 _ZNSt3__110__function6__funcIZN10UpdateList3addI18ObjDungeonTileWallEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE18destroy_deallocateEv
+// 0x0b342b0 _ZNSt3__110__function6__funcIZN10UpdateList3addI18ObjDungeonTileWallEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEEclEv
+// 0x0b344a0 _ZN18ObjDungeonTileWall14staticTypeInfoEv
+// 0x0b344f0 _ZNSt3__120__shared_ptr_emplaceI18ObjDungeonTileWallNS_9allocatorIS1_EEED2Ev
+// 0x0b34520 _ZNSt3__120__shared_ptr_emplaceI18ObjDungeonTileWallNS_9allocatorIS1_EEED0Ev
+// 0x0b34560 _ZNSt3__120__shared_ptr_emplaceI18ObjDungeonTileWallNS_9allocatorIS1_EEE16__on_zero_sharedEv
+// 0x0b34570 _ZNSt3__120__shared_ptr_emplaceI18ObjDungeonTileWallNS_9allocatorIS1_EEE21__on_zero_shared_weakEv
+#include "game/ActorFactory.h"
+
+struct Type_1cab3c8 : SceneObject {
+    Type_1cab3c8();
+    TYPE_INFO(Type_1cab3c8, SceneObject);
+};
+
+struct Type_1cab3e8 : Type_1cab3c8 {
+    Type_1cab3e8();
+    TYPE_INFO(Type_1cab3e8, Type_1cab3c8);
+};
+
+struct ObjDungeonTileWall : Type_1cab3e8 {
+    ObjDungeonTileWall();
+    explicit ObjDungeonTileWall(const ActorInit& init);
+    TYPE_INFO(ObjDungeonTileWall, Type_1cab3e8);
+    using Lists = InUpdateList;
+    void registerSelf() override;
+    void finish() override;
+    ~ObjDungeonTileWall() override;
+    void update();
+    char _b0[0x210];
+};
+
+template std::shared_ptr<SceneObject> createActor<ActorKind::ObjDungeonTileWall, ObjDungeonTileWall>(const std::shared_ptr<Scene>&, const ActorParam*);
+
+ObjDungeonTileWall::ObjDungeonTileWall() {}
+DEFINE_REGISTER_SELF(ObjDungeonTileWall)

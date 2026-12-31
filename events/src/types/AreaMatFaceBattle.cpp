@@ -1,0 +1,50 @@
+// 0x0077c00 _Z11createActorIL9ActorKind537E17AreaMatFaceBattleENSt3__110shared_ptrI11SceneObjectEERKNS3_I5SceneEEPK10ActorParam
+// 0x0077d40 _ZN12ActorFactory6createI17AreaMatFaceBattleEENSt3__110shared_ptrIT_EERKPK10ActorParamRKNS3_I5SceneEERKN3ore10StringViewE
+// 0x0078170 _ZNSt3__110shared_ptrI17AreaMatFaceBattleED2Ev
+// 0x00781d0 _Z9makeActorI17AreaMatFaceBattleENSt3__110shared_ptrIT_EERKPK10ActorParamRKN9ActorInit5PlaceE
+// 0x0078b20 _ZNK17AreaMatFaceBattle6isTypeEPK8TypeInfo
+// 0x0078c50 _ZNK17AreaMatFaceBattle8typeInfoEv
+// 0x0078c70 _ZN17AreaMatFaceBattle12registerSelfEv
+// 0x0078ea0 _Z6lockAsI17AreaMatFaceBattle11SceneObjectENSt3__110shared_ptrIT_EERT0_
+// 0x0078fd0 _ZN10UpdateList3addI17AreaMatFaceBattleEEvRKNSt3__110shared_ptrIT_EE
+// 0x00790e0 _ZNSt3__110__function6__funcIZN10UpdateList3addI17AreaMatFaceBattleEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED2Ev
+// 0x0079100 _ZNSt3__110__function6__funcIZN10UpdateList3addI17AreaMatFaceBattleEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED0Ev
+// 0x0079140 _ZNKSt3__110__function6__funcIZN10UpdateList3addI17AreaMatFaceBattleEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEv
+// 0x00791a0 _ZNKSt3__110__function6__funcIZN10UpdateList3addI17AreaMatFaceBattleEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEPNS0_6__baseISI_EE
+// 0x00791e0 _ZNSt3__110__function6__funcIZN10UpdateList3addI17AreaMatFaceBattleEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7destroyEv
+// 0x00791f0 _ZNSt3__110__function6__funcIZN10UpdateList3addI17AreaMatFaceBattleEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE18destroy_deallocateEv
+// 0x0079220 _ZNSt3__110__function6__funcIZN10UpdateList3addI17AreaMatFaceBattleEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEEclEv
+// 0x0079820 _ZN17AreaMatFaceBattle14staticTypeInfoEv
+// 0x007cbc0 _ZNSt3__120__shared_ptr_emplaceI17AreaMatFaceBattleNS_9allocatorIS1_EEED2Ev
+// 0x007cbf0 _ZNSt3__120__shared_ptr_emplaceI17AreaMatFaceBattleNS_9allocatorIS1_EEED0Ev
+// 0x007cc30 _ZNSt3__120__shared_ptr_emplaceI17AreaMatFaceBattleNS_9allocatorIS1_EEE16__on_zero_sharedEv
+// 0x007cc40 _ZNSt3__120__shared_ptr_emplaceI17AreaMatFaceBattleNS_9allocatorIS1_EEE21__on_zero_shared_weakEv
+#include "game/ActorFactory.h"
+
+struct Type_1cab3c8 : SceneObject {
+    Type_1cab3c8();
+    TYPE_INFO(Type_1cab3c8, SceneObject);
+};
+
+struct Type_1cab3e8 : Type_1cab3c8 {
+    Type_1cab3e8();
+    TYPE_INFO(Type_1cab3e8, Type_1cab3c8);
+};
+
+struct AreaMatFaceBattle final : Type_1cab3e8 {
+    AreaMatFaceBattle();
+    explicit AreaMatFaceBattle(const ActorInit& init);
+    TYPE_INFO(AreaMatFaceBattle, Type_1cab3e8);
+    using Lists = InUpdateList;
+    void registerSelf() override;
+    void finish() override;
+    ~AreaMatFaceBattle() override;
+    void update();
+    int priority() const final { return mPriority; }
+    char _b0[0x280];
+};
+
+template std::shared_ptr<SceneObject> createActor<ActorKind::AreaMatFaceBattle, AreaMatFaceBattle>(const std::shared_ptr<Scene>&, const ActorParam*);
+
+AreaMatFaceBattle::AreaMatFaceBattle() {}
+DEFINE_REGISTER_SELF(AreaMatFaceBattle)

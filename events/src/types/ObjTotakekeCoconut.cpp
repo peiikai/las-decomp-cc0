@@ -1,0 +1,51 @@
+// 0x0726630 _ZN18ObjTotakekeCoconut14staticTypeInfoEv
+// 0x0726680 _ZNSt3__110shared_ptrI18ObjTotakekeCoconutED2Ev
+// 0x0c94650 _Z11createActorIL9ActorKind468E18ObjTotakekeCoconutENSt3__110shared_ptrI11SceneObjectEERKNS3_I5SceneEEPK10ActorParam
+// 0x0c94790 _ZN12ActorFactory6createI18ObjTotakekeCoconutEENSt3__110shared_ptrIT_EERKPK10ActorParamRKNS3_I5SceneEERKN3ore10StringViewE
+// 0x0c94bc0 _Z9makeActorI18ObjTotakekeCoconutENSt3__110shared_ptrIT_EERKPK10ActorParamRKN9ActorInit5PlaceE
+// 0x0c94c60 _ZNSt3__110shared_ptrI18ObjTotakekeCoconutE11make_sharedIJR9ActorInitEEES2_DpOT_
+// 0x0c964f0 _ZNK18ObjTotakekeCoconut6isTypeEPK8TypeInfo
+// 0x0c96620 _ZNK18ObjTotakekeCoconut8typeInfoEv
+// 0x0c96640 _ZN18ObjTotakekeCoconut12registerSelfEv
+// 0x0c96710 _Z6lockAsI18ObjTotakekeCoconut11SceneObjectENSt3__110shared_ptrIT_EERT0_
+// 0x0c96840 _ZN10UpdateList3addI18ObjTotakekeCoconutEEvRKNSt3__110shared_ptrIT_EE
+// 0x0c96950 _ZNSt3__110__function6__funcIZN10UpdateList3addI18ObjTotakekeCoconutEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED2Ev
+// 0x0c96970 _ZNSt3__110__function6__funcIZN10UpdateList3addI18ObjTotakekeCoconutEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED0Ev
+// 0x0c969b0 _ZNKSt3__110__function6__funcIZN10UpdateList3addI18ObjTotakekeCoconutEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEv
+// 0x0c96a10 _ZNKSt3__110__function6__funcIZN10UpdateList3addI18ObjTotakekeCoconutEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEPNS0_6__baseISI_EE
+// 0x0c96a50 _ZNSt3__110__function6__funcIZN10UpdateList3addI18ObjTotakekeCoconutEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7destroyEv
+// 0x0c96a60 _ZNSt3__110__function6__funcIZN10UpdateList3addI18ObjTotakekeCoconutEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE18destroy_deallocateEv
+// 0x0c96a90 _ZNSt3__110__function6__funcIZN10UpdateList3addI18ObjTotakekeCoconutEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEEclEv
+// 0x0c98900 _ZNSt3__120__shared_ptr_emplaceI18ObjTotakekeCoconutNS_9allocatorIS1_EEED2Ev
+// 0x0c98930 _ZNSt3__120__shared_ptr_emplaceI18ObjTotakekeCoconutNS_9allocatorIS1_EEED0Ev
+// 0x0c98970 _ZNSt3__120__shared_ptr_emplaceI18ObjTotakekeCoconutNS_9allocatorIS1_EEE16__on_zero_sharedEv
+// 0x0c98980 _ZNSt3__120__shared_ptr_emplaceI18ObjTotakekeCoconutNS_9allocatorIS1_EEE21__on_zero_shared_weakEv
+#include "game/ActorFactory.h"
+
+struct Type_1cab3c8 : SceneObject {
+    Type_1cab3c8();
+    TYPE_INFO(Type_1cab3c8, SceneObject);
+};
+
+struct Type_1cab3e8 : Type_1cab3c8 {
+    Type_1cab3e8();
+    TYPE_INFO(Type_1cab3e8, Type_1cab3c8);
+};
+
+struct ObjTotakekeCoconut final : Type_1cab3e8 {
+    ObjTotakekeCoconut();
+    explicit ObjTotakekeCoconut(const ActorInit& init);  // 0x0c94d90
+    TYPE_INFO(ObjTotakekeCoconut, Type_1cab3e8);
+    using Lists = InUpdateList;
+    void registerSelf() override;
+    void finish() override;
+    ~ObjTotakekeCoconut() override;
+    void update();
+    int priority() const final { return mPriority; }
+    char _b0[0x260];
+};
+
+template std::shared_ptr<SceneObject> createActor<ActorKind::ObjTotakekeCoconut, ObjTotakekeCoconut>(const std::shared_ptr<Scene>&, const ActorParam*);
+
+ObjTotakekeCoconut::ObjTotakekeCoconut() {}
+DEFINE_REGISTER_SELF(ObjTotakekeCoconut)

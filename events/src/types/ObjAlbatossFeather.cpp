@@ -1,0 +1,55 @@
+// 0x0173ae0 _ZN18ObjAlbatossFeather14staticTypeInfoEv
+// 0x0173b30 _ZNSt3__110shared_ptrI18ObjAlbatossFeatherED2Ev
+// 0x0a5ddd0 _Z11createActorIL9ActorKind495E18ObjAlbatossFeatherENSt3__110shared_ptrI11SceneObjectEERKNS3_I5SceneEEPK10ActorParam
+// 0x0a5df10 _ZN12ActorFactory6createI18ObjAlbatossFeatherEENSt3__110shared_ptrIT_EERKPK10ActorParamRKNS3_I5SceneEERKN3ore10StringViewE
+// 0x0a5e340 _Z9makeActorI18ObjAlbatossFeatherENSt3__110shared_ptrIT_EERKPK10ActorParamRKN9ActorInit5PlaceE
+// 0x0a5e3e0 _ZNSt3__110shared_ptrI18ObjAlbatossFeatherE11make_sharedIJR9ActorInitEEES2_DpOT_
+// 0x0a5ef40 _ZNK18ObjAlbatossFeather6isTypeEPK8TypeInfo
+// 0x0a5f0c0 _ZNK18ObjAlbatossFeather8typeInfoEv
+// 0x0a5f0e0 _ZN18ObjAlbatossFeather12registerSelfEv
+// 0x0a5f300 _Z6lockAsI18ObjAlbatossFeather11SceneObjectENSt3__110shared_ptrIT_EERT0_
+// 0x0a5f430 _ZN10UpdateList3addI18ObjAlbatossFeatherEEvRKNSt3__110shared_ptrIT_EE
+// 0x0a5f570 _ZNSt3__110__function6__funcIZN10UpdateList3addI18ObjAlbatossFeatherEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED2Ev
+// 0x0a5f590 _ZNSt3__110__function6__funcIZN10UpdateList3addI18ObjAlbatossFeatherEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED0Ev
+// 0x0a5f5d0 _ZNKSt3__110__function6__funcIZN10UpdateList3addI18ObjAlbatossFeatherEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEv
+// 0x0a5f630 _ZNKSt3__110__function6__funcIZN10UpdateList3addI18ObjAlbatossFeatherEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEPNS0_6__baseISI_EE
+// 0x0a5f670 _ZNSt3__110__function6__funcIZN10UpdateList3addI18ObjAlbatossFeatherEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7destroyEv
+// 0x0a5f680 _ZNSt3__110__function6__funcIZN10UpdateList3addI18ObjAlbatossFeatherEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE18destroy_deallocateEv
+// 0x0a5f6b0 _ZNSt3__110__function6__funcIZN10UpdateList3addI18ObjAlbatossFeatherEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEEclEv
+// 0x0a604a0 _ZNSt3__120__shared_ptr_emplaceI18ObjAlbatossFeatherNS_9allocatorIS1_EEED2Ev
+// 0x0a604d0 _ZNSt3__120__shared_ptr_emplaceI18ObjAlbatossFeatherNS_9allocatorIS1_EEED0Ev
+// 0x0a60510 _ZNSt3__120__shared_ptr_emplaceI18ObjAlbatossFeatherNS_9allocatorIS1_EEE16__on_zero_sharedEv
+// 0x0a60520 _ZNSt3__120__shared_ptr_emplaceI18ObjAlbatossFeatherNS_9allocatorIS1_EEE21__on_zero_shared_weakEv
+#include "game/ActorFactory.h"
+
+struct Type_1cab3c8 : SceneObject {
+    Type_1cab3c8();
+    TYPE_INFO(Type_1cab3c8, SceneObject);
+};
+
+struct Type_1cab3e8 : Type_1cab3c8 {
+    Type_1cab3e8();
+    TYPE_INFO(Type_1cab3e8, Type_1cab3c8);
+};
+
+struct Type_1cadfb8 : Type_1cab3e8 {
+    Type_1cadfb8();
+    TYPE_INFO(Type_1cadfb8, Type_1cab3e8);
+};
+
+struct ObjAlbatossFeather : Type_1cadfb8 {
+    ObjAlbatossFeather();
+    explicit ObjAlbatossFeather(const ActorInit& init);  // 0x0a5e510
+    TYPE_INFO(ObjAlbatossFeather, Type_1cadfb8);
+    using Lists = InUpdateList;
+    void registerSelf() override;
+    void finish() override;
+    ~ObjAlbatossFeather() override;
+    void update();
+    char _b0[0x280];
+};
+
+template std::shared_ptr<SceneObject> createActor<ActorKind::ObjAlbatossFeather, ObjAlbatossFeather>(const std::shared_ptr<Scene>&, const ActorParam*);
+
+ObjAlbatossFeather::ObjAlbatossFeather() {}
+DEFINE_REGISTER_SELF(ObjAlbatossFeather)

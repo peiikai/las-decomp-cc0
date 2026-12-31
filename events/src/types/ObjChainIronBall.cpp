@@ -1,0 +1,50 @@
+// 0x06a9360 _ZNSt3__110shared_ptrI16ObjChainIronBallED2Ev
+// 0x06ab210 _ZN16ObjChainIronBall14staticTypeInfoEv
+// 0x0ab8db0 _Z11createActorIL9ActorKind483E16ObjChainIronBallENSt3__110shared_ptrI11SceneObjectEERKNS3_I5SceneEEPK10ActorParam
+// 0x0ab8ef0 _ZN12ActorFactory6createI16ObjChainIronBallEENSt3__110shared_ptrIT_EERKPK10ActorParamRKNS3_I5SceneEERKN3ore10StringViewE
+// 0x0ab9320 _Z9makeActorI16ObjChainIronBallENSt3__110shared_ptrIT_EERKPK10ActorParamRKN9ActorInit5PlaceE
+// 0x0ab93c0 _ZNSt3__110shared_ptrI16ObjChainIronBallE11make_sharedIJR9ActorInitEEES2_DpOT_
+// 0x0abb420 _ZNK16ObjChainIronBall6isTypeEPK8TypeInfo
+// 0x0abb550 _ZNK16ObjChainIronBall8typeInfoEv
+// 0x0abb570 _ZN16ObjChainIronBall12registerSelfEv
+// 0x0abb640 _Z6lockAsI16ObjChainIronBall11SceneObjectENSt3__110shared_ptrIT_EERT0_
+// 0x0abb770 _ZN10UpdateList3addI16ObjChainIronBallEEvRKNSt3__110shared_ptrIT_EE
+// 0x0abb8b0 _ZNSt3__110__function6__funcIZN10UpdateList3addI16ObjChainIronBallEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED2Ev
+// 0x0abb8d0 _ZNSt3__110__function6__funcIZN10UpdateList3addI16ObjChainIronBallEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED0Ev
+// 0x0abb910 _ZNKSt3__110__function6__funcIZN10UpdateList3addI16ObjChainIronBallEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEv
+// 0x0abb970 _ZNKSt3__110__function6__funcIZN10UpdateList3addI16ObjChainIronBallEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEPNS0_6__baseISI_EE
+// 0x0abb9b0 _ZNSt3__110__function6__funcIZN10UpdateList3addI16ObjChainIronBallEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7destroyEv
+// 0x0abb9c0 _ZNSt3__110__function6__funcIZN10UpdateList3addI16ObjChainIronBallEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE18destroy_deallocateEv
+// 0x0abb9f0 _ZNSt3__110__function6__funcIZN10UpdateList3addI16ObjChainIronBallEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEEclEv
+// 0x0abdcc0 _ZNSt3__120__shared_ptr_emplaceI16ObjChainIronBallNS_9allocatorIS1_EEED2Ev
+// 0x0abdcf0 _ZNSt3__120__shared_ptr_emplaceI16ObjChainIronBallNS_9allocatorIS1_EEED0Ev
+// 0x0abdd30 _ZNSt3__120__shared_ptr_emplaceI16ObjChainIronBallNS_9allocatorIS1_EEE16__on_zero_sharedEv
+// 0x0abdd40 _ZNSt3__120__shared_ptr_emplaceI16ObjChainIronBallNS_9allocatorIS1_EEE21__on_zero_shared_weakEv
+#include "game/ActorFactory.h"
+
+struct Type_1cab3c8 : SceneObject {
+    Type_1cab3c8();
+    TYPE_INFO(Type_1cab3c8, SceneObject);
+};
+
+struct Type_1cab3e8 : Type_1cab3c8 {
+    Type_1cab3e8();
+    TYPE_INFO(Type_1cab3e8, Type_1cab3c8);
+};
+
+struct ObjChainIronBall : Type_1cab3e8 {
+    ObjChainIronBall();
+    explicit ObjChainIronBall(const ActorInit& init);  // 0x0ab94f0
+    TYPE_INFO(ObjChainIronBall, Type_1cab3e8);
+    using Lists = InUpdateList;
+    void registerSelf() override;
+    void finish() override;
+    ~ObjChainIronBall() override;
+    void update();
+    char _b0[0x5a0];
+};
+
+template std::shared_ptr<SceneObject> createActor<ActorKind::ObjChainIronBall, ObjChainIronBall>(const std::shared_ptr<Scene>&, const ActorParam*);
+
+ObjChainIronBall::ObjChainIronBall() {}
+DEFINE_REGISTER_SELF(ObjChainIronBall)

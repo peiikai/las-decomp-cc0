@@ -1,0 +1,48 @@
+// 0x09b4d10 _Z11createActorIL9ActorKind339E16NpcGameShopOwnerENSt3__110shared_ptrI11SceneObjectEERKNS3_I5SceneEEPK10ActorParam
+// 0x09b4e50 _ZN12ActorFactory6createI16NpcGameShopOwnerEENSt3__110shared_ptrIT_EERKPK10ActorParamRKNS3_I5SceneEERKN3ore10StringViewE
+// 0x09b5280 _ZNSt3__110shared_ptrI16NpcGameShopOwnerED2Ev
+// 0x09b52e0 _Z9makeActorI16NpcGameShopOwnerENSt3__110shared_ptrIT_EERKPK10ActorParamRKN9ActorInit5PlaceE
+// 0x09b5380 _ZNSt3__110shared_ptrI16NpcGameShopOwnerE11make_sharedIJR9ActorInitEEES2_DpOT_
+// 0x09b5f30 _ZNK16NpcGameShopOwner6isTypeEPK8TypeInfo
+// 0x09b6060 _ZNK16NpcGameShopOwner8typeInfoEv
+// 0x09b6080 _ZN16NpcGameShopOwner12registerSelfEv
+// 0x09b6170 _Z6lockAsI16NpcGameShopOwner11SceneObjectENSt3__110shared_ptrIT_EERT0_
+// 0x09b62a0 _ZN10UpdateList3addI16NpcGameShopOwnerEEvRKNSt3__110shared_ptrIT_EE
+// 0x09b63e0 _ZNSt3__110__function6__funcIZN10UpdateList3addI16NpcGameShopOwnerEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED2Ev
+// 0x09b6400 _ZNSt3__110__function6__funcIZN10UpdateList3addI16NpcGameShopOwnerEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED0Ev
+// 0x09b6440 _ZNKSt3__110__function6__funcIZN10UpdateList3addI16NpcGameShopOwnerEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEv
+// 0x09b64a0 _ZNKSt3__110__function6__funcIZN10UpdateList3addI16NpcGameShopOwnerEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEPNS0_6__baseISI_EE
+// 0x09b64e0 _ZNSt3__110__function6__funcIZN10UpdateList3addI16NpcGameShopOwnerEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7destroyEv
+// 0x09b64f0 _ZNSt3__110__function6__funcIZN10UpdateList3addI16NpcGameShopOwnerEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE18destroy_deallocateEv
+// 0x09b6520 _ZNSt3__110__function6__funcIZN10UpdateList3addI16NpcGameShopOwnerEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEEclEv
+// 0x09b6e60 _ZN16NpcGameShopOwner14staticTypeInfoEv
+// 0x09bc520 _ZNSt3__120__shared_ptr_emplaceI16NpcGameShopOwnerNS_9allocatorIS1_EEE16__on_zero_sharedEv
+// 0x09bc530 _ZNSt3__120__shared_ptr_emplaceI16NpcGameShopOwnerNS_9allocatorIS1_EEE21__on_zero_shared_weakEv
+#include "game/ActorFactory.h"
+
+struct Type_1cab3c8 : SceneObject {
+    Type_1cab3c8();
+    TYPE_INFO(Type_1cab3c8, SceneObject);
+};
+
+struct Type_1cab3e8 : Type_1cab3c8 {
+    Type_1cab3e8();
+    TYPE_INFO(Type_1cab3e8, Type_1cab3c8);
+};
+
+struct NpcGameShopOwner : Type_1cab3e8 {
+    NpcGameShopOwner();
+    explicit NpcGameShopOwner(const ActorInit& init);  // 0x09b54b0
+    TYPE_INFO(NpcGameShopOwner, Type_1cab3e8);
+    using Lists = InUpdateList;
+    void registerSelf() override;
+    void finish() override;
+    ~NpcGameShopOwner() override;
+    void update();
+    char _b0[0x3f0];
+};
+
+template std::shared_ptr<SceneObject> createActor<ActorKind::NpcGameShopOwner, NpcGameShopOwner>(const std::shared_ptr<Scene>&, const ActorParam*);
+
+NpcGameShopOwner::NpcGameShopOwner() {}
+DEFINE_REGISTER_SELF(NpcGameShopOwner)

@@ -1,0 +1,54 @@
+// 0x070f6c0 _ZNSt3__110shared_ptrI19ObjDungeonStandLampED2Ev
+// 0x070f720 _ZN19ObjDungeonStandLamp14staticTypeInfoEv
+// 0x0b1c5e0 _Z11createActorIL9ActorKind251E19ObjDungeonStandLampENSt3__110shared_ptrI11SceneObjectEERKNS3_I5SceneEEPK10ActorParam
+// 0x0b1c720 _ZN12ActorFactory6createI19ObjDungeonStandLampEENSt3__110shared_ptrIT_EERKPK10ActorParamRKNS3_I5SceneEERKN3ore10StringViewE
+// 0x0b1cb50 _Z9makeActorI19ObjDungeonStandLampENSt3__110shared_ptrIT_EERKPK10ActorParamRKN9ActorInit5PlaceE
+// 0x0b1cbf0 _ZNSt3__110shared_ptrI19ObjDungeonStandLampE11make_sharedIJR9ActorInitEEES2_DpOT_
+// 0x0b1e130 _ZNK19ObjDungeonStandLamp6isTypeEPK8TypeInfo
+// 0x0b1e260 _ZNK19ObjDungeonStandLamp8typeInfoEv
+// 0x0b1e280 _ZN19ObjDungeonStandLamp12registerSelfEv
+// 0x0b1e940 _Z6lockAsI19ObjDungeonStandLamp11SceneObjectENSt3__110shared_ptrIT_EERT0_
+// 0x0b1ea70 _ZN10UpdateList3addI19ObjDungeonStandLampEEvRKNSt3__110shared_ptrIT_EE
+// 0x0b1ebb0 _ZNSt3__110__function6__funcIZN10UpdateList3addI19ObjDungeonStandLampEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED2Ev
+// 0x0b1ebd0 _ZNSt3__110__function6__funcIZN10UpdateList3addI19ObjDungeonStandLampEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED0Ev
+// 0x0b1ec10 _ZNKSt3__110__function6__funcIZN10UpdateList3addI19ObjDungeonStandLampEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEv
+// 0x0b1ec70 _ZNKSt3__110__function6__funcIZN10UpdateList3addI19ObjDungeonStandLampEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEPNS0_6__baseISI_EE
+// 0x0b1ecb0 _ZNSt3__110__function6__funcIZN10UpdateList3addI19ObjDungeonStandLampEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7destroyEv
+// 0x0b1ecc0 _ZNSt3__110__function6__funcIZN10UpdateList3addI19ObjDungeonStandLampEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE18destroy_deallocateEv
+// 0x0b1ecf0 _ZNSt3__110__function6__funcIZN10UpdateList3addI19ObjDungeonStandLampEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEEclEv
+// 0x0b20210 _ZNSt3__120__shared_ptr_emplaceI19ObjDungeonStandLampNS_9allocatorIS1_EEED2Ev
+// 0x0b20240 _ZNSt3__120__shared_ptr_emplaceI19ObjDungeonStandLampNS_9allocatorIS1_EEED0Ev
+// 0x0b20280 _ZNSt3__120__shared_ptr_emplaceI19ObjDungeonStandLampNS_9allocatorIS1_EEE16__on_zero_sharedEv
+// 0x0b20290 _ZNSt3__120__shared_ptr_emplaceI19ObjDungeonStandLampNS_9allocatorIS1_EEE21__on_zero_shared_weakEv
+// 0x0b202a0 _Z11createActorIL9ActorKind219E19ObjDungeonStandLampENSt3__110shared_ptrI11SceneObjectEERKNS3_I5SceneEEPK10ActorParam
+// 0x0b203e0 _Z11createActorIL9ActorKind320E19ObjDungeonStandLampENSt3__110shared_ptrI11SceneObjectEERKNS3_I5SceneEEPK10ActorParam
+#include "game/ActorFactory.h"
+
+struct Type_1cab3c8 : SceneObject {
+    Type_1cab3c8();
+    TYPE_INFO(Type_1cab3c8, SceneObject);
+};
+
+struct Type_1cab3e8 : Type_1cab3c8 {
+    Type_1cab3e8();
+    TYPE_INFO(Type_1cab3e8, Type_1cab3c8);
+};
+
+struct ObjDungeonStandLamp : Type_1cab3e8 {
+    ObjDungeonStandLamp();
+    explicit ObjDungeonStandLamp(const ActorInit& init);  // 0x0b1cd20
+    TYPE_INFO(ObjDungeonStandLamp, Type_1cab3e8);
+    using Lists = InUpdateList;
+    void registerSelf() override;
+    void finish() override;
+    ~ObjDungeonStandLamp() override;
+    void update();
+    char _b0[0x3c0];
+};
+
+template std::shared_ptr<SceneObject> createActor<ActorKind::ObjDungeonStandLamp, ObjDungeonStandLamp>(const std::shared_ptr<Scene>&, const ActorParam*);
+template std::shared_ptr<SceneObject> createActor<ActorKind::ObjDungeonFaceLamp, ObjDungeonStandLamp>(const std::shared_ptr<Scene>&, const ActorParam*);
+template std::shared_ptr<SceneObject> createActor<ActorKind::ObjHouseFaceLamp, ObjDungeonStandLamp>(const std::shared_ptr<Scene>&, const ActorParam*);
+
+ObjDungeonStandLamp::ObjDungeonStandLamp() {}
+DEFINE_REGISTER_SELF(ObjDungeonStandLamp)

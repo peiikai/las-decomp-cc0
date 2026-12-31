@@ -1,0 +1,51 @@
+// 0x002e330 _ZN19TagHolocaustChecker14staticTypeInfoEv
+// 0x002e650 _ZNSt3__110shared_ptrI19TagHolocaustCheckerED2Ev
+// 0x0e1f460 _Z11createActorIL9ActorKind240E19TagHolocaustCheckerENSt3__110shared_ptrI11SceneObjectEERKNS3_I5SceneEEPK10ActorParam
+// 0x0e1f5a0 _ZN12ActorFactory6createI19TagHolocaustCheckerEENSt3__110shared_ptrIT_EERKPK10ActorParamRKNS3_I5SceneEERKN3ore10StringViewE
+// 0x0e1f9d0 _Z9makeActorI19TagHolocaustCheckerENSt3__110shared_ptrIT_EERKPK10ActorParamRKN9ActorInit5PlaceE
+// 0x0e1fa70 _ZNSt3__110shared_ptrI19TagHolocaustCheckerE11make_sharedIJR9ActorInitEEES2_DpOT_
+// 0x0e1fcb0 _ZNK19TagHolocaustChecker6isTypeEPK8TypeInfo
+// 0x0e1fde0 _ZNK19TagHolocaustChecker8typeInfoEv
+// 0x0e1fe00 _ZN19TagHolocaustChecker12registerSelfEv
+// 0x0e20de0 _Z6lockAsI19TagHolocaustChecker11SceneObjectENSt3__110shared_ptrIT_EERT0_
+// 0x0e20f10 _ZN10UpdateList3addI19TagHolocaustCheckerEEvRKNSt3__110shared_ptrIT_EE
+// 0x0e21020 _ZNSt3__110__function6__funcIZN10UpdateList3addI19TagHolocaustCheckerEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED2Ev
+// 0x0e21040 _ZNSt3__110__function6__funcIZN10UpdateList3addI19TagHolocaustCheckerEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED0Ev
+// 0x0e21080 _ZNKSt3__110__function6__funcIZN10UpdateList3addI19TagHolocaustCheckerEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEv
+// 0x0e210e0 _ZNKSt3__110__function6__funcIZN10UpdateList3addI19TagHolocaustCheckerEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEPNS0_6__baseISI_EE
+// 0x0e21120 _ZNSt3__110__function6__funcIZN10UpdateList3addI19TagHolocaustCheckerEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7destroyEv
+// 0x0e21130 _ZNSt3__110__function6__funcIZN10UpdateList3addI19TagHolocaustCheckerEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE18destroy_deallocateEv
+// 0x0e21160 _ZNSt3__110__function6__funcIZN10UpdateList3addI19TagHolocaustCheckerEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEEclEv
+// 0x0e216f0 _ZNSt3__120__shared_ptr_emplaceI19TagHolocaustCheckerNS_9allocatorIS1_EEE16__on_zero_sharedEv
+// 0x0e21730 _ZNSt3__120__shared_ptr_emplaceI19TagHolocaustCheckerNS_9allocatorIS1_EEE21__on_zero_shared_weakEv
+// 0x0e21740 _Z11createActorIL9ActorKind583E19TagHolocaustCheckerENSt3__110shared_ptrI11SceneObjectEERKNS3_I5SceneEEPK10ActorParam
+#include "game/ActorFactory.h"
+
+struct Type_1cab3c8 : SceneObject {
+    Type_1cab3c8();
+    TYPE_INFO(Type_1cab3c8, SceneObject);
+};
+
+struct Type_1cab3e8 : Type_1cab3c8 {
+    Type_1cab3e8();
+    TYPE_INFO(Type_1cab3e8, Type_1cab3c8);
+};
+
+struct TagHolocaustChecker : Type_1cab3e8 {
+    TagHolocaustChecker();
+    explicit TagHolocaustChecker(const ActorInit& init);  // 0x0e1fba0
+    TYPE_INFO(TagHolocaustChecker, Type_1cab3e8);
+    using Lists = InUpdateList;
+    void registerSelf() override;
+    void finish() override;
+    ~TagHolocaustChecker() override;
+    void update();
+    int priority() const final { return mPriority; }
+    char _b0[0x220];
+};
+
+template std::shared_ptr<SceneObject> createActor<ActorKind::TagHolocaustChecker, TagHolocaustChecker>(const std::shared_ptr<Scene>&, const ActorParam*);
+template std::shared_ptr<SceneObject> createActor<ActorKind::TagHistoricalHolocaustChecker, TagHolocaustChecker>(const std::shared_ptr<Scene>&, const ActorParam*);
+
+TagHolocaustChecker::TagHolocaustChecker() {}
+DEFINE_REGISTER_SELF(TagHolocaustChecker)

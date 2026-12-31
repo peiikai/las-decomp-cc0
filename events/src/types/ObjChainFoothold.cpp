@@ -1,0 +1,50 @@
+// 0x0ab4650 _Z11createActorIL9ActorKind275E16ObjChainFootholdENSt3__110shared_ptrI11SceneObjectEERKNS3_I5SceneEEPK10ActorParam
+// 0x0ab4790 _ZN12ActorFactory6createI16ObjChainFootholdEENSt3__110shared_ptrIT_EERKPK10ActorParamRKNS3_I5SceneEERKN3ore10StringViewE
+// 0x0ab4bc0 _ZNSt3__110shared_ptrI16ObjChainFootholdED2Ev
+// 0x0ab4c20 _Z9makeActorI16ObjChainFootholdENSt3__110shared_ptrIT_EERKPK10ActorParamRKN9ActorInit5PlaceE
+// 0x0ab4cc0 _ZNSt3__110shared_ptrI16ObjChainFootholdE11make_sharedIJR9ActorInitEEES2_DpOT_
+// 0x0ab5480 _ZNK16ObjChainFoothold6isTypeEPK8TypeInfo
+// 0x0ab55b0 _ZNK16ObjChainFoothold8typeInfoEv
+// 0x0ab55d0 _ZN16ObjChainFoothold12registerSelfEv
+// 0x0ab5920 _Z6lockAsI16ObjChainFoothold11SceneObjectENSt3__110shared_ptrIT_EERT0_
+// 0x0ab5a50 _ZN10UpdateList3addI16ObjChainFootholdEEvRKNSt3__110shared_ptrIT_EE
+// 0x0ab5b90 _ZNSt3__110__function6__funcIZN10UpdateList3addI16ObjChainFootholdEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED2Ev
+// 0x0ab5bb0 _ZNSt3__110__function6__funcIZN10UpdateList3addI16ObjChainFootholdEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED0Ev
+// 0x0ab5bf0 _ZNKSt3__110__function6__funcIZN10UpdateList3addI16ObjChainFootholdEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEv
+// 0x0ab5c50 _ZNKSt3__110__function6__funcIZN10UpdateList3addI16ObjChainFootholdEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEPNS0_6__baseISI_EE
+// 0x0ab5c90 _ZNSt3__110__function6__funcIZN10UpdateList3addI16ObjChainFootholdEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7destroyEv
+// 0x0ab5ca0 _ZNSt3__110__function6__funcIZN10UpdateList3addI16ObjChainFootholdEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE18destroy_deallocateEv
+// 0x0ab5cd0 _ZNSt3__110__function6__funcIZN10UpdateList3addI16ObjChainFootholdEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEEclEv
+// 0x0ab6210 _ZN16ObjChainFoothold14staticTypeInfoEv
+// 0x0ab8d20 _ZNSt3__120__shared_ptr_emplaceI16ObjChainFootholdNS_9allocatorIS1_EEED2Ev
+// 0x0ab8d50 _ZNSt3__120__shared_ptr_emplaceI16ObjChainFootholdNS_9allocatorIS1_EEED0Ev
+// 0x0ab8d90 _ZNSt3__120__shared_ptr_emplaceI16ObjChainFootholdNS_9allocatorIS1_EEE16__on_zero_sharedEv
+// 0x0ab8da0 _ZNSt3__120__shared_ptr_emplaceI16ObjChainFootholdNS_9allocatorIS1_EEE21__on_zero_shared_weakEv
+#include "game/ActorFactory.h"
+
+struct Type_1cab3c8 : SceneObject {
+    Type_1cab3c8();
+    TYPE_INFO(Type_1cab3c8, SceneObject);
+};
+
+struct Type_1cab3e8 : Type_1cab3c8 {
+    Type_1cab3e8();
+    TYPE_INFO(Type_1cab3e8, Type_1cab3c8);
+};
+
+struct ObjChainFoothold : Type_1cab3e8 {
+    ObjChainFoothold();
+    explicit ObjChainFoothold(const ActorInit& init);  // 0x0ab4df0
+    TYPE_INFO(ObjChainFoothold, Type_1cab3e8);
+    using Lists = InUpdateList;
+    void registerSelf() override;
+    void finish() override;
+    ~ObjChainFoothold() override;
+    void update();
+    char _b0[0x510];
+};
+
+template std::shared_ptr<SceneObject> createActor<ActorKind::ObjChainFoothold, ObjChainFoothold>(const std::shared_ptr<Scene>&, const ActorParam*);
+
+ObjChainFoothold::ObjChainFoothold() {}
+DEFINE_REGISTER_SELF(ObjChainFoothold)

@@ -1,0 +1,51 @@
+// 0x018f530 _ZNSt3__110shared_ptrI14ObjAnglerBlockED2Ev
+// 0x019e7b0 _ZN14ObjAnglerBlock14staticTypeInfoEv
+// 0x0a63770 _Z11createActorIL9ActorKind489E14ObjAnglerBlockENSt3__110shared_ptrI11SceneObjectEERKNS3_I5SceneEEPK10ActorParam
+// 0x0a638b0 _ZN12ActorFactory6createI14ObjAnglerBlockEENSt3__110shared_ptrIT_EERKPK10ActorParamRKNS3_I5SceneEERKN3ore10StringViewE
+// 0x0a63ce0 _Z9makeActorI14ObjAnglerBlockENSt3__110shared_ptrIT_EERKPK10ActorParamRKN9ActorInit5PlaceE
+// 0x0a63d80 _ZNSt3__110shared_ptrI14ObjAnglerBlockE11make_sharedIJR9ActorInitEEES2_DpOT_
+// 0x0a645f0 _ZNK14ObjAnglerBlock6isTypeEPK8TypeInfo
+// 0x0a64720 _ZNK14ObjAnglerBlock8typeInfoEv
+// 0x0a64740 _ZN14ObjAnglerBlock12registerSelfEv
+// 0x0a64b20 _Z6lockAsI14ObjAnglerBlock11SceneObjectENSt3__110shared_ptrIT_EERT0_
+// 0x0a64c50 _ZN10UpdateList3addI14ObjAnglerBlockEEvRKNSt3__110shared_ptrIT_EE
+// 0x0a64d60 _ZNSt3__110__function6__funcIZN10UpdateList3addI14ObjAnglerBlockEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED2Ev
+// 0x0a64d80 _ZNSt3__110__function6__funcIZN10UpdateList3addI14ObjAnglerBlockEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED0Ev
+// 0x0a64dc0 _ZNKSt3__110__function6__funcIZN10UpdateList3addI14ObjAnglerBlockEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEv
+// 0x0a64e20 _ZNKSt3__110__function6__funcIZN10UpdateList3addI14ObjAnglerBlockEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEPNS0_6__baseISI_EE
+// 0x0a64e60 _ZNSt3__110__function6__funcIZN10UpdateList3addI14ObjAnglerBlockEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7destroyEv
+// 0x0a64e70 _ZNSt3__110__function6__funcIZN10UpdateList3addI14ObjAnglerBlockEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE18destroy_deallocateEv
+// 0x0a64ea0 _ZNSt3__110__function6__funcIZN10UpdateList3addI14ObjAnglerBlockEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEEclEv
+// 0x0a681c0 _ZNSt3__120__shared_ptr_emplaceI14ObjAnglerBlockNS_9allocatorIS1_EEED2Ev
+// 0x0a681f0 _ZNSt3__120__shared_ptr_emplaceI14ObjAnglerBlockNS_9allocatorIS1_EEED0Ev
+// 0x0a68230 _ZNSt3__120__shared_ptr_emplaceI14ObjAnglerBlockNS_9allocatorIS1_EEE16__on_zero_sharedEv
+// 0x0a68240 _ZNSt3__120__shared_ptr_emplaceI14ObjAnglerBlockNS_9allocatorIS1_EEE21__on_zero_shared_weakEv
+#include "game/ActorFactory.h"
+
+struct Type_1cab3c8 : SceneObject {
+    Type_1cab3c8();
+    TYPE_INFO(Type_1cab3c8, SceneObject);
+};
+
+struct Type_1cab3e8 : Type_1cab3c8 {
+    Type_1cab3e8();
+    TYPE_INFO(Type_1cab3e8, Type_1cab3c8);
+};
+
+struct ObjAnglerBlock final : Type_1cab3e8 {
+    ObjAnglerBlock();
+    explicit ObjAnglerBlock(const ActorInit& init);  // 0x0a63eb0
+    TYPE_INFO(ObjAnglerBlock, Type_1cab3e8);
+    using Lists = InUpdateList;
+    void registerSelf() override;
+    void finish() override;
+    ~ObjAnglerBlock() override;
+    void update();
+    int priority() const final { return mPriority; }
+    char _b0[0x370];
+};
+
+template std::shared_ptr<SceneObject> createActor<ActorKind::ObjAnglerBlock, ObjAnglerBlock>(const std::shared_ptr<Scene>&, const ActorParam*);
+
+ObjAnglerBlock::ObjAnglerBlock() {}
+DEFINE_REGISTER_SELF(ObjAnglerBlock)

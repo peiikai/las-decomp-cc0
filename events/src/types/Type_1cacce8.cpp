@@ -1,0 +1,30 @@
+// 0x00f02d0 _ZNK12Type_1cacce86isTypeEPK8TypeInfo
+// 0x00f03b0 _ZNK12Type_1cacce88typeInfoEv
+// 0x00f03d0 _ZN12Type_1cacce812registerSelfEv
+// 0x00f04a0 _Z6lockAsI12Type_1cacce811SceneObjectENSt3__110shared_ptrIT_EERT0_
+// 0x00f05d0 _ZN10UpdateList3addI12Type_1cacce8EEvRKNSt3__110shared_ptrIT_EE
+// 0x00f06e0 _ZNSt3__110shared_ptrI12Type_1cacce8ED2Ev
+// 0x00f0740 _ZNSt3__110__function6__funcIZN10UpdateList3addI12Type_1cacce8EEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED2Ev
+// 0x00f0760 _ZNSt3__110__function6__funcIZN10UpdateList3addI12Type_1cacce8EEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED0Ev
+// 0x00f07a0 _ZNKSt3__110__function6__funcIZN10UpdateList3addI12Type_1cacce8EEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEv
+// 0x00f0800 _ZNKSt3__110__function6__funcIZN10UpdateList3addI12Type_1cacce8EEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEPNS0_6__baseISI_EE
+// 0x00f0840 _ZNSt3__110__function6__funcIZN10UpdateList3addI12Type_1cacce8EEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7destroyEv
+// 0x00f0850 _ZNSt3__110__function6__funcIZN10UpdateList3addI12Type_1cacce8EEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE18destroy_deallocateEv
+// 0x00f0880 _ZNSt3__110__function6__funcIZN10UpdateList3addI12Type_1cacce8EEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEEclEv
+// 0x00f08d0 _ZN12Type_1cacce814staticTypeInfoEv
+#include "game/SceneObject.h"
+
+struct Type_1cab328 : SceneObject {
+    Type_1cab328();
+    TYPE_INFO(Type_1cab328, SceneObject);
+};
+
+struct Type_1cacce8 : Type_1cab328 {
+    Type_1cacce8();
+    TYPE_INFO(Type_1cacce8, Type_1cab328);
+    REGISTER_SELF(Type_1cacce8, InUpdateList)
+    void update();
+    int priority() const final { return mPriority; }
+};
+
+Type_1cacce8::Type_1cacce8() {}

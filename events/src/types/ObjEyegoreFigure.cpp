@@ -1,0 +1,51 @@
+// 0x0b40190 _Z11createActorIL9ActorKind290E16ObjEyegoreFigureENSt3__110shared_ptrI11SceneObjectEERKNS3_I5SceneEEPK10ActorParam
+// 0x0b402d0 _ZN12ActorFactory6createI16ObjEyegoreFigureEENSt3__110shared_ptrIT_EERKPK10ActorParamRKNS3_I5SceneEERKN3ore10StringViewE
+// 0x0b40700 _ZNSt3__110shared_ptrI16ObjEyegoreFigureED2Ev
+// 0x0b40760 _Z9makeActorI16ObjEyegoreFigureENSt3__110shared_ptrIT_EERKPK10ActorParamRKN9ActorInit5PlaceE
+// 0x0b40800 _ZNSt3__110shared_ptrI16ObjEyegoreFigureE11make_sharedIJR9ActorInitEEES2_DpOT_
+// 0x0b40e80 _ZNK16ObjEyegoreFigure6isTypeEPK8TypeInfo
+// 0x0b40fb0 _ZNK16ObjEyegoreFigure8typeInfoEv
+// 0x0b40fd0 _ZN16ObjEyegoreFigure12registerSelfEv
+// 0x0b41310 _Z6lockAsI16ObjEyegoreFigure11SceneObjectENSt3__110shared_ptrIT_EERT0_
+// 0x0b41440 _ZN10UpdateList3addI16ObjEyegoreFigureEEvRKNSt3__110shared_ptrIT_EE
+// 0x0b41550 _ZNSt3__110__function6__funcIZN10UpdateList3addI16ObjEyegoreFigureEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED2Ev
+// 0x0b41570 _ZNSt3__110__function6__funcIZN10UpdateList3addI16ObjEyegoreFigureEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED0Ev
+// 0x0b415b0 _ZNKSt3__110__function6__funcIZN10UpdateList3addI16ObjEyegoreFigureEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEv
+// 0x0b41610 _ZNKSt3__110__function6__funcIZN10UpdateList3addI16ObjEyegoreFigureEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEPNS0_6__baseISI_EE
+// 0x0b41650 _ZNSt3__110__function6__funcIZN10UpdateList3addI16ObjEyegoreFigureEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7destroyEv
+// 0x0b41660 _ZNSt3__110__function6__funcIZN10UpdateList3addI16ObjEyegoreFigureEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE18destroy_deallocateEv
+// 0x0b41690 _ZNSt3__110__function6__funcIZN10UpdateList3addI16ObjEyegoreFigureEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEEclEv
+// 0x0b41880 _ZN16ObjEyegoreFigure14staticTypeInfoEv
+// 0x0b44cb0 _ZNSt3__120__shared_ptr_emplaceI16ObjEyegoreFigureNS_9allocatorIS1_EEED2Ev
+// 0x0b44ce0 _ZNSt3__120__shared_ptr_emplaceI16ObjEyegoreFigureNS_9allocatorIS1_EEED0Ev
+// 0x0b44d20 _ZNSt3__120__shared_ptr_emplaceI16ObjEyegoreFigureNS_9allocatorIS1_EEE16__on_zero_sharedEv
+// 0x0b44d30 _ZNSt3__120__shared_ptr_emplaceI16ObjEyegoreFigureNS_9allocatorIS1_EEE21__on_zero_shared_weakEv
+#include "game/ActorFactory.h"
+
+struct Type_1cab3c8 : SceneObject {
+    Type_1cab3c8();
+    TYPE_INFO(Type_1cab3c8, SceneObject);
+};
+
+struct Type_1cab3e8 : Type_1cab3c8 {
+    Type_1cab3e8();
+    TYPE_INFO(Type_1cab3e8, Type_1cab3c8);
+};
+
+struct ObjEyegoreFigure final : Type_1cab3e8 {
+    ObjEyegoreFigure();
+    explicit ObjEyegoreFigure(const ActorInit& init);  // 0x0b40930
+    TYPE_INFO(ObjEyegoreFigure, Type_1cab3e8);
+    using Lists = InUpdateList;
+    void registerSelf() override;
+    void finish() override;
+    ~ObjEyegoreFigure() override;
+    void update();
+    int priority() const final { return mPriority; }
+    char _b0[0x360];
+};
+
+template std::shared_ptr<SceneObject> createActor<ActorKind::ObjEyegoreFigure, ObjEyegoreFigure>(const std::shared_ptr<Scene>&, const ActorParam*);
+
+ObjEyegoreFigure::ObjEyegoreFigure() {}
+DEFINE_REGISTER_SELF(ObjEyegoreFigure)

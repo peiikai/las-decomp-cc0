@@ -1,0 +1,51 @@
+// 0x0429200 _ZNSt3__110shared_ptrI16ObjJackyIronBallED2Ev
+// 0x0432000 _ZN16ObjJackyIronBall14staticTypeInfoEv
+// 0x0bd10a0 _Z11createActorIL9ActorKind484E16ObjJackyIronBallENSt3__110shared_ptrI11SceneObjectEERKNS3_I5SceneEEPK10ActorParam
+// 0x0bd11e0 _ZN12ActorFactory6createI16ObjJackyIronBallEENSt3__110shared_ptrIT_EERKPK10ActorParamRKNS3_I5SceneEERKN3ore10StringViewE
+// 0x0bd1610 _Z9makeActorI16ObjJackyIronBallENSt3__110shared_ptrIT_EERKPK10ActorParamRKN9ActorInit5PlaceE
+// 0x0bd16b0 _ZNSt3__110shared_ptrI16ObjJackyIronBallE11make_sharedIJR9ActorInitEEES2_DpOT_
+// 0x0bd3750 _ZNK16ObjJackyIronBall6isTypeEPK8TypeInfo
+// 0x0bd3880 _ZNK16ObjJackyIronBall8typeInfoEv
+// 0x0bd38a0 _ZN16ObjJackyIronBall12registerSelfEv
+// 0x0bd3c10 _Z6lockAsI16ObjJackyIronBall11SceneObjectENSt3__110shared_ptrIT_EERT0_
+// 0x0bd3d40 _ZN10UpdateList3addI16ObjJackyIronBallEEvRKNSt3__110shared_ptrIT_EE
+// 0x0bd3e50 _ZNSt3__110__function6__funcIZN10UpdateList3addI16ObjJackyIronBallEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED2Ev
+// 0x0bd3e70 _ZNSt3__110__function6__funcIZN10UpdateList3addI16ObjJackyIronBallEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED0Ev
+// 0x0bd3eb0 _ZNKSt3__110__function6__funcIZN10UpdateList3addI16ObjJackyIronBallEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEv
+// 0x0bd3f10 _ZNKSt3__110__function6__funcIZN10UpdateList3addI16ObjJackyIronBallEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEPNS0_6__baseISI_EE
+// 0x0bd3f50 _ZNSt3__110__function6__funcIZN10UpdateList3addI16ObjJackyIronBallEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7destroyEv
+// 0x0bd3f60 _ZNSt3__110__function6__funcIZN10UpdateList3addI16ObjJackyIronBallEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE18destroy_deallocateEv
+// 0x0bd3f90 _ZNSt3__110__function6__funcIZN10UpdateList3addI16ObjJackyIronBallEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEEclEv
+// 0x0bd7b70 _ZNSt3__120__shared_ptr_emplaceI16ObjJackyIronBallNS_9allocatorIS1_EEED2Ev
+// 0x0bd7ba0 _ZNSt3__120__shared_ptr_emplaceI16ObjJackyIronBallNS_9allocatorIS1_EEED0Ev
+// 0x0bd7be0 _ZNSt3__120__shared_ptr_emplaceI16ObjJackyIronBallNS_9allocatorIS1_EEE16__on_zero_sharedEv
+// 0x0bd7bf0 _ZNSt3__120__shared_ptr_emplaceI16ObjJackyIronBallNS_9allocatorIS1_EEE21__on_zero_shared_weakEv
+#include "game/ActorFactory.h"
+
+struct Type_1cab3c8 : SceneObject {
+    Type_1cab3c8();
+    TYPE_INFO(Type_1cab3c8, SceneObject);
+};
+
+struct Type_1cab3e8 : Type_1cab3c8 {
+    Type_1cab3e8();
+    TYPE_INFO(Type_1cab3e8, Type_1cab3c8);
+};
+
+struct ObjJackyIronBall final : Type_1cab3e8 {
+    ObjJackyIronBall();
+    explicit ObjJackyIronBall(const ActorInit& init);  // 0x0bd17e0
+    TYPE_INFO(ObjJackyIronBall, Type_1cab3e8);
+    using Lists = InUpdateList;
+    void registerSelf() override;
+    void finish() override;
+    ~ObjJackyIronBall() override;
+    void update();
+    int priority() const final { return mPriority; }
+    char _b0[0x490];
+};
+
+template std::shared_ptr<SceneObject> createActor<ActorKind::ObjJackyIronBall, ObjJackyIronBall>(const std::shared_ptr<Scene>&, const ActorParam*);
+
+ObjJackyIronBall::ObjJackyIronBall() {}
+DEFINE_REGISTER_SELF(ObjJackyIronBall)

@@ -1,0 +1,55 @@
+// 0x0c8a2d0 _Z11createActorIL9ActorKind477E24ObjStalKnightSpearWeaponENSt3__110shared_ptrI11SceneObjectEERKNS3_I5SceneEEPK10ActorParam
+// 0x0c8a410 _ZN12ActorFactory6createI24ObjStalKnightSpearWeaponEENSt3__110shared_ptrIT_EERKPK10ActorParamRKNS3_I5SceneEERKN3ore10StringViewE
+// 0x0c8a840 _ZNSt3__110shared_ptrI24ObjStalKnightSpearWeaponED2Ev
+// 0x0c8a8a0 _Z9makeActorI24ObjStalKnightSpearWeaponENSt3__110shared_ptrIT_EERKPK10ActorParamRKN9ActorInit5PlaceE
+// 0x0c8af40 _ZNK24ObjStalKnightSpearWeapon6isTypeEPK8TypeInfo
+// 0x0c8b0c0 _ZNK24ObjStalKnightSpearWeapon8typeInfoEv
+// 0x0c8b0e0 _ZN24ObjStalKnightSpearWeapon12registerSelfEv
+// 0x0c8b1b0 _Z6lockAsI24ObjStalKnightSpearWeapon11SceneObjectENSt3__110shared_ptrIT_EERT0_
+// 0x0c8b2e0 _ZN10UpdateList3addI24ObjStalKnightSpearWeaponEEvRKNSt3__110shared_ptrIT_EE
+// 0x0c8b3f0 _ZNSt3__110__function6__funcIZN10UpdateList3addI24ObjStalKnightSpearWeaponEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED2Ev
+// 0x0c8b410 _ZNSt3__110__function6__funcIZN10UpdateList3addI24ObjStalKnightSpearWeaponEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED0Ev
+// 0x0c8b450 _ZNKSt3__110__function6__funcIZN10UpdateList3addI24ObjStalKnightSpearWeaponEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEv
+// 0x0c8b4b0 _ZNKSt3__110__function6__funcIZN10UpdateList3addI24ObjStalKnightSpearWeaponEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEPNS0_6__baseISI_EE
+// 0x0c8b4f0 _ZNSt3__110__function6__funcIZN10UpdateList3addI24ObjStalKnightSpearWeaponEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7destroyEv
+// 0x0c8b500 _ZNSt3__110__function6__funcIZN10UpdateList3addI24ObjStalKnightSpearWeaponEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE18destroy_deallocateEv
+// 0x0c8b530 _ZNSt3__110__function6__funcIZN10UpdateList3addI24ObjStalKnightSpearWeaponEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEEclEv
+// 0x0c8b570 _ZN24ObjStalKnightSpearWeapon14staticTypeInfoEv
+// 0x0c8b5c0 _ZNSt3__120__shared_ptr_emplaceI24ObjStalKnightSpearWeaponNS_9allocatorIS1_EEED2Ev
+// 0x0c8b5f0 _ZNSt3__120__shared_ptr_emplaceI24ObjStalKnightSpearWeaponNS_9allocatorIS1_EEED0Ev
+// 0x0c8b630 _ZNSt3__120__shared_ptr_emplaceI24ObjStalKnightSpearWeaponNS_9allocatorIS1_EEE16__on_zero_sharedEv
+// 0x0c8b640 _ZNSt3__120__shared_ptr_emplaceI24ObjStalKnightSpearWeaponNS_9allocatorIS1_EEE21__on_zero_shared_weakEv
+#include "game/ActorFactory.h"
+
+struct Type_1cab3c8 : SceneObject {
+    Type_1cab3c8();
+    TYPE_INFO(Type_1cab3c8, SceneObject);
+};
+
+struct Type_1cab3e8 : Type_1cab3c8 {
+    Type_1cab3e8();
+    TYPE_INFO(Type_1cab3e8, Type_1cab3c8);
+};
+
+struct Type_1cae6a0 : Type_1cab3e8 {
+    Type_1cae6a0();
+    TYPE_INFO(Type_1cae6a0, Type_1cab3e8);
+};
+
+struct ObjStalKnightSpearWeapon final : Type_1cae6a0 {
+    ObjStalKnightSpearWeapon();
+    explicit ObjStalKnightSpearWeapon(const ActorInit& init);
+    TYPE_INFO(ObjStalKnightSpearWeapon, Type_1cae6a0);
+    using Lists = InUpdateList;
+    void registerSelf() override;
+    void finish() override;
+    ~ObjStalKnightSpearWeapon() override;
+    void update();
+    int priority() const final { return mPriority; }
+    char _b0[0x260];
+};
+
+template std::shared_ptr<SceneObject> createActor<ActorKind::ObjStalKnightSpearWeapon, ObjStalKnightSpearWeapon>(const std::shared_ptr<Scene>&, const ActorParam*);
+
+ObjStalKnightSpearWeapon::ObjStalKnightSpearWeapon() {}
+DEFINE_REGISTER_SELF(ObjStalKnightSpearWeapon)

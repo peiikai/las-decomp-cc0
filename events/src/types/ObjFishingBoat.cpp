@@ -1,0 +1,51 @@
+// 0x09f94f0 _ZNSt3__110shared_ptrI14ObjFishingBoatED2Ev
+// 0x09f9550 _ZN14ObjFishingBoat14staticTypeInfoEv
+// 0x0b68cf0 _Z11createActorIL9ActorKind231E14ObjFishingBoatENSt3__110shared_ptrI11SceneObjectEERKNS3_I5SceneEEPK10ActorParam
+// 0x0b68e30 _ZN12ActorFactory6createI14ObjFishingBoatEENSt3__110shared_ptrIT_EERKPK10ActorParamRKNS3_I5SceneEERKN3ore10StringViewE
+// 0x0b69260 _Z9makeActorI14ObjFishingBoatENSt3__110shared_ptrIT_EERKPK10ActorParamRKN9ActorInit5PlaceE
+// 0x0b69300 _ZNSt3__110shared_ptrI14ObjFishingBoatE11make_sharedIJR9ActorInitEEES2_DpOT_
+// 0x0b699d0 _ZNK14ObjFishingBoat6isTypeEPK8TypeInfo
+// 0x0b69b00 _ZNK14ObjFishingBoat8typeInfoEv
+// 0x0b69b20 _ZN14ObjFishingBoat12registerSelfEv
+// 0x0b6a1e0 _Z6lockAsI14ObjFishingBoat11SceneObjectENSt3__110shared_ptrIT_EERT0_
+// 0x0b6a310 _ZN10UpdateList3addI14ObjFishingBoatEEvRKNSt3__110shared_ptrIT_EE
+// 0x0b6a420 _ZNSt3__110__function6__funcIZN10UpdateList3addI14ObjFishingBoatEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED2Ev
+// 0x0b6a440 _ZNSt3__110__function6__funcIZN10UpdateList3addI14ObjFishingBoatEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED0Ev
+// 0x0b6a480 _ZNKSt3__110__function6__funcIZN10UpdateList3addI14ObjFishingBoatEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEv
+// 0x0b6a4e0 _ZNKSt3__110__function6__funcIZN10UpdateList3addI14ObjFishingBoatEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEPNS0_6__baseISI_EE
+// 0x0b6a520 _ZNSt3__110__function6__funcIZN10UpdateList3addI14ObjFishingBoatEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7destroyEv
+// 0x0b6a530 _ZNSt3__110__function6__funcIZN10UpdateList3addI14ObjFishingBoatEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE18destroy_deallocateEv
+// 0x0b6a560 _ZNSt3__110__function6__funcIZN10UpdateList3addI14ObjFishingBoatEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEEclEv
+// 0x0b6d460 _ZNSt3__120__shared_ptr_emplaceI14ObjFishingBoatNS_9allocatorIS1_EEED2Ev
+// 0x0b6d490 _ZNSt3__120__shared_ptr_emplaceI14ObjFishingBoatNS_9allocatorIS1_EEED0Ev
+// 0x0b6d4d0 _ZNSt3__120__shared_ptr_emplaceI14ObjFishingBoatNS_9allocatorIS1_EEE16__on_zero_sharedEv
+// 0x0b6d4e0 _ZNSt3__120__shared_ptr_emplaceI14ObjFishingBoatNS_9allocatorIS1_EEE21__on_zero_shared_weakEv
+#include "game/ActorFactory.h"
+
+struct Type_1cab3c8 : SceneObject {
+    Type_1cab3c8();
+    TYPE_INFO(Type_1cab3c8, SceneObject);
+};
+
+struct Type_1cab3e8 : Type_1cab3c8 {
+    Type_1cab3e8();
+    TYPE_INFO(Type_1cab3e8, Type_1cab3c8);
+};
+
+struct ObjFishingBoat final : Type_1cab3e8 {
+    ObjFishingBoat();
+    explicit ObjFishingBoat(const ActorInit& init);  // 0x0b69430
+    TYPE_INFO(ObjFishingBoat, Type_1cab3e8);
+    using Lists = InUpdateList;
+    void registerSelf() override;
+    void finish() override;
+    ~ObjFishingBoat() override;
+    void update();
+    int priority() const final { return mPriority; }
+    char _b0[0x3d0];
+};
+
+template std::shared_ptr<SceneObject> createActor<ActorKind::ObjFishingBoat, ObjFishingBoat>(const std::shared_ptr<Scene>&, const ActorParam*);
+
+ObjFishingBoat::ObjFishingBoat() {}
+DEFINE_REGISTER_SELF(ObjFishingBoat)

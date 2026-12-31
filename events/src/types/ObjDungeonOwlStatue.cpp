@@ -1,0 +1,47 @@
+// 0x0b20520 _Z11createActorIL9ActorKind249E19ObjDungeonOwlStatueENSt3__110shared_ptrI11SceneObjectEERKNS3_I5SceneEEPK10ActorParam
+// 0x0b20660 _ZN12ActorFactory6createI19ObjDungeonOwlStatueEENSt3__110shared_ptrIT_EERKPK10ActorParamRKNS3_I5SceneEERKN3ore10StringViewE
+// 0x0b20a90 _ZNSt3__110shared_ptrI19ObjDungeonOwlStatueED2Ev
+// 0x0b20af0 _Z9makeActorI19ObjDungeonOwlStatueENSt3__110shared_ptrIT_EERKPK10ActorParamRKN9ActorInit5PlaceE
+// 0x0b21200 _ZNK19ObjDungeonOwlStatue6isTypeEPK8TypeInfo
+// 0x0b21330 _ZNK19ObjDungeonOwlStatue8typeInfoEv
+// 0x0b21350 _ZN19ObjDungeonOwlStatue12registerSelfEv
+// 0x0b217a0 _Z6lockAsI19ObjDungeonOwlStatue11SceneObjectENSt3__110shared_ptrIT_EERT0_
+// 0x0b218d0 _ZN10UpdateList3addI19ObjDungeonOwlStatueEEvRKNSt3__110shared_ptrIT_EE
+// 0x0b21a10 _ZNSt3__110__function6__funcIZN10UpdateList3addI19ObjDungeonOwlStatueEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED2Ev
+// 0x0b21a30 _ZNSt3__110__function6__funcIZN10UpdateList3addI19ObjDungeonOwlStatueEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED0Ev
+// 0x0b21a70 _ZNKSt3__110__function6__funcIZN10UpdateList3addI19ObjDungeonOwlStatueEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEv
+// 0x0b21ad0 _ZNKSt3__110__function6__funcIZN10UpdateList3addI19ObjDungeonOwlStatueEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEPNS0_6__baseISI_EE
+// 0x0b21b10 _ZNSt3__110__function6__funcIZN10UpdateList3addI19ObjDungeonOwlStatueEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7destroyEv
+// 0x0b21b20 _ZNSt3__110__function6__funcIZN10UpdateList3addI19ObjDungeonOwlStatueEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE18destroy_deallocateEv
+// 0x0b21b50 _ZNSt3__110__function6__funcIZN10UpdateList3addI19ObjDungeonOwlStatueEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEEclEv
+// 0x0b21c90 _ZN19ObjDungeonOwlStatue14staticTypeInfoEv
+// 0x0b232c0 _ZNSt3__120__shared_ptr_emplaceI19ObjDungeonOwlStatueNS_9allocatorIS1_EEE16__on_zero_sharedEv
+// 0x0b232d0 _ZNSt3__120__shared_ptr_emplaceI19ObjDungeonOwlStatueNS_9allocatorIS1_EEE21__on_zero_shared_weakEv
+#include "game/ActorFactory.h"
+
+struct Type_1cab3c8 : SceneObject {
+    Type_1cab3c8();
+    TYPE_INFO(Type_1cab3c8, SceneObject);
+};
+
+struct Type_1cab3e8 : Type_1cab3c8 {
+    Type_1cab3e8();
+    TYPE_INFO(Type_1cab3e8, Type_1cab3c8);
+};
+
+struct ObjDungeonOwlStatue : Type_1cab3e8 {
+    ObjDungeonOwlStatue();
+    explicit ObjDungeonOwlStatue(const ActorInit& init);
+    TYPE_INFO(ObjDungeonOwlStatue, Type_1cab3e8);
+    using Lists = InUpdateList;
+    void registerSelf() override;
+    void finish() override;
+    ~ObjDungeonOwlStatue() override;
+    void update();
+    char _b0[0x230];
+};
+
+template std::shared_ptr<SceneObject> createActor<ActorKind::ObjDungeonOwlStatue, ObjDungeonOwlStatue>(const std::shared_ptr<Scene>&, const ActorParam*);
+
+ObjDungeonOwlStatue::ObjDungeonOwlStatue() {}
+DEFINE_REGISTER_SELF(ObjDungeonOwlStatue)

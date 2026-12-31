@@ -1,0 +1,47 @@
+// 0x0e136e0 _Z11createActorIL9ActorKind587E18TagFieldWaveEffectENSt3__110shared_ptrI11SceneObjectEERKNS3_I5SceneEEPK10ActorParam
+// 0x0e13810 _ZN12ActorFactory6createI18TagFieldWaveEffectEENSt3__110shared_ptrIT_EERKPK10ActorParamRKNS3_I5SceneEERKN3ore10StringViewE
+// 0x0e13cc0 _Z9makeActorI18TagFieldWaveEffectENSt3__110shared_ptrIT_EERKPK10ActorParamRKN9ActorInit5PlaceE
+// 0x0e13d60 _ZNSt3__110shared_ptrI18TagFieldWaveEffectE11make_sharedIJR9ActorInitEEES2_DpOT_
+// 0x0e14d00 _ZNK18TagFieldWaveEffect6isTypeEPK8TypeInfo
+// 0x0e14e90 _ZNK18TagFieldWaveEffect8typeInfoEv
+// 0x0e14ef0 _ZN18TagFieldWaveEffect12registerSelfEv
+// 0x0e15020 _Z6lockAsI18TagFieldWaveEffect11SceneObjectENSt3__110shared_ptrIT_EERT0_
+// 0x0e15180 _ZN10UpdateList3addI18TagFieldWaveEffectEEvRKNSt3__110shared_ptrIT_EE
+// 0x0e152e0 _ZNSt3__110__function6__funcIZN10UpdateList3addI18TagFieldWaveEffectEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED2Ev
+// 0x0e15350 _ZNSt3__110__function6__funcIZN10UpdateList3addI18TagFieldWaveEffectEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED0Ev
+// 0x0e153c0 _ZNKSt3__110__function6__funcIZN10UpdateList3addI18TagFieldWaveEffectEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEv
+// 0x0e15420 _ZNKSt3__110__function6__funcIZN10UpdateList3addI18TagFieldWaveEffectEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEPNS0_6__baseISI_EE
+// 0x0e15460 _ZNSt3__110__function6__funcIZN10UpdateList3addI18TagFieldWaveEffectEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7destroyEv
+// 0x0e154c0 _ZNSt3__110__function6__funcIZN10UpdateList3addI18TagFieldWaveEffectEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE18destroy_deallocateEv
+// 0x0e15520 _ZNSt3__110__function6__funcIZN10UpdateList3addI18TagFieldWaveEffectEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEEclEv
+// 0x0e15ce0 _ZNSt3__120__shared_ptr_emplaceI18TagFieldWaveEffectNS_9allocatorIS1_EEE16__on_zero_sharedEv
+// 0x0e15d40 _ZNSt3__120__shared_ptr_emplaceI18TagFieldWaveEffectNS_9allocatorIS1_EEE21__on_zero_shared_weakEv
+#include "game/ActorFactory.h"
+
+struct Type_1cab3c8 : SceneObject {
+    Type_1cab3c8();
+    TYPE_INFO(Type_1cab3c8, SceneObject);
+};
+
+struct Type_1cab3e8 : Type_1cab3c8 {
+    Type_1cab3e8();
+    TYPE_INFO(Type_1cab3e8, Type_1cab3c8);
+};
+
+struct TagFieldWaveEffect : Type_1cab3e8 {
+    TagFieldWaveEffect();
+    explicit TagFieldWaveEffect(const ActorInit& init);  // 0x0e13e90
+    TYPE_INFO(TagFieldWaveEffect, Type_1cab3e8);
+    using Lists = InUpdateList;
+    void registerSelf() override;
+    void finish() override;
+    ~TagFieldWaveEffect() override;
+    void update();
+    int priority() const final { return mPriority; }
+    char _b0[0x320];
+};
+
+template std::shared_ptr<SceneObject> createActor<ActorKind::TagFieldWaveEffect, TagFieldWaveEffect>(const std::shared_ptr<Scene>&, const ActorParam*);
+
+TagFieldWaveEffect::TagFieldWaveEffect() {}
+DEFINE_REGISTER_SELF(TagFieldWaveEffect)

@@ -1,0 +1,55 @@
+// 0x06caec0 _ZN20ObjStalfosBoneWeapon14staticTypeInfoEv
+// 0x06caf10 _ZNSt3__110shared_ptrI20ObjStalfosBoneWeaponED2Ev
+// 0x0c88180 _Z11createActorIL9ActorKind311E20ObjStalfosBoneWeaponENSt3__110shared_ptrI11SceneObjectEERKNS3_I5SceneEEPK10ActorParam
+// 0x0c882c0 _ZN12ActorFactory6createI20ObjStalfosBoneWeaponEENSt3__110shared_ptrIT_EERKPK10ActorParamRKNS3_I5SceneEERKN3ore10StringViewE
+// 0x0c886f0 _Z9makeActorI20ObjStalfosBoneWeaponENSt3__110shared_ptrIT_EERKPK10ActorParamRKN9ActorInit5PlaceE
+// 0x0c89360 _ZNK20ObjStalfosBoneWeapon6isTypeEPK8TypeInfo
+// 0x0c894e0 _ZNK20ObjStalfosBoneWeapon8typeInfoEv
+// 0x0c89500 _ZN20ObjStalfosBoneWeapon12registerSelfEv
+// 0x0c89660 _Z6lockAsI20ObjStalfosBoneWeapon11SceneObjectENSt3__110shared_ptrIT_EERT0_
+// 0x0c89790 _ZN10UpdateList3addI20ObjStalfosBoneWeaponEEvRKNSt3__110shared_ptrIT_EE
+// 0x0c898a0 _ZNSt3__110__function6__funcIZN10UpdateList3addI20ObjStalfosBoneWeaponEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED2Ev
+// 0x0c898c0 _ZNSt3__110__function6__funcIZN10UpdateList3addI20ObjStalfosBoneWeaponEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED0Ev
+// 0x0c89900 _ZNKSt3__110__function6__funcIZN10UpdateList3addI20ObjStalfosBoneWeaponEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEv
+// 0x0c89960 _ZNKSt3__110__function6__funcIZN10UpdateList3addI20ObjStalfosBoneWeaponEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEPNS0_6__baseISI_EE
+// 0x0c899a0 _ZNSt3__110__function6__funcIZN10UpdateList3addI20ObjStalfosBoneWeaponEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7destroyEv
+// 0x0c899b0 _ZNSt3__110__function6__funcIZN10UpdateList3addI20ObjStalfosBoneWeaponEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE18destroy_deallocateEv
+// 0x0c899e0 _ZNSt3__110__function6__funcIZN10UpdateList3addI20ObjStalfosBoneWeaponEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEEclEv
+// 0x0c8a240 _ZNSt3__120__shared_ptr_emplaceI20ObjStalfosBoneWeaponNS_9allocatorIS1_EEED2Ev
+// 0x0c8a270 _ZNSt3__120__shared_ptr_emplaceI20ObjStalfosBoneWeaponNS_9allocatorIS1_EEED0Ev
+// 0x0c8a2b0 _ZNSt3__120__shared_ptr_emplaceI20ObjStalfosBoneWeaponNS_9allocatorIS1_EEE16__on_zero_sharedEv
+// 0x0c8a2c0 _ZNSt3__120__shared_ptr_emplaceI20ObjStalfosBoneWeaponNS_9allocatorIS1_EEE21__on_zero_shared_weakEv
+#include "game/ActorFactory.h"
+
+struct Type_1cab3c8 : SceneObject {
+    Type_1cab3c8();
+    TYPE_INFO(Type_1cab3c8, SceneObject);
+};
+
+struct Type_1cab3e8 : Type_1cab3c8 {
+    Type_1cab3e8();
+    TYPE_INFO(Type_1cab3e8, Type_1cab3c8);
+};
+
+struct Type_1cadfb8 : Type_1cab3e8 {
+    Type_1cadfb8();
+    TYPE_INFO(Type_1cadfb8, Type_1cab3e8);
+};
+
+struct ObjStalfosBoneWeapon final : Type_1cadfb8 {
+    ObjStalfosBoneWeapon();
+    explicit ObjStalfosBoneWeapon(const ActorInit& init);
+    TYPE_INFO(ObjStalfosBoneWeapon, Type_1cadfb8);
+    using Lists = InUpdateList;
+    void registerSelf() override;
+    void finish() override;
+    ~ObjStalfosBoneWeapon() override;
+    void update();
+    int priority() const final { return mPriority; }
+    char _b0[0x2b0];
+};
+
+template std::shared_ptr<SceneObject> createActor<ActorKind::ObjStalfosBoneWeapon, ObjStalfosBoneWeapon>(const std::shared_ptr<Scene>&, const ActorParam*);
+
+ObjStalfosBoneWeapon::ObjStalfosBoneWeapon() {}
+DEFINE_REGISTER_SELF(ObjStalfosBoneWeapon)

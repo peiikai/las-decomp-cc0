@@ -1,0 +1,55 @@
+// 0x0b82020 _ZN20ObjFlameFountainFire14staticTypeInfoEv
+// 0x0b82070 _ZNSt3__110shared_ptrI20ObjFlameFountainFireED2Ev
+// 0x0b82160 _Z11createActorIL9ActorKind496E20ObjFlameFountainFireENSt3__110shared_ptrI11SceneObjectEERKNS3_I5SceneEEPK10ActorParam
+// 0x0b822a0 _ZN12ActorFactory6createI20ObjFlameFountainFireEENSt3__110shared_ptrIT_EERKPK10ActorParamRKNS3_I5SceneEERKN3ore10StringViewE
+// 0x0b826d0 _Z9makeActorI20ObjFlameFountainFireENSt3__110shared_ptrIT_EERKPK10ActorParamRKN9ActorInit5PlaceE
+// 0x0b82ee0 _ZNK20ObjFlameFountainFire6isTypeEPK8TypeInfo
+// 0x0b83060 _ZNK20ObjFlameFountainFire8typeInfoEv
+// 0x0b83080 _ZN20ObjFlameFountainFire12registerSelfEv
+// 0x0b83330 _Z6lockAsI20ObjFlameFountainFire11SceneObjectENSt3__110shared_ptrIT_EERT0_
+// 0x0b83460 _ZN10UpdateList3addI20ObjFlameFountainFireEEvRKNSt3__110shared_ptrIT_EE
+// 0x0b83570 _ZNSt3__110__function6__funcIZN10UpdateList3addI20ObjFlameFountainFireEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED2Ev
+// 0x0b83590 _ZNSt3__110__function6__funcIZN10UpdateList3addI20ObjFlameFountainFireEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED0Ev
+// 0x0b835d0 _ZNKSt3__110__function6__funcIZN10UpdateList3addI20ObjFlameFountainFireEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEv
+// 0x0b83630 _ZNKSt3__110__function6__funcIZN10UpdateList3addI20ObjFlameFountainFireEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEPNS0_6__baseISI_EE
+// 0x0b83670 _ZNSt3__110__function6__funcIZN10UpdateList3addI20ObjFlameFountainFireEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7destroyEv
+// 0x0b83680 _ZNSt3__110__function6__funcIZN10UpdateList3addI20ObjFlameFountainFireEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE18destroy_deallocateEv
+// 0x0b836b0 _ZNSt3__110__function6__funcIZN10UpdateList3addI20ObjFlameFountainFireEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEEclEv
+// 0x0b83bc0 _ZNSt3__120__shared_ptr_emplaceI20ObjFlameFountainFireNS_9allocatorIS1_EEED2Ev
+// 0x0b83bf0 _ZNSt3__120__shared_ptr_emplaceI20ObjFlameFountainFireNS_9allocatorIS1_EEED0Ev
+// 0x0b83c30 _ZNSt3__120__shared_ptr_emplaceI20ObjFlameFountainFireNS_9allocatorIS1_EEE16__on_zero_sharedEv
+// 0x0b83c40 _ZNSt3__120__shared_ptr_emplaceI20ObjFlameFountainFireNS_9allocatorIS1_EEE21__on_zero_shared_weakEv
+#include "game/ActorFactory.h"
+
+struct Type_1cab3c8 : SceneObject {
+    Type_1cab3c8();
+    TYPE_INFO(Type_1cab3c8, SceneObject);
+};
+
+struct Type_1cab3e8 : Type_1cab3c8 {
+    Type_1cab3e8();
+    TYPE_INFO(Type_1cab3e8, Type_1cab3c8);
+};
+
+struct Type_1cadfb8 : Type_1cab3e8 {
+    Type_1cadfb8();
+    TYPE_INFO(Type_1cadfb8, Type_1cab3e8);
+};
+
+struct ObjFlameFountainFire final : Type_1cadfb8 {
+    ObjFlameFountainFire();
+    explicit ObjFlameFountainFire(const ActorInit& init);
+    TYPE_INFO(ObjFlameFountainFire, Type_1cadfb8);
+    using Lists = InUpdateList;
+    void registerSelf() override;
+    void finish() override;
+    ~ObjFlameFountainFire() override;
+    void update();
+    int priority() const final { return mPriority; }
+    char _b0[0x280];
+};
+
+template std::shared_ptr<SceneObject> createActor<ActorKind::ObjFlameFountainFire, ObjFlameFountainFire>(const std::shared_ptr<Scene>&, const ActorParam*);
+
+ObjFlameFountainFire::ObjFlameFountainFire() {}
+DEFINE_REGISTER_SELF(ObjFlameFountainFire)

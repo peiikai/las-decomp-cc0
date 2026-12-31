@@ -1,0 +1,38 @@
+// build: lto
+// The lists of calls of the player's manager (numbers as keys) and of the object that keeps all actors running (the actors as keys).
+#include "engine/CallList.h"
+#define USED __attribute__((used))
+
+namespace engine {
+struct Actor;
+template class CallList<int>;
+template class CallList<Actor*>;
+USED void runCalls(CallList<int>& list) { list.run(); }
+USED void runCalls(CallList<Actor*>& list) { list.run(); }
+template <class K> __attribute__((always_inline)) inline void useAll(CallList<K>& list, const K& key, const typename CallList<K>::Call& call, const typename CallList<K>::Call& other) {
+    list.add(key, call);
+    list.add(key, other);
+    list.remove(key);
+}
+USED void use(CallList<int>& list, const int& key, const CallList<int>::Call& call, const CallList<int>::Call& other) { useAll(list, key, call, other); }
+USED void use(CallList<Actor*>& list, Actor* const& key, const CallList<Actor*>::Call& call, const CallList<Actor*>::Call& other) { useAll(list, key, call, other); }
+}
+
+// OPEN 0x00133c0 _ZN6engine8CallListIiJEE9removeNowEib
+// OPEN 0x0013050 _ZNSt3__110__function6__funcIZN6engine8CallListIiJEE3runEvEUlvE_NS_9allocatorIS5_EEFvvEEclEv
+// family 0x000e7d0 _ZNSt3__15dequeIN6engine8CallListIiJEE6ChangeENS_9allocatorIS4_EEE9push_backEOS4_
+// family 0x0011cc0 _ZN6engine8runCallsERNS_8CallListIiJEEE
+// family 0x0facb80 _ZN6engine8runCallsERNS_8CallListIPNS_5ActorEJEEE
+// family 0x0011f70 _ZN6engine8CallListIiJEE4waitERNSt3__113unordered_mapIiNS1_5EntryENS2_4hashIiEENS2_8equal_toIiEENS2_9allocatorINS2_4pairIKiS4_EEEEEE
+// family 0x0012110 _ZN6engine10ThreadPool7enqueueIZNS_8CallListIiJEE4waitERNSt3__113unordered_mapIiNS3_5EntryENS4_4hashIiEENS4_8equal_toIiEENS4_9allocatorINS4_4pairIKiS6_EEEEEEEUlvE_EENS4_6futureIvEEOT_
+// family 0x00124f0 _ZNSt3__110shared_ptrINS_13packaged_taskIFvvEEEE11make_sharedIJNS_6__bindIZN6engine8CallListIiJEE4waitERNS_13unordered_mapIiNS9_5EntryENS_4hashIiEENS_8equal_toIiEENS_9allocatorINS_4pairIKiSB_EEEEEEEUlvE_JEEEEEES4_DpOT_
+// family 0x00129c0 _ZN6engine9WorkQueue4postIZZNS_8CallListIiJEE4waitERNSt3__113unordered_mapIiNS3_5EntryENS4_4hashIiEENS4_8equal_toIiEENS4_9allocatorINS4_4pairIKiS6_EEEEEEENKUlvE_clEvEUlvE_EEvOT_
+// family 0x0012b80 _ZNSt3__110shared_ptrINS_13packaged_taskIFvvEEEE11make_sharedIJNS_6__bindIZZN6engine8CallListIiJEE4waitERNS_13unordered_mapIiNS9_5EntryENS_4hashIiEENS_8equal_toIiEENS_9allocatorINS_4pairIKiSB_EEEEEEENKUlvE_clEvEUlvE_JEEEEEES4_DpOT_
+// family 0x0013300 _ZNSt3__15dequeIN6engine8CallListIiJEE6ChangeENS_9allocatorIS4_EEE9pop_frontEv
+// family 0x0013680 _ZN6engine8CallListIiJEE4findERKi
+// family 0x0013820 _ZNSt3__16__treeINS_12__value_typeIiNS_13unordered_mapIiN6engine8CallListIiJEE5EntryENS_4hashIiEENS_8equal_toIiEENS_9allocatorINS_4pairIKiS6_EEEEEEEENS_19__map_value_compareIiSH_NS_4lessIiEELb1EEENSB_ISH_EEE5eraseENS_21__tree_const_iteratorISH_PNS_11__tree_nodeISH_PvEElEE
+// family 0x0face00 _ZN6engine8CallListIPNS_5ActorEJEE4waitERNSt3__113unordered_mapIS2_NS3_5EntryENS4_4hashIS2_EENS4_8equal_toIS2_EENS4_9allocatorINS4_4pairIKS2_S6_EEEEEE
+// family 0x0facfa0 _ZN6engine10ThreadPool7enqueueIZNS_8CallListIPNS_5ActorEJEE4waitERNSt3__113unordered_mapIS4_NS5_5EntryENS6_4hashIS4_EENS6_8equal_toIS4_EENS6_9allocatorINS6_4pairIKS4_S8_EEEEEEEUlvE_EENS6_6futureIvEEOT_
+// family 0x0fad1c0 _ZNSt3__110shared_ptrINS_13packaged_taskIFvvEEEE11make_sharedIJNS_6__bindIZN6engine8CallListIPNS7_5ActorEJEE4waitERNS_13unordered_mapISA_NSB_5EntryENS_4hashISA_EENS_8equal_toISA_EENS_9allocatorINS_4pairIKSA_SD_EEEEEEEUlvE_JEEEEEES4_DpOT_
+// family 0x0fad680 _ZN6engine9WorkQueue4postIZZNS_8CallListIPNS_5ActorEJEE4waitERNSt3__113unordered_mapIS4_NS5_5EntryENS6_4hashIS4_EENS6_8equal_toIS4_EENS6_9allocatorINS6_4pairIKS4_S8_EEEEEEENKUlvE_clEvEUlvE_EEvOT_
+// family 0x0fad840 _ZNSt3__110shared_ptrINS_13packaged_taskIFvvEEEE11make_sharedIJNS_6__bindIZZN6engine8CallListIPNS7_5ActorEJEE4waitERNS_13unordered_mapISA_NSB_5EntryENS_4hashISA_EENS_8equal_toISA_EENS_9allocatorINS_4pairIKSA_SD_EEEEEEENKUlvE_clEvEUlvE_JEEEEEES4_DpOT_

@@ -1,0 +1,50 @@
+// 0x0bfaae0 _Z11createActorIL9ActorKind258E12ObjLockBlockENSt3__110shared_ptrI11SceneObjectEERKNS3_I5SceneEEPK10ActorParam
+// 0x0bfac20 _ZN12ActorFactory6createI12ObjLockBlockEENSt3__110shared_ptrIT_EERKPK10ActorParamRKNS3_I5SceneEERKN3ore10StringViewE
+// 0x0bfb050 _ZNSt3__110shared_ptrI12ObjLockBlockED2Ev
+// 0x0bfb0b0 _Z9makeActorI12ObjLockBlockENSt3__110shared_ptrIT_EERKPK10ActorParamRKN9ActorInit5PlaceE
+// 0x0bfb150 _ZNSt3__110shared_ptrI12ObjLockBlockE11make_sharedIJR9ActorInitEEES2_DpOT_
+// 0x0bfba70 _ZNK12ObjLockBlock6isTypeEPK8TypeInfo
+// 0x0bfbba0 _ZNK12ObjLockBlock8typeInfoEv
+// 0x0bfbbc0 _ZN12ObjLockBlock12registerSelfEv
+// 0x0bfc230 _Z6lockAsI12ObjLockBlock11SceneObjectENSt3__110shared_ptrIT_EERT0_
+// 0x0bfc360 _ZN10UpdateList3addI12ObjLockBlockEEvRKNSt3__110shared_ptrIT_EE
+// 0x0bfc4a0 _ZNSt3__110__function6__funcIZN10UpdateList3addI12ObjLockBlockEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED2Ev
+// 0x0bfc4c0 _ZNSt3__110__function6__funcIZN10UpdateList3addI12ObjLockBlockEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED0Ev
+// 0x0bfc500 _ZNKSt3__110__function6__funcIZN10UpdateList3addI12ObjLockBlockEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEv
+// 0x0bfc560 _ZNKSt3__110__function6__funcIZN10UpdateList3addI12ObjLockBlockEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEPNS0_6__baseISI_EE
+// 0x0bfc5a0 _ZNSt3__110__function6__funcIZN10UpdateList3addI12ObjLockBlockEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7destroyEv
+// 0x0bfc5b0 _ZNSt3__110__function6__funcIZN10UpdateList3addI12ObjLockBlockEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE18destroy_deallocateEv
+// 0x0bfc5e0 _ZNSt3__110__function6__funcIZN10UpdateList3addI12ObjLockBlockEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEEclEv
+// 0x0bfc740 _ZN12ObjLockBlock14staticTypeInfoEv
+// 0x0bfe720 _ZNSt3__120__shared_ptr_emplaceI12ObjLockBlockNS_9allocatorIS1_EEED2Ev
+// 0x0bfe750 _ZNSt3__120__shared_ptr_emplaceI12ObjLockBlockNS_9allocatorIS1_EEED0Ev
+// 0x0bfe790 _ZNSt3__120__shared_ptr_emplaceI12ObjLockBlockNS_9allocatorIS1_EEE16__on_zero_sharedEv
+// 0x0bfe7a0 _ZNSt3__120__shared_ptr_emplaceI12ObjLockBlockNS_9allocatorIS1_EEE21__on_zero_shared_weakEv
+#include "game/ActorFactory.h"
+
+struct Type_1cab3c8 : SceneObject {
+    Type_1cab3c8();
+    TYPE_INFO(Type_1cab3c8, SceneObject);
+};
+
+struct Type_1cab3e8 : Type_1cab3c8 {
+    Type_1cab3e8();
+    TYPE_INFO(Type_1cab3e8, Type_1cab3c8);
+};
+
+struct ObjLockBlock : Type_1cab3e8 {
+    ObjLockBlock();
+    explicit ObjLockBlock(const ActorInit& init);  // 0x0bfb280
+    TYPE_INFO(ObjLockBlock, Type_1cab3e8);
+    using Lists = InUpdateList;
+    void registerSelf() override;
+    void finish() override;
+    ~ObjLockBlock() override;
+    void update();
+    char _b0[0x300];
+};
+
+template std::shared_ptr<SceneObject> createActor<ActorKind::ObjLockBlock, ObjLockBlock>(const std::shared_ptr<Scene>&, const ActorParam*);
+
+ObjLockBlock::ObjLockBlock() {}
+DEFINE_REGISTER_SELF(ObjLockBlock)

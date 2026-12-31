@@ -1,0 +1,55 @@
+// 0x021cf70 _ZN24ObjBossBlobElectricShock14staticTypeInfoEv
+// 0x021cfc0 _ZNSt3__110shared_ptrI24ObjBossBlobElectricShockED2Ev
+// 0x0aa0420 _Z11createActorIL9ActorKind572E24ObjBossBlobElectricShockENSt3__110shared_ptrI11SceneObjectEERKNS3_I5SceneEEPK10ActorParam
+// 0x0aa0560 _ZN12ActorFactory6createI24ObjBossBlobElectricShockEENSt3__110shared_ptrIT_EERKPK10ActorParamRKNS3_I5SceneEERKN3ore10StringViewE
+// 0x0aa0990 _Z9makeActorI24ObjBossBlobElectricShockENSt3__110shared_ptrIT_EERKPK10ActorParamRKN9ActorInit5PlaceE
+// 0x0aa16b0 _ZNK24ObjBossBlobElectricShock6isTypeEPK8TypeInfo
+// 0x0aa1830 _ZNK24ObjBossBlobElectricShock8typeInfoEv
+// 0x0aa1850 _ZN24ObjBossBlobElectricShock12registerSelfEv
+// 0x0aa1a50 _Z6lockAsI24ObjBossBlobElectricShock11SceneObjectENSt3__110shared_ptrIT_EERT0_
+// 0x0aa1b80 _ZN10UpdateList3addI24ObjBossBlobElectricShockEEvRKNSt3__110shared_ptrIT_EE
+// 0x0aa1c90 _ZNSt3__110__function6__funcIZN10UpdateList3addI24ObjBossBlobElectricShockEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED2Ev
+// 0x0aa1cb0 _ZNSt3__110__function6__funcIZN10UpdateList3addI24ObjBossBlobElectricShockEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED0Ev
+// 0x0aa1cf0 _ZNKSt3__110__function6__funcIZN10UpdateList3addI24ObjBossBlobElectricShockEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEv
+// 0x0aa1d50 _ZNKSt3__110__function6__funcIZN10UpdateList3addI24ObjBossBlobElectricShockEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEPNS0_6__baseISI_EE
+// 0x0aa1d90 _ZNSt3__110__function6__funcIZN10UpdateList3addI24ObjBossBlobElectricShockEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7destroyEv
+// 0x0aa1da0 _ZNSt3__110__function6__funcIZN10UpdateList3addI24ObjBossBlobElectricShockEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE18destroy_deallocateEv
+// 0x0aa1dd0 _ZNSt3__110__function6__funcIZN10UpdateList3addI24ObjBossBlobElectricShockEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEEclEv
+// 0x0aa20b0 _ZNSt3__120__shared_ptr_emplaceI24ObjBossBlobElectricShockNS_9allocatorIS1_EEED2Ev
+// 0x0aa20e0 _ZNSt3__120__shared_ptr_emplaceI24ObjBossBlobElectricShockNS_9allocatorIS1_EEED0Ev
+// 0x0aa2120 _ZNSt3__120__shared_ptr_emplaceI24ObjBossBlobElectricShockNS_9allocatorIS1_EEE16__on_zero_sharedEv
+// 0x0aa2130 _ZNSt3__120__shared_ptr_emplaceI24ObjBossBlobElectricShockNS_9allocatorIS1_EEE21__on_zero_shared_weakEv
+#include "game/ActorFactory.h"
+
+struct Type_1cab3c8 : SceneObject {
+    Type_1cab3c8();
+    TYPE_INFO(Type_1cab3c8, SceneObject);
+};
+
+struct Type_1cab3e8 : Type_1cab3c8 {
+    Type_1cab3e8();
+    TYPE_INFO(Type_1cab3e8, Type_1cab3c8);
+};
+
+struct Type_1cadfb8 : Type_1cab3e8 {
+    Type_1cadfb8();
+    TYPE_INFO(Type_1cadfb8, Type_1cab3e8);
+};
+
+struct ObjBossBlobElectricShock final : Type_1cadfb8 {
+    ObjBossBlobElectricShock();
+    explicit ObjBossBlobElectricShock(const ActorInit& init);
+    TYPE_INFO(ObjBossBlobElectricShock, Type_1cadfb8);
+    using Lists = InUpdateList;
+    void registerSelf() override;
+    void finish() override;
+    ~ObjBossBlobElectricShock() override;
+    void update();
+    int priority() const final { return mPriority; }
+    char _b0[0x280];
+};
+
+template std::shared_ptr<SceneObject> createActor<ActorKind::ObjBossBlobElectricShock, ObjBossBlobElectricShock>(const std::shared_ptr<Scene>&, const ActorParam*);
+
+ObjBossBlobElectricShock::ObjBossBlobElectricShock() {}
+DEFINE_REGISTER_SELF(ObjBossBlobElectricShock)

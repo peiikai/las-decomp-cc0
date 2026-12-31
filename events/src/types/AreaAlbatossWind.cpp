@@ -1,0 +1,50 @@
+// 0x0030a80 _Z11createActorIL9ActorKind494E16AreaAlbatossWindENSt3__110shared_ptrI11SceneObjectEERKNS3_I5SceneEEPK10ActorParam
+// 0x0030bd0 _ZN12ActorFactory6createI16AreaAlbatossWindEENSt3__110shared_ptrIT_EERKPK10ActorParamRKNS3_I5SceneEERKN3ore10StringViewE
+// 0x0031000 _ZNSt3__110shared_ptrI16AreaAlbatossWindED2Ev
+// 0x0031060 _Z9makeActorI16AreaAlbatossWindENSt3__110shared_ptrIT_EERKPK10ActorParamRKN9ActorInit5PlaceE
+// 0x00318c0 _ZNSt3__110shared_ptrI16AreaAlbatossWindE11make_sharedIJR9ActorInitEEES2_DpOT_
+// 0x0031cd0 _ZNK16AreaAlbatossWind6isTypeEPK8TypeInfo
+// 0x0031e00 _ZNK16AreaAlbatossWind8typeInfoEv
+// 0x0031e20 _ZN16AreaAlbatossWind12registerSelfEv
+// 0x0031f70 _Z6lockAsI16AreaAlbatossWind11SceneObjectENSt3__110shared_ptrIT_EERT0_
+// 0x00320a0 _ZN10UpdateList3addI16AreaAlbatossWindEEvRKNSt3__110shared_ptrIT_EE
+// 0x0033c80 _ZNSt3__110__function6__funcIZN10UpdateList3addI16AreaAlbatossWindEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED2Ev
+// 0x0033ca0 _ZNSt3__110__function6__funcIZN10UpdateList3addI16AreaAlbatossWindEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED0Ev
+// 0x0033ce0 _ZNKSt3__110__function6__funcIZN10UpdateList3addI16AreaAlbatossWindEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEv
+// 0x0033d40 _ZNKSt3__110__function6__funcIZN10UpdateList3addI16AreaAlbatossWindEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEPNS0_6__baseISI_EE
+// 0x0033d80 _ZNSt3__110__function6__funcIZN10UpdateList3addI16AreaAlbatossWindEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7destroyEv
+// 0x0033d90 _ZNSt3__110__function6__funcIZN10UpdateList3addI16AreaAlbatossWindEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE18destroy_deallocateEv
+// 0x0033dc0 _ZNSt3__110__function6__funcIZN10UpdateList3addI16AreaAlbatossWindEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEEclEv
+// 0x0033ff0 _ZN16AreaAlbatossWind14staticTypeInfoEv
+// 0x0034120 _ZNSt3__120__shared_ptr_emplaceI16AreaAlbatossWindNS_9allocatorIS1_EEED2Ev
+// 0x0034150 _ZNSt3__120__shared_ptr_emplaceI16AreaAlbatossWindNS_9allocatorIS1_EEED0Ev
+// 0x0034190 _ZNSt3__120__shared_ptr_emplaceI16AreaAlbatossWindNS_9allocatorIS1_EEE16__on_zero_sharedEv
+// 0x00341a0 _ZNSt3__120__shared_ptr_emplaceI16AreaAlbatossWindNS_9allocatorIS1_EEE21__on_zero_shared_weakEv
+#include "game/ActorFactory.h"
+
+struct Type_1cab3c8 : SceneObject {
+    Type_1cab3c8();
+    TYPE_INFO(Type_1cab3c8, SceneObject);
+};
+
+struct Type_1cab3e8 : Type_1cab3c8 {
+    Type_1cab3e8();
+    TYPE_INFO(Type_1cab3e8, Type_1cab3c8);
+};
+
+struct AreaAlbatossWind : Type_1cab3e8 {
+    AreaAlbatossWind();
+    explicit AreaAlbatossWind(const ActorInit& init);  // 0x0031af0
+    TYPE_INFO(AreaAlbatossWind, Type_1cab3e8);
+    using Lists = InUpdateList;
+    void registerSelf() override;
+    void finish() override;
+    ~AreaAlbatossWind() override;
+    void update();
+    char _b0[0x240];
+};
+
+template std::shared_ptr<SceneObject> createActor<ActorKind::AreaAlbatossWind, AreaAlbatossWind>(const std::shared_ptr<Scene>&, const ActorParam*);
+
+AreaAlbatossWind::AreaAlbatossWind() {}
+DEFINE_REGISTER_SELF(AreaAlbatossWind)

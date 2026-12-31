@@ -1,0 +1,72 @@
+// 0x0afe2d0 _Z11createActorIL9ActorKind261E22ObjDungeonCollapseTileENSt3__110shared_ptrI11SceneObjectEERKNS3_I5SceneEEPK10ActorParam
+// 0x0afe410 _ZN12ActorFactory6createI22ObjDungeonCollapseTileEENSt3__110shared_ptrIT_EERKPK10ActorParamRKNS3_I5SceneEERKN3ore10StringViewE
+// 0x0afe840 _ZNSt3__110shared_ptrI22ObjDungeonCollapseTileED2Ev
+// 0x0afe8a0 _Z9makeActorI22ObjDungeonCollapseTileENSt3__110shared_ptrIT_EERKPK10ActorParamRKN9ActorInit5PlaceE
+// 0x0afe940 _ZNSt3__110shared_ptrI22ObjDungeonCollapseTileE11make_sharedIJR9ActorInitEEES2_DpOT_
+// 0x0b002b0 _ZNK22ObjDungeonCollapseTile6isTypeEPK8TypeInfo
+// 0x0b003e0 _ZNK22ObjDungeonCollapseTile8typeInfoEv
+// 0x0b00400 _ZN22ObjDungeonCollapseTile12registerSelfEv
+// 0x0b00770 _Z6lockAsI22ObjDungeonCollapseTile11SceneObjectENSt3__110shared_ptrIT_EERT0_
+// 0x0b008a0 _ZN10UpdateList3addI22ObjDungeonCollapseTileEEvRKNSt3__110shared_ptrIT_EE
+// 0x0b009e0 _ZNSt3__110__function6__funcIZN10UpdateList3addI22ObjDungeonCollapseTileEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED2Ev
+// 0x0b00a00 _ZNSt3__110__function6__funcIZN10UpdateList3addI22ObjDungeonCollapseTileEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED0Ev
+// 0x0b00a40 _ZNKSt3__110__function6__funcIZN10UpdateList3addI22ObjDungeonCollapseTileEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEv
+// 0x0b00aa0 _ZNKSt3__110__function6__funcIZN10UpdateList3addI22ObjDungeonCollapseTileEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEPNS0_6__baseISI_EE
+// 0x0b00ae0 _ZNSt3__110__function6__funcIZN10UpdateList3addI22ObjDungeonCollapseTileEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7destroyEv
+// 0x0b00af0 _ZNSt3__110__function6__funcIZN10UpdateList3addI22ObjDungeonCollapseTileEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE18destroy_deallocateEv
+// 0x0b00b20 _ZNSt3__110__function6__funcIZN10UpdateList3addI22ObjDungeonCollapseTileEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEEclEv
+// 0x0b00c40 _ZN22ObjDungeonCollapseTile14staticTypeInfoEv
+// 0x0b01f70 _ZNSt3__120__shared_ptr_emplaceI22ObjDungeonCollapseTileNS_9allocatorIS1_EEED2Ev
+// 0x0b01fa0 _ZNSt3__120__shared_ptr_emplaceI22ObjDungeonCollapseTileNS_9allocatorIS1_EEED0Ev
+// 0x0b01fe0 _ZNSt3__120__shared_ptr_emplaceI22ObjDungeonCollapseTileNS_9allocatorIS1_EEE16__on_zero_sharedEv
+// 0x0b01ff0 _ZNSt3__120__shared_ptr_emplaceI22ObjDungeonCollapseTileNS_9allocatorIS1_EEE21__on_zero_shared_weakEv
+// 0x0b02000 _Z11createActorIL9ActorKind408E22ObjDungeonCollapseTileENSt3__110shared_ptrI11SceneObjectEERKNS3_I5SceneEEPK10ActorParam
+// 0x0b02140 _Z11createActorIL9ActorKind409E22ObjDungeonCollapseTileENSt3__110shared_ptrI11SceneObjectEERKNS3_I5SceneEEPK10ActorParam
+// 0x0b02280 _Z11createActorIL9ActorKind410E22ObjDungeonCollapseTileENSt3__110shared_ptrI11SceneObjectEERKNS3_I5SceneEEPK10ActorParam
+// 0x0b023c0 _Z11createActorIL9ActorKind412E22ObjDungeonCollapseTileENSt3__110shared_ptrI11SceneObjectEERKNS3_I5SceneEEPK10ActorParam
+// 0x0b02500 _Z11createActorIL9ActorKind413E22ObjDungeonCollapseTileENSt3__110shared_ptrI11SceneObjectEERKNS3_I5SceneEEPK10ActorParam
+// 0x0b02640 _Z11createActorIL9ActorKind414E22ObjDungeonCollapseTileENSt3__110shared_ptrI11SceneObjectEERKNS3_I5SceneEEPK10ActorParam
+// 0x0b02780 _Z11createActorIL9ActorKind416E22ObjDungeonCollapseTileENSt3__110shared_ptrI11SceneObjectEERKNS3_I5SceneEEPK10ActorParam
+// 0x0b028c0 _Z11createActorIL9ActorKind421E22ObjDungeonCollapseTileENSt3__110shared_ptrI11SceneObjectEERKNS3_I5SceneEEPK10ActorParam
+// 0x0b02a00 _Z11createActorIL9ActorKind322E22ObjDungeonCollapseTileENSt3__110shared_ptrI11SceneObjectEERKNS3_I5SceneEEPK10ActorParam
+#include "game/ActorFactory.h"
+#include "game/StateMachine.h"
+
+struct Type_1cab3c8 : SceneObject {
+    Type_1cab3c8();
+    TYPE_INFO(Type_1cab3c8, SceneObject);
+};
+
+struct Type_1cab3e8 : Type_1cab3c8 {
+    Type_1cab3e8();
+    TYPE_INFO(Type_1cab3e8, Type_1cab3c8);
+};
+
+class Owner_0b00b70;
+struct ObjDungeonCollapseTile : Type_1cab3e8 {
+    ObjDungeonCollapseTile();
+    explicit ObjDungeonCollapseTile(const ActorInit& init);  // 0x0afea70
+    TYPE_INFO(ObjDungeonCollapseTile, Type_1cab3e8);
+    using Lists = InUpdateList;
+    void registerSelf() override;
+    void finish() override;
+    ~ObjDungeonCollapseTile() override;
+    char _b0[0x280];
+    StateMachine<Owner_0b00b70, 5> mStates;  // 0x330
+    void update() { mStates.update(); }
+    char _end[0x180 - sizeof(mStates)];
+};
+
+template std::shared_ptr<SceneObject> createActor<ActorKind::ObjDungeonCollapseTile, ObjDungeonCollapseTile>(const std::shared_ptr<Scene>&, const ActorParam*);
+template std::shared_ptr<SceneObject> createActor<ActorKind::ObjHouseCollapseTile, ObjDungeonCollapseTile>(const std::shared_ptr<Scene>&, const ActorParam*);
+template std::shared_ptr<SceneObject> createActor<ActorKind::ObjDungeonCollapseTileLv01, ObjDungeonCollapseTile>(const std::shared_ptr<Scene>&, const ActorParam*);
+template std::shared_ptr<SceneObject> createActor<ActorKind::ObjDungeonCollapseTileLv02, ObjDungeonCollapseTile>(const std::shared_ptr<Scene>&, const ActorParam*);
+template std::shared_ptr<SceneObject> createActor<ActorKind::ObjDungeonCollapseTileLv05, ObjDungeonCollapseTile>(const std::shared_ptr<Scene>&, const ActorParam*);
+template std::shared_ptr<SceneObject> createActor<ActorKind::ObjDungeonCollapseTileLv08, ObjDungeonCollapseTile>(const std::shared_ptr<Scene>&, const ActorParam*);
+template std::shared_ptr<SceneObject> createActor<ActorKind::ObjDungeonCollapseTileCave, ObjDungeonCollapseTile>(const std::shared_ptr<Scene>&, const ActorParam*);
+template std::shared_ptr<SceneObject> createActor<ActorKind::ObjDungeonCollapseTileDream, ObjDungeonCollapseTile>(const std::shared_ptr<Scene>&, const ActorParam*);
+template std::shared_ptr<SceneObject> createActor<ActorKind::ObjDungeonCollapseTileMoriblin, ObjDungeonCollapseTile>(const std::shared_ptr<Scene>&, const ActorParam*);
+template std::shared_ptr<SceneObject> createActor<ActorKind::ObjDungeonCollapseTileKanalet, ObjDungeonCollapseTile>(const std::shared_ptr<Scene>&, const ActorParam*);
+
+ObjDungeonCollapseTile::ObjDungeonCollapseTile() {}
+DEFINE_REGISTER_SELF(ObjDungeonCollapseTile)

@@ -1,0 +1,48 @@
+// 0x0a472f0 _Z11createActorIL9ActorKind338E17NpcToolShopkeeperENSt3__110shared_ptrI11SceneObjectEERKNS3_I5SceneEEPK10ActorParam
+// 0x0a47430 _ZN12ActorFactory6createI17NpcToolShopkeeperEENSt3__110shared_ptrIT_EERKPK10ActorParamRKNS3_I5SceneEERKN3ore10StringViewE
+// 0x0a47860 _ZNSt3__110shared_ptrI17NpcToolShopkeeperED2Ev
+// 0x0a478c0 _Z9makeActorI17NpcToolShopkeeperENSt3__110shared_ptrIT_EERKPK10ActorParamRKN9ActorInit5PlaceE
+// 0x0a47960 _ZNSt3__110shared_ptrI17NpcToolShopkeeperE11make_sharedIJR9ActorInitEEES2_DpOT_
+// 0x0a48170 _ZNK17NpcToolShopkeeper6isTypeEPK8TypeInfo
+// 0x0a482a0 _ZNK17NpcToolShopkeeper8typeInfoEv
+// 0x0a482c0 _ZN17NpcToolShopkeeper12registerSelfEv
+// 0x0a486d0 _Z6lockAsI17NpcToolShopkeeper11SceneObjectENSt3__110shared_ptrIT_EERT0_
+// 0x0a48800 _ZN10UpdateList3addI17NpcToolShopkeeperEEvRKNSt3__110shared_ptrIT_EE
+// 0x0a48940 _ZNSt3__110__function6__funcIZN10UpdateList3addI17NpcToolShopkeeperEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED2Ev
+// 0x0a48960 _ZNSt3__110__function6__funcIZN10UpdateList3addI17NpcToolShopkeeperEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEED0Ev
+// 0x0a489a0 _ZNKSt3__110__function6__funcIZN10UpdateList3addI17NpcToolShopkeeperEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEv
+// 0x0a48a00 _ZNKSt3__110__function6__funcIZN10UpdateList3addI17NpcToolShopkeeperEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7__cloneEPNS0_6__baseISI_EE
+// 0x0a48a40 _ZNSt3__110__function6__funcIZN10UpdateList3addI17NpcToolShopkeeperEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE7destroyEv
+// 0x0a48a50 _ZNSt3__110__function6__funcIZN10UpdateList3addI17NpcToolShopkeeperEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEE18destroy_deallocateEv
+// 0x0a48a80 _ZNSt3__110__function6__funcIZN10UpdateList3addI17NpcToolShopkeeperEEvRKNS_10shared_ptrIT_EEEUlvE_NS_9allocatorISA_EEFNS_10unique_ptrI4TaskNS_14default_deleteISE_EEEEvEEclEv
+// 0x0a49710 _ZN17NpcToolShopkeeper14staticTypeInfoEv
+// 0x0a4f2d0 _ZNSt3__120__shared_ptr_emplaceI17NpcToolShopkeeperNS_9allocatorIS1_EEE16__on_zero_sharedEv
+// 0x0a4f2e0 _ZNSt3__120__shared_ptr_emplaceI17NpcToolShopkeeperNS_9allocatorIS1_EEE21__on_zero_shared_weakEv
+#include "game/ActorFactory.h"
+
+struct Type_1cab3c8 : SceneObject {
+    Type_1cab3c8();
+    TYPE_INFO(Type_1cab3c8, SceneObject);
+};
+
+struct Type_1cab3e8 : Type_1cab3c8 {
+    Type_1cab3e8();
+    TYPE_INFO(Type_1cab3e8, Type_1cab3c8);
+};
+
+struct NpcToolShopkeeper : Type_1cab3e8 {
+    NpcToolShopkeeper();
+    explicit NpcToolShopkeeper(const ActorInit& init);  // 0x0a47a90
+    TYPE_INFO(NpcToolShopkeeper, Type_1cab3e8);
+    using Lists = InUpdateList;
+    void registerSelf() override;
+    void finish() override;
+    ~NpcToolShopkeeper() override;
+    void update();
+    char _b0[0x240];
+};
+
+template std::shared_ptr<SceneObject> createActor<ActorKind::NpcToolShopkeeper, NpcToolShopkeeper>(const std::shared_ptr<Scene>&, const ActorParam*);
+
+NpcToolShopkeeper::NpcToolShopkeeper() {}
+DEFINE_REGISTER_SELF(NpcToolShopkeeper)
