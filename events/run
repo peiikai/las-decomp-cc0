@@ -1,6 +1,6 @@
 #!/bin/sh
 # ./run <tool> [args]: run tools/<tool>.py with the project's Python (needs capstone and lz4).
 cd "$(dirname "$0")" || exit 1
-PY="${LASD_PYTHON:-$HOME/Developer/LARecomp/tools/venv/bin/python}"
+PY="${LASD_PYTHON:-python3}"
 t="$1"; shift
 exec "$PY" "tools/$t.py" "$@"
