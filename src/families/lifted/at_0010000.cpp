@@ -66,7 +66,7 @@ template<class F> struct Guard { F f; bool on; inline INLINE ~Guard() { if (on) 
 #define IMPORT __attribute__((visibility("default")))
 namespace nn { namespace os { struct MemoryInfo; }}
 namespace nn { namespace mem {
-struct IMPORT StandardAllocator { void Free(void*) noexcept; void Initialize(void*, unsigned long, bool) noexcept; void* Allocate(unsigned long) noexcept; };
+struct IMPORT StandardAllocator { void Allocate(unsigned long, unsigned long) noexcept; void Free(void*) noexcept; void Initialize(void*, unsigned long, bool) noexcept; void* Allocate(unsigned long) noexcept; };
 }}
 namespace nn { namespace os {
 IMPORT void AllocateMemoryBlock(unsigned long*, unsigned long) noexcept;
@@ -1252,6 +1252,13 @@ void f_1bb10() {
 }
 }
 
+namespace at_1bbb0 {
+extern nn::mem::StandardAllocator data_1cab190;
+void f_1bbb0(void* x0, void* x1) {
+    data_1cab190.Allocate((unsigned long)x0, (unsigned long)x1);
+}
+}
+
 namespace at_1bbf0 {
 struct C_1bbf0_0;
 struct C_1bbf0_1;
@@ -2094,6 +2101,7 @@ void C_1f450::f_1f450(C_1f450_3* x1, C_1f450_4* x2) {
 // family 0x001b520 _ZN3per8at_1b5207C_1b5207f_1b520Ev
 // family 0x001b620 _ZN3per8at_1b6207f_1b620Ev
 // family 0x001bb10 _ZN3per8at_1bb107f_1bb10Ev
+// family 0x001bbb0 _ZN3per8at_1bbb07f_1bbb0EPvS1_
 // family 0x001bbf0 _ZN3per8at_1bbf07f_1bbf0Ev
 // family 0x001bcf0 _ZN3per8at_1bcf07f_1bcf0EPNS0_9C_1bcf0_0E
 // family 0x001bd30 _ZN3per8at_1bd307C_1bd307f_1bd30Ev

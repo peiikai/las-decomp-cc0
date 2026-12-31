@@ -67,24 +67,33 @@ template<class F> struct Guard { F f; bool on; inline INLINE ~Guard() { if (on) 
 #include "actor/length.h"
 #include "actor/random.h"
 #define IMPORT __attribute__((visibility("default")))
-namespace nn { namespace nfp { struct AmiiboSettingsStartParam; struct ApplicationAreaCreateInfo; struct DeviceHandle; struct RegisterInfo; struct TagInfo; }}
+namespace nn { namespace nfp { struct AmiiboSettingsStartParam; struct ApplicationAreaCreateInfo; struct CommonInfo; struct DeviceHandle; struct ModelInfo; struct RegisterInfo; struct TagInfo; }}
 namespace nn { namespace os { struct EventType; struct SystemEventType; struct ThreadType; }}
 namespace nn { namespace nfp {
 IMPORT unsigned GetDeviceState(nn::nfp::DeviceHandle const&) noexcept;
 IMPORT void AttachAvailabilityChangeEvent(nn::os::SystemEventType*) noexcept;
+IMPORT void Finalize() noexcept;
 IMPORT void Initialize() noexcept;
 IMPORT void* AttachActivateEvent(nn::os::SystemEventType*, nn::nfp::DeviceHandle const&) noexcept;
 IMPORT void* AttachDeactivateEvent(nn::os::SystemEventType*, nn::nfp::DeviceHandle const&) noexcept;
 IMPORT void* CreateApplicationArea(nn::nfp::DeviceHandle const&, nn::nfp::ApplicationAreaCreateInfo const&) noexcept;
 IMPORT void* Flush(nn::nfp::DeviceHandle const&) noexcept;
 IMPORT void* GetApplicationArea(void*, unsigned long*, nn::nfp::DeviceHandle const&, unsigned long) noexcept;
+IMPORT void* GetCommonInfo(nn::nfp::CommonInfo*, nn::nfp::DeviceHandle const&) noexcept;
+IMPORT void* GetModelInfo(nn::nfp::ModelInfo*, nn::nfp::DeviceHandle const&) noexcept;
 IMPORT void* GetNpadId(unsigned int*, nn::nfp::DeviceHandle const&) noexcept;
+IMPORT void* GetRegisterInfo(nn::nfp::RegisterInfo*, nn::nfp::DeviceHandle const&) noexcept;
 IMPORT void* GetTagInfo(nn::nfp::TagInfo*, nn::nfp::DeviceHandle const&) noexcept;
 IMPORT void* ListDevices(nn::nfp::DeviceHandle*, int*, int) noexcept;
 IMPORT void* OpenApplicationArea(nn::nfp::DeviceHandle const&, unsigned int) noexcept;
+IMPORT void* Restore(nn::nfp::DeviceHandle const&) noexcept;
+IMPORT void* SetApplicationArea(nn::nfp::DeviceHandle const&, void const*, unsigned long) noexcept;
 IMPORT void* StartDetection(nn::nfp::DeviceHandle const&) noexcept;
 IMPORT void* StartGameDataEraser(nn::nfp::DeviceHandle*, nn::nfp::AmiiboSettingsStartParam const&, nn::nfp::TagInfo const&) noexcept;
 IMPORT void* StartNicknameAndOwnerSettings(nn::nfp::DeviceHandle*, bool*, nn::nfp::RegisterInfo*, nn::nfp::AmiiboSettingsStartParam const&, nn::nfp::TagInfo const&) noexcept;
+IMPORT void* StartRestorer(nn::nfp::DeviceHandle*, nn::nfp::AmiiboSettingsStartParam const&, nn::nfp::TagInfo const&) noexcept;
+IMPORT void* StopDetection(nn::nfp::DeviceHandle const&) noexcept;
+IMPORT void* Unmount(nn::nfp::DeviceHandle const&) noexcept;
 }}
 namespace nn { namespace os {
 IMPORT unsigned TryWaitEvent(nn::os::EventType*) noexcept;
@@ -779,6 +788,13 @@ void* f_9218c0() {
 }
 }
 
+namespace at_9218e0 {
+void* f_9218e0() {
+    nn::nfp::Finalize();
+    return nullptr;
+}
+}
+
 namespace at_921900 {
 struct C_921900 {
     unsigned long f_921900();
@@ -818,6 +834,16 @@ struct C_921980 {
 };
 unsigned long C_921980::f_921980() {
     return (unsigned long)nn::nfp::StartDetection(*(nn::nfp::DeviceHandle const*)m0) & 0xffffffff;
+}
+}
+
+namespace at_9219a0 {
+struct C_9219a0 {
+    unsigned long f_9219a0();
+    void* m0;
+};
+unsigned long C_9219a0::f_9219a0() {
+    return (unsigned long)nn::nfp::StopDetection(*(nn::nfp::DeviceHandle const*)m0) & 0xffffffff;
 }
 }
 
@@ -971,6 +997,16 @@ L921cc8:;
 }
 }
 
+namespace at_921ce0 {
+struct C_921ce0 {
+    unsigned long f_921ce0();
+    void* m0;
+};
+unsigned long C_921ce0::f_921ce0() {
+    return (unsigned long)nn::nfp::Unmount(*(nn::nfp::DeviceHandle const*)m0) & 0xffffffff;
+}
+}
+
 namespace at_921d00 {
 struct C_921d00 {
     unsigned long sub_0921de0();
@@ -1069,6 +1105,18 @@ unsigned long C_921e50::f_921e50() {
 }
 }
 
+namespace at_921e80 {
+struct C_921e80 {
+    unsigned long f_921e80();
+    void* m0;
+    void* m8;
+    unsigned m10;
+};
+unsigned long C_921e80::f_921e80() {
+    return (unsigned long)nn::nfp::SetApplicationArea(*(nn::nfp::DeviceHandle const*)m0, (void const*)m8, m10) & 0xffffffff;
+}
+}
+
 namespace at_921eb0 {
 struct C_921eb0 {
     unsigned long f_921eb0();
@@ -1118,6 +1166,55 @@ L921f80:;
 }
 }
 
+namespace at_921fa0 {
+struct C_921fa0 {
+    unsigned long f_921fa0();
+    void* m0;
+};
+void lib__ZN2nn2os11SleepThreadENS_8TimeSpanE(unsigned long) noexcept __asm__("_ZN2nn2os11SleepThreadENS_8TimeSpanE");
+unsigned long C_921fa0::f_921fa0() {
+    unsigned long x0_11;
+    unsigned long x0_2;
+    unsigned long x20_2;
+    x0_2 = (unsigned long)nn::nfp::Restore(*(nn::nfp::DeviceHandle const*)m0);
+    if ((x0_2 & 4190719) != 45171) {
+        goto L92206c;
+    }
+n1:;
+    lib__ZN2nn2os11SleepThreadENS_8TimeSpanE(200000000);
+    x0_2 = (unsigned long)nn::nfp::Restore(*(nn::nfp::DeviceHandle const*)m0);
+    if ((x0_2 & 4190719) != 45171) {
+        goto L92206c;
+    }
+n2:;
+    lib__ZN2nn2os11SleepThreadENS_8TimeSpanE(200000000);
+    x0_2 = (unsigned long)nn::nfp::Restore(*(nn::nfp::DeviceHandle const*)m0);
+    if ((x0_2 & 4190719) != 45171) {
+        goto L92206c;
+    }
+n3:;
+    lib__ZN2nn2os11SleepThreadENS_8TimeSpanE(200000000);
+    x0_2 = (unsigned long)nn::nfp::Restore(*(nn::nfp::DeviceHandle const*)m0);
+    if ((x0_2 & 4190719) != 45171) {
+        goto L92206c;
+    }
+n4:;
+    lib__ZN2nn2os11SleepThreadENS_8TimeSpanE(200000000);
+    x0_11 = (unsigned long)nn::nfp::Restore(*(nn::nfp::DeviceHandle const*)m0);
+    x20_2 = x0_11 & 0xffffffff;
+    if ((x0_11 & 4190719) != 45171) {
+        goto L922070;
+    }
+n5:;
+    lib__ZN2nn2os11SleepThreadENS_8TimeSpanE(200000000);
+    goto L922070;
+L92206c:;
+    x20_2 = x0_2 & 0xffffffff;
+L922070:;
+    return x20_2;
+}
+}
+
 namespace at_922090 {
 struct C_922090 {
     unsigned long f_922090();
@@ -1126,6 +1223,39 @@ struct C_922090 {
 };
 unsigned long C_922090::f_922090() {
     return (unsigned long)nn::nfp::GetTagInfo((nn::nfp::TagInfo*)m0, *(nn::nfp::DeviceHandle const*)m8) & 0xffffffff;
+}
+}
+
+namespace at_9220b0 {
+struct C_9220b0 {
+    unsigned long f_9220b0();
+    void* m0;
+    void* m8;
+};
+unsigned long C_9220b0::f_9220b0() {
+    return (unsigned long)nn::nfp::GetRegisterInfo((nn::nfp::RegisterInfo*)m0, *(nn::nfp::DeviceHandle const*)m8) & 0xffffffff;
+}
+}
+
+namespace at_9220d0 {
+struct C_9220d0 {
+    unsigned long f_9220d0();
+    void* m0;
+    void* m8;
+};
+unsigned long C_9220d0::f_9220d0() {
+    return (unsigned long)nn::nfp::GetCommonInfo((nn::nfp::CommonInfo*)m0, *(nn::nfp::DeviceHandle const*)m8) & 0xffffffff;
+}
+}
+
+namespace at_9220f0 {
+struct C_9220f0 {
+    unsigned long f_9220f0();
+    void* m0;
+    void* m8;
+};
+unsigned long C_9220f0::f_9220f0() {
+    return (unsigned long)nn::nfp::GetModelInfo((nn::nfp::ModelInfo*)m0, *(nn::nfp::DeviceHandle const*)m8) & 0xffffffff;
 }
 }
 
@@ -1168,6 +1298,27 @@ extern C_922150_1 data_1cb2e18;
 unsigned long C_922150::f_922150() {
     data_1cb2e18.m0 = 1;
     unsigned long x0_2 = (unsigned long)nn::nfp::StartGameDataEraser((nn::nfp::DeviceHandle*)m0, *(nn::nfp::AmiiboSettingsStartParam const*)m8, *(nn::nfp::TagInfo const*)m10);
+    data_1cb2e18.m0 = 0;
+    return x0_2 & 0xffffffff;
+}
+}
+
+namespace at_922190 {
+struct C_922190;
+struct C_922190_1;
+struct C_922190 {
+    unsigned long f_922190();
+    void* m0;
+    void* m8;
+    void* m10;
+};
+struct C_922190_1 {
+    unsigned char m0;
+};
+extern C_922190_1 data_1cb2e18;
+unsigned long C_922190::f_922190() {
+    data_1cb2e18.m0 = 1;
+    unsigned long x0_2 = (unsigned long)nn::nfp::StartRestorer((nn::nfp::DeviceHandle*)m0, *(nn::nfp::AmiiboSettingsStartParam const*)m8, *(nn::nfp::TagInfo const*)m10);
     data_1cb2e18.m0 = 0;
     return x0_2 & 0xffffffff;
 }
@@ -2645,20 +2796,29 @@ void C_92fd90::f_92fd90() {
 // family 0x0921240 _ZN3per9at_9212408f_921240EPNS0_10C_921240_3E
 // family 0x0921520 _ZN3per9at_9215208f_921520EPv
 // family 0x09218c0 _ZN3per9at_9218c08f_9218c0Ev
+// family 0x09218e0 _ZN3per9at_9218e08f_9218e0Ev
 // family 0x0921900 _ZN3per9at_9219008C_9219008f_921900Ev
 // family 0x0921930 _ZN3per9at_9219308C_9219308f_921930Ev
 // family 0x0921980 _ZN3per9at_9219808C_9219808f_921980Ev
+// family 0x09219a0 _ZN3per9at_9219a08C_9219a08f_9219a0Ev
 // family 0x09219c0 _ZN3per9at_9219c08C_9219c08f_9219c0Ev
 // family 0x0921ac0 _ZN3per9at_921ac08C_921ac08f_921ac0Ev
 // family 0x0921bd0 _ZN3per9at_921bd08C_921bd08f_921bd0Ev
+// family 0x0921ce0 _ZN3per9at_921ce08C_921ce08f_921ce0Ev
 // family 0x0921d00 _ZN3per9at_921d008C_921d008f_921d00Ev
 // family 0x0921de0 _ZN3per9at_921de08C_921de08f_921de0Ev
 // family 0x0921e20 _ZN3per9at_921e208C_921e208f_921e20Ev
 // family 0x0921e50 _ZN3per9at_921e508C_921e508f_921e50Ev
+// family 0x0921e80 _ZN3per9at_921e808C_921e808f_921e80Ev
 // family 0x0921eb0 _ZN3per9at_921eb08C_921eb08f_921eb0Ev
+// family 0x0921fa0 _ZN3per9at_921fa08C_921fa08f_921fa0Ev
 // family 0x0922090 _ZN3per9at_9220908C_9220908f_922090Ev
+// family 0x09220b0 _ZN3per9at_9220b08C_9220b08f_9220b0Ev
+// family 0x09220d0 _ZN3per9at_9220d08C_9220d08f_9220d0Ev
+// family 0x09220f0 _ZN3per9at_9220f08C_9220f08f_9220f0Ev
 // family 0x0922110 _ZN3per9at_9221108C_9221108f_922110Ev
 // family 0x0922150 _ZN3per9at_9221508C_9221508f_922150Ev
+// family 0x0922190 _ZN3per9at_9221908C_9221908f_922190Ev
 // family 0x09221d0 _ZN3per9at_9221d08C_9221d08f_9221d0Ev
 // family 0x0922200 _ZN3per9at_9222008C_9222008f_922200Ev
 // family 0x0922270 _ZN3per9at_9222708f_922270EPvjS1_

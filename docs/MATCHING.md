@@ -752,3 +752,15 @@ What the near misses showed:
 - In a draft an empty statement `;` can stand between a `return` and the next label; a rule that asks "does anything run on into this block" has to look past it.
 - `./run tune ADDR` starts fresh workers that read tools/lift.py again: a rule cannot be switched off for it from outside. tools/search/onoff.py is the only on/off measure.
 - With a busy Mac (load above 30) repair.py's "20 seconds of search" finds almost nothing; its rate here (4 of 234) says nothing about the list.
+
+## Changes that finished near misses (31 Dec)
+When only a few instructions differ, try these before anything else. Each of them alone finished functions here:
+- Say the condition the other way round: `if (a || b) { return 0; } return 1;` and `if (!a && !b) { return 1; } return 0;` compile differently. The same goes for the sides of an if/else.
+- Swap the operands of `||` and `&&`, or write `a || b` as two ifs with the same body, `a && b` as two nested ifs.
+- Return at once in each branch instead of setting a variable that is returned at the end; or take the result before the last call: `bool r = x == y; f(); return r;`.
+- A large whole number that is stored as unsigned is often a float: 1056964608 is `0.5f`. The member becomes a float too.
+- Another type for a local (`unsigned char` for `unsigned`), then without the `& 255`; an unsigned comparison for a difference of pointers.
+- A pointer of its own for the object that is written to: `T* p = a->b; p->c = v;`.
+- Move one assignment a few lines up or down.
+- Never make it fit by reading a small variable as a larger type: the bytes can be equal and the code still wrong.
+- Two functions that are equal except for the library function they call are not copies: each needs its own source.

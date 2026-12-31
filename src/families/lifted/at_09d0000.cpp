@@ -1019,6 +1019,56 @@ C_9dfd00_1 C_9dfd00::f_9dfd00() {
 }
 }
 
+namespace at_9dfe90 {
+struct C_9dfe90;
+struct C_9dfe90_1;
+struct C_9dfe90_2;
+struct C_9dfe90_3;
+struct C_9dfe90_4;
+struct C_9dfe90 {
+    void sub_093ddc0(void*, void*, void*);
+    void f_9dfe90(C_9dfe90_2* x1, void* x2, C_9dfe90_3* x3);
+    void* m0;
+    void* m8;
+};
+struct C_9dfe90_1 {
+    void sub_09dff20(void*);
+    void* m0;
+    C_9dfe90_4* m8;
+};
+struct C_9dfe90_2 {
+    char _0[0x88];
+    void* m88;
+};
+struct C_9dfe90_3 {
+    void* m0;
+};
+struct C_9dfe90_4 {
+    void sub_09dd1e0() noexcept;
+};
+void C_9dfe90::f_9dfe90(C_9dfe90_2* x1, void* x2, C_9dfe90_3* x3) {
+    C_9dfe90_1 fr0;
+    if (!x1->m88) {
+        m0 = nullptr;
+        m8 = nullptr;
+    } else if (!x3->m0) {
+        m0 = nullptr;
+        m8 = nullptr;
+    } else {
+        fr0.sub_09dff20(x1);
+        {
+        auto c3_ = [&]() INLINE {
+            fr0.m8->sub_09dd1e0();
+        };
+        Guard<decltype(c3_)> c3{c3_, true};
+        sub_093ddc0(fr0.m0, x2, x3);
+        c3.on = false;
+        }
+        fr0.m8->sub_09dd1e0();
+    }
+}
+}
+
 }
 // family 0x09d0b20 _ZN3per9at_9d0b208C_9d0b208f_9d0b20Ev
 // family 0x09d0ea0 _ZN3per9at_9d0ea08C_9d0ea08f_9d0ea0Ev
@@ -1038,3 +1088,4 @@ C_9dfd00_1 C_9dfd00::f_9dfd00() {
 // family 0x09de2d0 _ZN3per9at_9de2d08C_9de2d08f_9de2d0Ev
 // family 0x09de710 _ZN3per9at_9de7108C_9de7108f_9de710EPv
 // family 0x09dfd00 _ZN3per9at_9dfd008C_9dfd008f_9dfd00Ev
+// family 0x09dfe90 _ZN3per9at_9dfe908C_9dfe908f_9dfe90EPNS0_10C_9dfe90_2EPvPNS0_10C_9dfe90_3E

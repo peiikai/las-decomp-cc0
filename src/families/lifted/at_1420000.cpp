@@ -62,6 +62,11 @@ struct Any; typedef void (Any::*Method)();
 inline INLINE float notSet() { float f; return f; }
 #define fundef notSet()          // a decimal argument the caller does not set
 template<class F> struct Guard { F f; bool on; inline INLINE ~Guard() { if (on) f(); } };
+#define IMPORT __attribute__((visibility("default")))
+namespace nn { namespace os { struct MutexType; }}
+namespace nn { namespace os {
+IMPORT void InitializeMutex(nn::os::MutexType*, bool, int) noexcept;
+}}
 
 namespace per {
 namespace at_14266e0 {
@@ -237,6 +242,13 @@ void C_142d780::f_142d780(unsigned p1) {
 }
 }
 
+namespace at_142df20 {
+void f_142df20() {
+    void* x0;
+    nn::os::InitializeMutex((nn::os::MutexType*)x0, 1, 0);
+}
+}
+
 namespace at_142f860 {
 struct C_142f860 {
     void f_142f860();
@@ -303,6 +315,7 @@ void f_142fdf0(void* x0, C_142fdf0_0* x1) {
 // family 0x142d6f0 _ZN3per10at_142d6f09f_142d6f0Ev
 // family 0x142d710 _ZN3per10at_142d7109C_142d7109f_142d710EPvS2_
 // family 0x142d780 _ZN3per10at_142d7809C_142d7809f_142d780Ej
+// family 0x142df20 _ZN3per10at_142df209f_142df20Ev
 // family 0x142f860 _ZN3per10at_142f8609C_142f8609f_142f860Ev
 // family 0x142fd60 _ZN3per10at_142fd609f_142fd60EPNS0_11C_142fd60_0E
 // family 0x142fdf0 _ZN3per10at_142fdf09f_142fdf0EPvPNS0_11C_142fdf0_0E

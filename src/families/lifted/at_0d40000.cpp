@@ -1461,6 +1461,15 @@ void C_d47e00::f_d47e00() noexcept {
 }
 }
 
+namespace at_d492f0 {
+void f_d492f0(Owner* x0) {
+    if (x0) {
+        x0->__release_weak();
+        return;
+    }
+}
+}
+
 namespace at_d49850 {
 struct C_d49850_0;
 struct C_d49850_1;
@@ -1867,6 +1876,7 @@ Ld4f4e8:;
 // family 0x0d47070 _ZN3per9at_d470708C_d470708f_d47070EPNS0_10C_d47070_1EPv
 // family 0x0d47a40 _ZN3per9at_d47a408C_d47a408f_d47a40EPvPNS0_10C_d47a40_3E
 // family 0x0d47e00 _ZN3per9at_d47e008C_d47e008f_d47e00Ev
+// family 0x0d492f0 _ZN3per9at_d492f08f_d492f0EPNSt3__119__shared_weak_countE
 // family 0x0d49850 _ZN3per9at_d498508f_d49850EjPNS0_10C_d49850_3E
 // family 0x0d49d60 _ZN3per9at_d49d608C_d49d608f_d49d60EPNS0_10C_d49d60_1E
 // family 0x0d4a5e0 _ZN3per9at_d4a5e08C_d4a5e08f_d4a5e0Ev

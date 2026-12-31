@@ -63,6 +63,12 @@ inline INLINE float notSet() { float f; return f; }
 #define fundef notSet()          // a decimal argument the caller does not set
 template<class F> struct Guard { F f; bool on; inline INLINE ~Guard() { if (on) f(); } };
 #include "lib/vec.h"
+#include "actor/copies.h"
+#define IMPORT __attribute__((visibility("default")))
+namespace nn { namespace util {
+struct IMPORT Quaternion { static char ConstantIdentity; };
+struct IMPORT Vector3f { static char ConstantOne; };
+}}
 
 namespace per {
 namespace at_ab5420 {
@@ -1357,6 +1363,49 @@ void C_abdd50::f_abdd50(C_abdd50_2* x1) {
 }
 }
 
+namespace at_abddd0 {
+struct C_abddd0;
+struct C_abddd0_1;
+struct C_abddd0_2;
+struct C_abddd0 {
+    void sub_0abbac0();
+    V4 sub_0abcb30();
+    void f_abddd0();
+    char _0[0x80];
+    C_abddd0_2* m80;
+    char _88[0x548];
+    unsigned long m5d0;
+    float m5d8;
+    char _5dc[0xc];
+    unsigned m5e8;
+};
+struct C_abddd0_1 {
+    V4 m0;
+    void* m10;
+    void* m18;
+    Wide m20;
+};
+struct C_abddd0_2 {
+    void sub_0fb68e0(void*);
+};
+void C_abddd0::f_abddd0() {
+    C_abddd0_1 fr0;
+    m5d0 = 1065353216;
+    m5e8 = 0;
+    m5d8 = 1.8f;
+    V4 q0_1 = sub_0abcb30();
+    fr0.m0 = q0_1;
+    fr0.m18 = *(void**)((char*)&nn::util::Quaternion::ConstantIdentity + 8);
+    fr0.m10 = *(void**)&nn::util::Quaternion::ConstantIdentity;
+    put16(fr0.m20, *(Wide*)&nn::util::Vector3f::ConstantOne);
+    C_abddd0_2* x0_1 = m80;
+    if (x0_1) {
+        x0_1->sub_0fb68e0(&fr0);
+    }
+    sub_0abbac0();
+}
+}
+
 namespace at_abf440 {
 struct C_abf440;
 struct C_abf440_1;
@@ -1449,5 +1498,6 @@ void C_abfa70::f_abfa70() {
 // family 0x0abd450 _ZN3per9at_abd4508C_abd4508f_abd450EPNS0_10C_abd450_3EPNS0_10C_abd450_4Ej
 // family 0x0abd9f0 _ZN3per9at_abd9f08f_abd9f0EPNS0_10C_abd9f0_0EPv
 // family 0x0abdd50 _ZN3per9at_abdd508C_abdd508f_abdd50EPNS0_10C_abdd50_2E
+// family 0x0abddd0 _ZN3per9at_abddd08C_abddd08f_abddd0Ev
 // family 0x0abf440 _ZN3per9at_abf4408C_abf4408f_abf440Ev
 // family 0x0abfa70 _ZN3per9at_abfa708C_abfa708f_abfa70Ev

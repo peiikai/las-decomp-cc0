@@ -3,11 +3,6 @@ address,size,level,area,alike,relative,source
 0x1381f90,8,easy,libraries,0,,
 0x142e5f0,8,easy,libraries,0,,
 0x142e600,8,easy,libraries,0,,
-0x0d492f0,12,easy,game logic,100,0x0df3360,src/families/lifted/at_0df0000.cpp
-0x0f2aaa0,12,easy,menus and screens,100,0x0df3360,src/families/lifted/at_0df0000.cpp
-0x0fa94a0,12,easy,engine,100,0x0df3360,src/families/lifted/at_0df0000.cpp
-0x102b620,12,easy,engine,100,0x0df3360,src/families/lifted/at_0df0000.cpp
-0x10b2d70,12,easy,engine,100,0x0df3360,src/families/lifted/at_0df0000.cpp
 0x11bebf0,12,easy,libraries,0,,
 0x129ba90,12,easy,libraries,0,,
 0x12e9040,12,easy,libraries,0,,
@@ -36,8 +31,6 @@ address,size,level,area,alike,relative,source
 0x131ea60,16,easy,libraries,0,,
 0x136a500,16,easy,libraries,0,,
 0x13f60f0,16,easy,libraries,100,0x11afc80,src/families/lifted/at_11a0000.cpp
-0x001bbb0,20,easy,game logic,100,0x0005520,src/families/lifted/at_0000000.cpp
-0x0911f90,20,easy,game logic,100,0x0005520,src/families/lifted/at_0000000.cpp
 0x0d44410,20,easy,game logic,33,0x0dc1b40,src/families/lifted/at_0dc0000.cpp
 0x0d49420,20,easy,game logic,33,0x0fe61a0,src/families/lifted/at_0fe0000.cpp
 0x1341650,20,easy,libraries,67,0x05ba6a0,src/families/lifted/at_05b0000.cpp
@@ -47,29 +40,21 @@ address,size,level,area,alike,relative,source
 0x140f000,20,easy,libraries,0,,
 0x140f050,20,easy,libraries,0,,
 0x08468b0,24,easy,game logic,50,0x0d52be0,src/families/lifted/at_0d50000.cpp
-0x09218e0,24,easy,game logic,100,0x09218c0,src/families/lifted/at_0920000.cpp
 0x10b65f0,24,easy,engine,75,0x0025d30,src/families/lifted/at_0020000.cpp
 0x0119d60,28,easy,game logic,20,,
-0x09219a0,28,easy,game logic,100,0x0921980,src/families/lifted/at_0920000.cpp
-0x0921ce0,28,easy,game logic,100,0x0921980,src/families/lifted/at_0920000.cpp
 0x094a030,28,easy,game logic,40,0x07507f0,src/families/lifted/at_0750000.cpp
 0x036c090,32,easy,game logic,17,,
 0x06a01f0,32,easy,game logic,33,0x01ac570,src/families/lifted/at_01a0000.cpp
 0x0791380,32,easy,game logic,33,0x01ac570,src/families/lifted/at_01a0000.cpp
 0x079e670,32,easy,game logic,33,0x01ac570,src/families/lifted/at_01a0000.cpp
-0x09220b0,32,easy,game logic,100,0x0922090,src/families/lifted/at_0920000.cpp
-0x09220d0,32,easy,game logic,100,0x0922090,src/families/lifted/at_0920000.cpp
-0x09220f0,32,easy,game logic,100,0x0922090,src/families/lifted/at_0920000.cpp
 0x0922220,32,easy,game logic,17,,
 0x0d9cad0,32,easy,player,33,0x0dcb2d0,src/families/lifted/at_0dc0000.cpp
 0x0e55e00,32,easy,effects and sounds,67,0x1168af0,src/sdk/ui2d_Pane.cpp
 0x071bdc0,36,easy,game logic,29,,
-0x0921e80,36,easy,game logic,100,0x0921900,src/families/lifted/at_0920000.cpp
 0x0edd100,36,easy,menus and screens,14,,
 0x0fe70c0,36,easy,engine,43,0x10e1230,src/sdk/atk_Sound3DManager.cpp
 0x02b0b80,40,easy,game logic,62,0x0695150,src/families/lifted/at_0690000.cpp
 0x0e4cad0,40,easy,effects and sounds,62,0x0e4cce0,src/families/lifted/at_0e40000.cpp
-0x0fe61b0,40,easy,engine,50,0x0487910,src/families/lifted/at_0480000.cpp
 0x10fff30,40,easy,engine,38,0x114eeb0,src/sdk/ui2d_AnimResource.cpp
 0x0b8f6c0,44,easy,game logic,33,0x091ff20,src/families/lifted/at_0910000.cpp
 0x0d17150,44,easy,game logic,11,,
@@ -105,7 +90,6 @@ address,size,level,area,alike,relative,source
 0x055dc50,60,easy,game logic,23,,
 0x0562be0,60,easy,game logic,62,0x050d0e0,src/families/lifted/at_0500000.cpp
 0x0575b30,60,easy,game logic,23,,
-0x0922190,60,easy,game logic,100,0x0922150,src/families/lifted/at_0920000.cpp
 0x0938be0,60,easy,game logic,23,,
 0x0ddbd20,60,easy,player,31,0x07e16a0,src/families/lifted/at_07e0000.cpp
 0x0df46a0,60,easy,game logic,77,0x0df4960,src/families/lifted/at_0df0000.cpp
@@ -383,6 +367,7 @@ address,size,level,area,alike,relative,source
 0x0f2e2e0,116,easy,menus and screens,67,0x0cd1a30,src/families/lifted/at_0cd0000.cpp
 0x0f4cb70,116,easy,menus and screens,33,0x0023df0,src/families/actor/shared_deleters.cpp
 0x008b9e0,120,easy,game logic,43,0x0e7f4c0,src/families/lifted/at_0e70000.cpp
+0x05d2550,120,easy,game logic,68,0x05d1d90,src/families/lifted/at_05d0000.cpp
 0x06bf480,120,easy,game logic,71,0x04068c0,src/families/lifted/at_0400000.cpp
 0x06cb240,120,easy,game logic,39,0x050d070,src/families/lifted/at_0500000.cpp
 0x085f1b0,120,easy,game logic,39,0x0ff4600,src/families/lifted/at_0ff0000.cpp
@@ -419,7 +404,6 @@ address,size,level,area,alike,relative,source
 0x013b900,128,easy,game logic,40,0x1150690,src/families/lifted/at_1150000.cpp
 0x015ec60,128,easy,game logic,90,0x005d920,src/families/actor/listeners.cpp
 0x093e860,128,easy,game logic,80,0x0a96350,src/families/lifted/at_0a90000.cpp
-0x0abddd0,128,easy,game logic,43,0x0547c50,src/families/lifted/at_0540000.cpp
 0x0ca95f0,128,easy,game logic,53,0x0a96350,src/families/lifted/at_0a90000.cpp
 0x0d43680,128,easy,game logic,47,0x0d43530,src/families/lifted/at_0d40000.cpp
 0x0d4f520,128,easy,game logic,43,0x10a3130,src/families/lifted/at_10a0000.cpp
@@ -439,8 +423,6 @@ address,size,level,area,alike,relative,source
 0x0988f50,132,easy,game logic,61,0x0988a60,src/families/lifted/at_0980000.cpp
 0x0989050,132,easy,game logic,61,0x0988a60,src/families/lifted/at_0980000.cpp
 0x0989150,132,easy,game logic,61,0x0988a60,src/families/lifted/at_0980000.cpp
-0x09dfe90,132,easy,game logic,42,0x0a4ad80,src/families/lifted/at_0a40000.cpp
-0x0a3d0d0,132,easy,game logic,42,0x0a4ad80,src/families/lifted/at_0a40000.cpp
 0x0c305c0,132,easy,game logic,68,0x0ef6fc0,src/families/lib/format_write.cpp
 0x0dcd050,132,easy,player,45,0x0db9db0,src/families/lifted/at_0db0000.cpp
 0x0f68480,132,easy,menus and screens,55,0x0f2d740,src/families/lifted/at_0f20000.cpp
@@ -573,7 +555,7 @@ address,size,level,area,alike,relative,source
 0x0ef2320,168,easy,menus and screens,55,0x0f3e060,src/families/lifted/at_0f30000.cpp
 0x0f59020,168,easy,menus and screens,70,0x0f537c0,src/families/lifted/at_0f50000.cpp
 0x0f590d0,168,easy,menus and screens,70,0x0f537c0,src/families/lifted/at_0f50000.cpp
-0x0f904e0,168,easy,menus and screens,65,0x0fc1eb0,src/engine/AssetJobs.cpp
+0x0f904e0,168,easy,menus and screens,75,0x0a6c820,src/families/lifted/at_0b10000.cpp
 0x0fdd490,168,easy,engine,52,0x002de60,src/families/lib/captures.cpp
 0x009c3c0,172,easy,game logic,85,0x0806cf0,events/src/audio/MusicPlayer.cpp
 0x009c4c0,172,easy,game logic,85,0x0806cf0,events/src/audio/MusicPlayer.cpp
@@ -583,17 +565,10 @@ address,size,level,area,alike,relative,source
 0x08f1630,172,easy,game logic,76,0x08f14c0,src/families/actor/containers_unique_end.cpp
 0x09020a0,172,easy,game logic,78,0x05c8ea0,src/families/lifted/at_05c0000.cpp
 0x097de50,172,easy,game logic,71,0x036c650,src/families/lifted/at_0360000.cpp
-0x0a6c820,172,easy,game logic,66,0x0847380,src/families/lifted/at_0840000.cpp
-0x0aa6da0,172,easy,game logic,66,0x0847380,src/families/lifted/at_0840000.cpp
-0x0ac3a00,172,easy,game logic,66,0x0847380,src/families/lifted/at_0840000.cpp
-0x0b0cf90,172,easy,game logic,66,0x0847380,src/families/lifted/at_0840000.cpp
-0x0b159d0,172,easy,game logic,66,0x0847380,src/families/lifted/at_0840000.cpp
-0x0b1c130,172,easy,game logic,66,0x0847380,src/families/lifted/at_0840000.cpp
 0x0b7fbb0,172,easy,game logic,66,0x0bd17e0,src/families/actor/constructors.cpp
 0x0ba59c0,172,easy,game logic,95,0x0a8e970,src/families/lifted/at_0a80000.cpp
 0x0ba6a50,172,easy,game logic,95,0x0a8e970,src/families/lifted/at_0a80000.cpp
 0x0bfef50,172,easy,game logic,78,0x0bc8dc0,src/families/actor/constructors.cpp
-0x0c029e0,172,easy,game logic,66,0x0847380,src/families/lifted/at_0840000.cpp
 0x0c3f320,172,easy,game logic,100,0x004f790,src/families/actor/constructors.cpp
 0x0c49730,172,easy,game logic,95,0x0a8e970,src/families/lifted/at_0a80000.cpp
 0x0d55dc0,172,easy,game logic,56,0x08117e0,events/src/event/EventSystems.cpp
@@ -781,7 +756,6 @@ address,size,level,area,alike,relative,source
 0x000d540,228,easy,game logic,87,0x1037b00,src/engine/SceneModel.cpp
 0x0443ca0,228,easy,game logic,71,0x0443b00,src/families/lifted/at_0440000.cpp
 0x07576e0,228,easy,game logic,71,0x0757030,src/families/lifted/at_0750000.cpp
-0x0921fa0,228,easy,game logic,100,0x0921eb0,src/families/lifted/at_0920000.cpp
 0x093bfe0,228,easy,game logic,75,0x0080270,src/families/actor/factory_inline.cpp
 0x0ad0000,228,easy,game logic,84,0x02b11f0,src/families/lifted/at_02b0000.cpp
 0x0b94eb0,228,easy,game logic,69,0x0066250,src/families/lifted/at_0060000.cpp
@@ -1333,7 +1307,6 @@ address,size,level,area,alike,relative,source
 0x0fdde10,116,medium,engine,19,,
 0x0fe8120,116,medium,engine,22,,
 0x05c3930,120,medium,game logic,21,,
-0x05d2550,120,medium,game logic,25,,
 0x0ae34b0,120,medium,game logic,14,,
 0x0ae3540,120,medium,game logic,11,,
 0x0b5b140,120,medium,game logic,18,,
@@ -1413,7 +1386,6 @@ address,size,level,area,alike,relative,source
 0x0303b90,140,medium,game logic,30,0x02e0810,src/families/lifted/at_02e0000.cpp
 0x03fb430,140,medium,game logic,24,,
 0x053d760,140,medium,game logic,33,0x0351e20,src/families/lifted/at_0350000.cpp
-0x05d1d90,140,medium,game logic,39,0x0250b70,src/families/lifted/at_0250000.cpp
 0x08d5bc0,140,medium,game logic,21,,
 0x0afa680,140,medium,game logic,21,,
 0x0cf9530,140,medium,game logic,30,0x003dc20,src/families/late/work_load.cpp
@@ -1508,7 +1480,7 @@ address,size,level,area,alike,relative,source
 0x08ad190,160,medium,game logic,42,0x00760c0,src/families/lifted/at_0060000.cpp
 0x091ccc0,160,medium,game logic,39,0x01fb8a0,src/families/lifted/at_01f0000.cpp
 0x0c57470,160,medium,game logic,34,0x0f81820,src/families/lifted/at_0f80000.cpp
-0x0c8d850,160,medium,game logic,26,,
+0x0c8d850,160,medium,game logic,29,,
 0x0cbcaa0,160,medium,game logic,37,0x07f2b00,src/families/lifted/at_07f0000.cpp
 0x0e26f50,160,medium,game logic,45,0x00760c0,src/families/lifted/at_0060000.cpp
 0x0f42cc0,160,medium,menus and screens,18,,
@@ -1582,9 +1554,9 @@ address,size,level,area,alike,relative,source
 0x0244ce0,176,medium,game logic,29,,
 0x0569f90,176,medium,game logic,21,,
 0x06d76d0,176,medium,game logic,29,,
-0x07332c0,176,medium,game logic,36,0x00f3c40,src/families/lifted/at_00f0000.cpp
-0x07335d0,176,medium,game logic,36,0x00f3c40,src/families/lifted/at_00f0000.cpp
-0x07338e0,176,medium,game logic,36,0x00f3c40,src/families/lifted/at_00f0000.cpp
+0x07332c0,176,medium,game logic,36,0x00f3c40,events/src/event/ActorAnimation.cpp
+0x07335d0,176,medium,game logic,36,0x00f3c40,events/src/event/ActorAnimation.cpp
+0x07338e0,176,medium,game logic,36,0x00f3c40,events/src/event/ActorAnimation.cpp
 0x07bf380,176,medium,game logic,31,0x03b3790,src/families/lifted/at_03b0000.cpp
 0x091edd0,176,medium,game logic,24,,
 0x0920090,176,medium,game logic,40,0x0920040,src/families/lifted/at_0920000.cpp
@@ -2124,7 +2096,7 @@ address,size,level,area,alike,relative,source
 0x0915d70,256,medium,game logic,19,,
 0x09f11f0,256,medium,game logic,65,0x015be20,src/families/actor/enemy_player.cpp
 0x0a169b0,256,medium,game logic,60,0x00b4990,src/families/lifted/at_00b0000.cpp
-0x0abc3e0,256,medium,game logic,19,,
+0x0abc3e0,256,medium,game logic,23,,
 0x0b42b30,256,medium,game logic,48,0x0b81070,src/families/lifted/at_0b80000.cpp
 0x0b6cf30,256,medium,game logic,29,,
 0x0c5d650,256,medium,game logic,60,0x019bb60,src/families/lifted/at_0190000.cpp

@@ -1203,6 +1203,31 @@ float C_fe61a0::f_fe61a0() {
 }
 }
 
+namespace at_fe61b0 {
+struct C_fe61b0;
+struct C_fe61b0_1;
+struct C_fe61b0_2;
+struct C_fe61b0 {
+    void f_fe61b0(bool p1);
+    char _0[0x20];
+    C_fe61b0_1* m20;
+};
+struct C_fe61b0_1 {
+    char _0[0x8];
+    C_fe61b0_2* m8;
+};
+struct C_fe61b0_2 {
+    char _0[0x10];
+    void* m10;
+};
+void sub_11273a0();
+void sub_11273c0();
+void C_fe61b0::f_fe61b0(bool p1) {
+    C_fe61b0_2* p = m20->m8;
+p->m10 = p1 ? (void*)(char*)sub_11273c0 : (void*)(char*)sub_11273a0;
+}
+}
+
 namespace at_fe61e0 {
 struct C_fe61e0;
 struct C_fe61e0_1;
@@ -3112,6 +3137,7 @@ void f_fef000() noexcept {
 // family 0x0fe6140 _ZN3per9at_fe61408C_fe61408f_fe6140Ev
 // family 0x0fe6180 _ZN3per9at_fe61808C_fe61808f_fe6180Ev
 // family 0x0fe61a0 _ZN3per9at_fe61a08C_fe61a08f_fe61a0Ev
+// family 0x0fe61b0 _ZN3per9at_fe61b08C_fe61b08f_fe61b0Eb
 // family 0x0fe61e0 _ZN3per9at_fe61e08C_fe61e08f_fe61e0Ev
 // family 0x0fe6220 _ZN3per9at_fe62208C_fe62208f_fe6220Ev
 // family 0x0fe6230 _ZN3per9at_fe62308C_fe62308f_fe6230Ef

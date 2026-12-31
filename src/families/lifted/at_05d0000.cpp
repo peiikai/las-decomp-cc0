@@ -72,6 +72,92 @@ struct IMPORT Vector3f { static char ConstantOne; static char ConstantZero; };
 }}
 
 namespace per {
+namespace at_5d1d90 {
+struct C_5d1d90_4;
+struct C_5d1d90_3;
+struct C_5d1d90;
+struct C_5d1d90_1;
+struct C_5d1d90_2;
+struct C_5d1d90_5;
+struct C_5d1d90_4 {
+    void sub_05d1e20(unsigned);
+};
+struct C_5d1d90_3 {
+};
+struct C_5d1d90 {
+    void f_5d1d90();
+    char _0[0x80];
+    C_5d1d90_1* m80;
+    char _88[0x1d8];
+    C_5d1d90_3 m260;
+    char _261[0xd8f];
+    C_5d1d90_4 mff0;
+    char _ff1[0x45f];
+    void* m1450;
+    void* m1458;
+    char _1460[0x4];
+    unsigned char m1464;
+    char _1465[0x23];
+    C_5d1d90_5* m1488;
+    char _1490[0x28];
+    C_5d1d90_2* m14b8;
+};
+struct C_5d1d90_1 {
+    void sub_0fb68e0(void*);
+};
+struct C_5d1d90_2 {
+    virtual void v0();
+    virtual void v1();
+    virtual void v2();
+    virtual void v3();
+    virtual void v4();
+    virtual void v5();
+    virtual void v6();
+    virtual void v7();
+    virtual void v8();
+    virtual void v9();
+    virtual void v10();
+    virtual void v11();
+    virtual void v12();
+    virtual void v13();
+    virtual void v14();
+    virtual void v15();
+    virtual void v16();
+    virtual void v17();
+    virtual void v18();
+    virtual void v19();
+    virtual void v20();
+    virtual void v21();
+    virtual void v22();
+    virtual void v23();
+    virtual void v24();
+    char _8[0xc2];
+    unsigned short mca;
+};
+struct C_5d1d90_5 {
+    char _0[0x1c4];
+    unsigned char m1c4;
+};
+void C_5d1d90::f_5d1d90() {
+    C_5d1d90_1* x0_1 = m80;
+    if (x0_1) {
+        x0_1->sub_0fb68e0(&m260);
+    }
+    m1488->m1c4 = 1;
+    void* x9_2 = *(void**)((char*)&nn::util::Vector3f::ConstantZero + 8);
+    m1458 = x9_2;
+    m1450 = *(void**)&nn::util::Vector3f::ConstantZero;
+    C_5d1d90_2* x8_5 = m14b8;
+    x8_5->mca &= 0xfffffff7;
+    C_5d1d90_2* x8_6 = m14b8;
+    x8_6->mca = x8_6->mca & 0xffffff7f;
+    m1464 = 0;
+    C_5d1d90_2* x0_2 = m14b8;
+    x0_2->v24();
+    mff0.sub_05d1e20(0);
+}
+}
+
 namespace at_5d23a0 {
 struct C_5d23a0_7;
 struct C_5d23a0_8;
@@ -1311,6 +1397,7 @@ void C_5df5b0::f_5df5b0() noexcept {
 }
 
 }
+// family 0x05d1d90 _ZN3per9at_5d1d908C_5d1d908f_5d1d90Ev
 // family 0x05d23a0 _ZN3per9at_5d23a08C_5d23a08f_5d23a0Ev
 // family 0x05d2ec0 _ZN3per9at_5d2ec08C_5d2ec08f_5d2ec0Ev
 // family 0x05d2f10 _ZN3per9at_5d2f108C_5d2f108f_5d2f10Ev
