@@ -65,6 +65,10 @@ template<class F> struct Guard { F f; bool on; inline INLINE ~Guard() { if (on) 
 #include "lib/vec.h"
 #include "actor/steps.h"
 #include "actor/length.h"
+#define IMPORT __attribute__((visibility("default")))
+namespace nn { namespace util {
+struct IMPORT Vector3f { static char ConstantZero; };
+}}
 
 namespace per {
 namespace at_270590 {
@@ -497,6 +501,89 @@ LOCAL void C_27e270::f_27e270() {
 }
 }
 
+namespace at_27e780 {
+struct C_27e780_0;
+struct C_27e780_2;
+struct C_27e780_3;
+struct C_27e780_1;
+struct C_27e780_0 {
+    virtual void v0();
+    virtual void v1();
+    virtual void v2();
+    virtual void v3();
+    virtual void v4();
+    virtual void v5();
+    virtual void v6();
+    virtual void v7();
+    virtual void v8();
+    virtual void v9();
+    virtual void v10();
+    virtual void v11();
+    virtual void v12();
+    virtual void v13();
+    virtual void v14();
+    virtual void v15();
+    virtual void v16();
+    virtual void v17();
+    virtual void v18();
+    virtual void v19();
+    virtual void v20();
+    virtual void v21();
+    virtual void v22();
+    virtual void v23();
+    virtual void v24();
+    char _8[0xc2];
+    unsigned short mca;
+};
+struct C_27e780_2 {
+};
+struct C_27e780_3 {
+};
+struct C_27e780_1 {
+    char _0[0x80];
+    void* m80;
+    Owner* m88;
+    char _90[0x1d0];
+    C_27e780_2 m260;
+    char _261[0xd8f];
+    C_27e780_3 mff0;
+    char _ff1[0x69f];
+    C_27e780_0* m1690;
+    char _1698[0x58];
+    unsigned char m16f0;
+    char _16f1[0x9f];
+    void* m1790;
+    void* m1798;
+};
+void sub_027ea00(void*, unsigned);
+void sub_027eff0(void*, unsigned);
+void sub_0fb68e0(void*, void*);
+void f_27e780(C_27e780_1* x0) {
+    C_27e780_0* x0_1 = x0->m1690;
+    x0_1->v24();
+    void* x21_1 = x0->m80;
+    Owner* x20_1 = x0->m88;
+    if (x20_1) {
+        x20_1->__add_shared();
+        x20_1->__release_shared();
+    }
+    if (x21_1) {
+        void* x0_2 = x0->m80;
+        if (x0_2) {
+            sub_0fb68e0(x0_2, &x0->m260);
+        }
+    }
+    x0->m16f0 = 0;
+    sub_027ea00(x0, 0);
+    x0->m1798 = *(void**)((char*)&nn::util::Vector3f::ConstantZero + 8);
+    C_27e780_0* x9_5 = x0->m1690;
+    void* x8_7 = *(void**)&nn::util::Vector3f::ConstantZero;
+    x0->m1790 = x8_7;
+    x9_5->mca = x9_5->mca & 0xffffff7f;
+    sub_027eff0(&x0->mff0, 0);
+}
+}
+
 namespace at_27e940 {
 struct C_27e940;
 struct C_27e940_1;
@@ -652,6 +739,7 @@ V4 C_27f9a0::f_27f9a0() noexcept {
 // family 0x027e0b0 _ZN3per9at_27e0b08C_27e0b08f_27e0b0Ev
 // family 0x027e1b0 _ZN3per9at_27e1b08C_27e1b08f_27e1b0Ev
 // family 0x027e270 _ZN3per9at_27e2708C_27e2708f_27e270Ev
+// family 0x027e780 _ZN3per9at_27e7808f_27e780EPNS0_10C_27e780_1E
 // family 0x027e940 _ZN3per9at_27e9408C_27e9408f_27e940EPNS0_10C_27e940_3E
 // family 0x027f530 _ZN3per9at_27f5308C_27f5308f_27f530Ev
 // family 0x027f9a0 _ZN3per9at_27f9a08C_27f9a08f_27f9a0Ev

@@ -63,7 +63,12 @@ inline INLINE float notSet() { float f; return f; }
 #define fundef notSet()          // a decimal argument the caller does not set
 template<class F> struct Guard { F f; bool on; inline INLINE ~Guard() { if (on) f(); } };
 #include "lib/vec.h"
+#include "actor/copies.h"
 #include "actor/length.h"
+#define IMPORT __attribute__((visibility("default")))
+namespace nn { namespace util {
+struct IMPORT Vector3f { static char ConstantZero; };
+}}
 
 namespace per {
 namespace at_390200 {
@@ -1534,6 +1539,63 @@ void f_39ba60(C_39ba60_2* x0, unsigned p1, void* x2, void* x3) {
 }
 }
 
+namespace at_39ed70 {
+struct C_39ed70_1;
+struct C_39ed70;
+struct C_39ed70_1 {
+};
+struct C_39ed70 {
+    void sub_039ee30(unsigned);
+    void f_39ed70(unsigned long x1);
+    void* m0;
+    char _8[0x9a];
+    unsigned short ma2;
+    unsigned short ma4;
+    char _a6[0xf4a];
+    void* mff0;
+    unsigned mff8;
+    unsigned short mffc;
+    unsigned char mffe;
+    char _fff[0x21];
+    void* m1020;
+    char _1028[0x8];
+    void* m1030;
+    char _1038[0x270];
+    void* m12a8;
+    unsigned short m12b0;
+    char _12b2[0x6];
+    C_39ed70_1 m12b8;
+    char _12b9[0x127];
+    unsigned char m13e0;
+    char _13e1[0xf];
+    Wide m13f0;
+    unsigned char m1400;
+};
+extern char data_1b6f7d0;
+extern char data_1b7f630;
+extern char data_1b7f790;
+void C_39ed70::f_39ed70(unsigned long x1) {
+    sub_039ee30((unsigned)x1);
+    mffc = 65280;
+    unsigned x8_2 = ma4;
+    mffe = 255;
+    m0 = &data_1b7f630;
+    unsigned x9_5 = ma2;
+    ma2 = x9_5 | 16;
+    mff8 = 0;
+    ma4 = x8_2 | 259;
+    mff0 = &data_1b7f790;
+    m12a8 = &data_1b6f7d0;
+    m1020 = nullptr;
+    m1030 = nullptr;
+    m12b0 = 0;
+    (unsigned long)__builtin_memset(&m12b8, 0, 296);
+    m13e0 = 2;
+    put16(m13f0, *(Wide*)&nn::util::Vector3f::ConstantZero);
+    m1400 = 0;
+}
+}
+
 }
 // family 0x0390200 _ZN3per9at_3902008C_3902008f_390200Eh
 // family 0x03905b0 _ZN3per9at_3905b08C_3905b08f_3905b0Ev
@@ -1563,3 +1625,4 @@ void f_39ba60(C_39ba60_2* x0, unsigned p1, void* x2, void* x3) {
 // family 0x039b7b0 _ZN3per9at_39b7b08C_39b7b08f_39b7b0EPvS2_
 // family 0x039b7d0 _ZN3per9at_39b7d08C_39b7d08f_39b7d0EPNS0_10C_39b7d0_8E
 // family 0x039ba60 _ZN3per9at_39ba608f_39ba60EPNS0_10C_39ba60_2EjPvS3_
+// family 0x039ed70 _ZN3per9at_39ed708C_39ed708f_39ed70Em

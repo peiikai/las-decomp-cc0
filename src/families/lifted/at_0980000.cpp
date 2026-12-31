@@ -62,7 +62,9 @@ struct Any; typedef void (Any::*Method)();
 inline INLINE float notSet() { float f; return f; }
 #define fundef notSet()          // a decimal argument the caller does not set
 template<class F> struct Guard { F f; bool on; inline INLINE ~Guard() { if (on) f(); } };
+#include "lib/vec.h"
 #include "actor/single.h"
+#include "actor/length.h"
 #define IMPORT __attribute__((visibility("default")))
 namespace std { inline namespace __1 {
 struct IMPORT recursive_mutex { ~recursive_mutex(); };
@@ -161,6 +163,19 @@ void C_982220::f_982220() {
     if (s0_2 > 1.5f) {
         sub_09816e0(1);
         return;
+    }
+}
+}
+
+namespace at_9830d0 {
+struct C_9830d0 {
+    void f_9830d0(bool p1, V4 q0);
+    char _0[0x3e0];
+    V4 m3e0;
+};
+void C_9830d0::f_9830d0(bool p1, V4 q0) {
+    if (vGet(q0, 1) <= 0.5f) {
+        m3e0 = vMix(vUnit((p1 ? vNeg(q0) : q0)), vOne(0.0f), 0, 4, 2, 3);
     }
 }
 }
@@ -1803,6 +1818,7 @@ void C_98fb80::f_98fb80(void* x1) {
 // family 0x0981290 _ZN3per9at_9812908C_9812908f_981290Ev
 // family 0x0981d30 _ZN3per9at_981d308C_981d308f_981d30Ev
 // family 0x0982220 _ZN3per9at_9822208C_9822208f_982220Ev
+// family 0x09830d0 _ZN3per9at_9830d08C_9830d08f_9830d0EbDv4_f
 // family 0x09834d0 _ZN3per9at_9834d08C_9834d08f_9834d0EPv
 // family 0x09837d0 _ZN3per9at_9837d08C_9837d08f_9837d0Ev
 // family 0x0986de0 _ZN3per9at_986de08C_986de08f_986de0Ev

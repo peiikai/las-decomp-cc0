@@ -2065,6 +2065,69 @@ bool f_b7f340(C_b7f340_1* x0, unsigned char p1) noexcept {
 }
 }
 
+namespace at_b7fbb0 {
+struct C_b7fbb0 {
+    void sub_001bdb0(void*);
+    void f_b7fbb0(void* x1);
+    void* m0;
+    char _8[0x9c];
+    unsigned short ma4;
+    char _a6[0x202];
+    void* m2a8;
+    void* m2b0;
+    void* m2b8;
+    void* m2c0;
+    char _2c8[0x8];
+    void* m2d0;
+    unsigned m2d8;
+    unsigned char m2dc;
+    char _2dd[0x23];
+    void* m300;
+    char _308[0x8];
+    void* m310;
+    char _318[0x60];
+    void* m378;
+    unsigned char m380;
+    char _381[0x7];
+    void* m388;
+    void* m390;
+    char _398[0x8];
+    float m3a0;
+    unsigned short m3a4;
+    unsigned short m3a6;
+    unsigned long m3a8;
+    unsigned long m3b0;
+};
+extern char data_1b53ce8;
+extern char data_1c013c0;
+extern char data_1c014f8;
+void C_b7fbb0::f_b7fbb0(void* x1) {
+    sub_001bdb0(x1);
+    m0 = &data_1c013c0;
+    m2d8 = 0;
+    m2dc = 0;
+    m2c0 = nullptr;
+    m2b8 = nullptr;
+    m2b0 = nullptr;
+    m2a8 = nullptr;
+    *(unsigned short*)((char*)this + 733) = 65535;
+    m3a6 = 65535;
+    m3a0 = -1.0f;
+    m3a8 = 0xffff0000bf800000ul;
+    m3b0 = 0xffff0000bf800000ul;
+    unsigned x8_7 = ma4;
+    m2d0 = &data_1c014f8;
+    m300 = nullptr;
+    m310 = nullptr;
+    m380 = 0;
+    m390 = nullptr;
+    m388 = nullptr;
+    m378 = &data_1b53ce8;
+    m3a4 = 0;
+    ma4 = x8_7 | 4097;
+}
+}
+
 }
 // family 0x0b70010 _ZN3per9at_b700108C_b700108f_b70010Ev
 // family 0x0b70320 _ZN3per9at_b703208C_b703208f_b70320Ev
@@ -2113,3 +2176,4 @@ bool f_b7f340(C_b7f340_1* x0, unsigned char p1) noexcept {
 // family 0x0b7f230 _ZN3per9at_b7f2308C_b7f2308f_b7f230Ev
 // family 0x0b7f250 _ZN3per9at_b7f2508C_b7f2508f_b7f250Ev
 // family 0x0b7f340 _ZN3per9at_b7f3408f_b7f340EPNS0_10C_b7f340_1Eh
+// family 0x0b7fbb0 _ZN3per9at_b7fbb08C_b7fbb08f_b7fbb0EPv

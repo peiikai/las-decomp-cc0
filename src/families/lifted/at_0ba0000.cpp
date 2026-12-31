@@ -862,6 +862,109 @@ unsigned long f_ba9650(unsigned long x0, unsigned long x1) {
 }
 }
 
+namespace at_bab590 {
+struct C_bab590;
+struct C_bab590_1;
+struct C_bab590_2;
+struct C_bab590 {
+    virtual void v0();
+    virtual void v1();
+    virtual void v2();
+    virtual void v3();
+    virtual void v4();
+    virtual void v5();
+    virtual void v6();
+    virtual void v7();
+    virtual void v8();
+    virtual void v9();
+    virtual void v10();
+    virtual void v11();
+    virtual void v12();
+    virtual void v13();
+    virtual void v14();
+    virtual void v15();
+    virtual void v16();
+    virtual void v17();
+    virtual void v18();
+    void sub_0bac1e0();
+    void f_bab590();
+    void* m8;
+    void* m10;
+    char _18[0x2e8];
+    C_bab590* m300;
+    void* m308;
+    void* m310;
+    Method m318;
+    void* m328;
+    void* m330;
+    Method m338;
+    Method m348;
+    void* m358;
+    void* m360;
+    char _368[0x8];
+    unsigned char m370;
+    char _371[0x7];
+    void* m378;
+    void* m380;
+};
+struct C_bab590_1 {
+    void sub_03d4220();
+};
+struct C_bab590_2 {
+    void sub_0babb10(void*, void*);
+    char _0[0x8];
+    C_bab590_1* m8;
+};
+void lib_placedv_21(void*, void*) __asm__("placedv:21");
+struct At { void sub_0bac430(); void sub_0bac4f0(); void sub_0bac650(); };
+extern char data_16c67ca;
+extern char data_16d9043;
+void C_bab590::f_bab590() {
+    C_bab590_1* x19_1;
+    C_bab590_1* x21_1;
+    C_bab590_2 fr0;
+    fr0.sub_0babb10(m8, m10);
+    x19_1 = fr0.m8;
+    if (x19_1) {
+        ((Owner*)x19_1)->__add_weak();
+    }
+    x19_1->sub_03d4220();
+    sub_0bac1e0();
+    m300 = this;
+    m308 = nullptr;
+    m310 = nullptr;
+    m318 = (Method)&At::sub_0bac430;
+    m328 = nullptr;
+    m330 = nullptr;
+    m378 = &data_16c67ca;
+    m338 = (Method)&At::sub_0bac4f0;
+    m348 = (Method)&At::sub_0bac650;
+    m358 = nullptr;
+    m360 = nullptr;
+    m370 = 0;
+    m380 = &data_16d9043;
+    auto cw_ = [&]() INLINE {
+        if (x19_1) {
+            ((Owner*)x19_1)->__release_weak();
+        }
+    };
+    Guard<decltype(cw_)> cw{cw_, false};
+    cw.on = true;
+    put<21>(&fr0, this);
+    cw.on = false;
+    x21_1 = fr0.m8;
+    if (x21_1) {
+        ((Owner*)x21_1)->__release_shared();
+    }
+    cw.on = true;
+    v18();
+    cw.on = false;
+    if (x19_1) {
+        ((Owner*)x19_1)->__release_weak();
+    }
+}
+}
+
 namespace at_bab930 {
 struct C_bab930_1;
 struct C_bab930;
@@ -1223,6 +1326,7 @@ void* f_baffd0(C_baffd0_1* x0) {
 // family 0x0ba9550 _ZN3per9at_ba95508C_ba95508f_ba9550Em
 // family 0x0ba9590 _ZN3per9at_ba95908C_ba95908f_ba9590Ev
 // family 0x0ba9650 _ZN3per9at_ba96508f_ba9650Emm
+// family 0x0bab590 _ZN3per9at_bab5908C_bab5908f_bab590Ev
 // family 0x0bab930 _ZN3per9at_bab9308C_bab9308f_bab930Ev
 // family 0x0babed0 _ZN3per9at_babed08C_babed08f_babed0Ev
 // family 0x0bac430 _ZN3per9at_bac4308C_bac4308f_bac430Ev

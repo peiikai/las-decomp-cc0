@@ -615,6 +615,60 @@ void f_d43610(unsigned long x0) {
 }
 }
 
+namespace at_d43680 {
+struct C_d43680;
+struct C_d43680_1;
+struct C_d43680 {
+    void f_d43680();
+    char _0[0x13e8];
+    C_d43680_1* m13e8;
+};
+struct TC_d43680_1 {
+    virtual void v0();
+    virtual void v1();
+};
+struct C_d43680_1 {
+    void* m0;
+    void* m8;
+    void* m10;
+    void* m18;
+    void* m20;
+    unsigned char m28;
+    char _29[0x27];
+    void* m50;
+    void* m58;
+    unsigned long m60;
+    unsigned char m68;
+    char _69[0x3];
+    unsigned m6c;
+    unsigned m70;
+    unsigned m74;
+};
+extern char data_1c1c920;
+void C_d43680::f_d43680() {
+    C_d43680_1* x0_2 = (C_d43680_1*)::operator new(128);
+    x0_2->m0 = &data_1c1c920;
+    x0_2->m28 = 21;
+    x0_2->m18 = nullptr;
+    x0_2->m20 = nullptr;
+    x0_2->m8 = ((char*)&data_1c1c920 + 168);
+    x0_2->m10 = nullptr;
+    x0_2->m58 = nullptr;
+    x0_2->m60 = 0x3f80000000000000ul;
+    x0_2->m50 = nullptr;
+    x0_2->m68 = 0;
+    x0_2->m70 = 0;
+    x0_2->m74 = 0;
+    x0_2->m6c = 0;
+    C_d43680_1* x0_3 = m13e8;
+    m13e8 = x0_2;
+    if (!x0_3) {
+        return;
+    }
+    ((TC_d43680_1*)x0_3)->v1();
+}
+}
+
 namespace at_d43700 {
 struct C_d43700_0;
 struct C_d43700_1;
@@ -988,6 +1042,19 @@ Ld440e8:;
         return;
     }
     ::operator delete(x0_1);
+}
+}
+
+namespace at_d44410 {
+struct C_d44410_0 {
+    char _0[0x1b8c];
+    unsigned m1b8c;
+};
+unsigned f_d44410(unsigned p0, C_d44410_0* x1) {
+    unsigned x8_1 = x1->m1b8c;
+    auto r_3_ = x8_1 >> 24 & 1;
+    x1->m1b8c = x8_1 & 0xfeffffff;
+    return r_3_;
 }
 }
 
@@ -1855,6 +1922,7 @@ Ld4f4e8:;
 // family 0x0d43450 _ZN3per9at_d434508f_d43450Em
 // family 0x0d43530 _ZN3per9at_d435308C_d435308f_d43530Ev
 // family 0x0d43610 _ZN3per9at_d436108f_d43610Em
+// family 0x0d43680 _ZN3per9at_d436808C_d436808f_d43680Ev
 // family 0x0d43700 _ZN3per9at_d437008f_d43700Em
 // family 0x0d43770 _ZN3per9at_d437708f_d43770Em
 // family 0x0d438c0 _ZN3per9at_d438c08f_d438c0EmPv
@@ -1865,6 +1933,7 @@ Ld4f4e8:;
 // family 0x0d43c80 _ZN3per9at_d43c808f_d43c80Em
 // family 0x0d43d50 _ZN3per9at_d43d508C_d43d508f_d43d50Ev
 // family 0x0d44070 _ZN3per9at_d440708C_d440708f_d44070Ev
+// family 0x0d44410 _ZN3per9at_d444108f_d44410EjPNS0_10C_d44410_0E
 // family 0x0d448a0 _ZN3per9at_d448a08f_d448a0EPvPNS0_10C_d448a0_0E
 // family 0x0d44940 _ZN3per9at_d449408f_d44940EPvPNS0_10C_d44940_2E
 // family 0x0d45540 _ZN3per9at_d455408C_d455408f_d45540EPNS0_10C_d45540_2E

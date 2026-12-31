@@ -62,6 +62,7 @@ struct Any; typedef void (Any::*Method)();
 inline INLINE float notSet() { float f; return f; }
 #define fundef notSet()          // a decimal argument the caller does not set
 template<class F> struct Guard { F f; bool on; inline INLINE ~Guard() { if (on) f(); } };
+#include "lib/vec.h"
 
 namespace per {
 namespace at_4d12b0 {
@@ -1009,6 +1010,90 @@ L4de8f0:;
 }
 }
 
+namespace at_4dfaf0 {
+struct C_4dfaf0;
+struct C_4dfaf0_1;
+struct C_4dfaf0_2;
+struct C_4dfaf0_3;
+struct C_4dfaf0_4;
+struct C_4dfaf0_5;
+struct C_4dfaf0_6;
+struct C_4dfaf0 {
+    unsigned f_4dfaf0(C_4dfaf0_6* x1);
+    char _0[0x118];
+    C_4dfaf0_1* m118;
+    unsigned long m120;
+};
+struct C_4dfaf0_1 {
+    char _0[0x8];
+    C_4dfaf0_2* m8;
+};
+struct C_4dfaf0_2 {
+    char _0[0x18];
+    unsigned m18;
+    char _1c[0x4];
+    C_4dfaf0_3* m20;
+};
+struct C_4dfaf0_3 {
+    virtual void v0();
+    virtual void v1();
+    virtual void v2();
+    virtual void v3();
+    virtual void v4();
+    virtual void v5();
+    virtual void v6();
+    virtual C_4dfaf0_4* v7(unsigned);
+    virtual void v8();
+    virtual C_4dfaf0_5* v9(unsigned);
+};
+struct C_4dfaf0_4 {
+    float m0;
+    float m4;
+    float m8;
+    char _c[0x20];
+    unsigned short m2c;
+    char _2e[0x2];
+    unsigned short m30;
+};
+struct C_4dfaf0_5 {
+    float m0;
+    float m4;
+    float m8;
+};
+struct C_4dfaf0_6 {
+    V4 m0;
+};
+[[noreturn]] void lib__ZNKSt3__120__vector_base_commonILb1EE20__throw_out_of_rangeEv(void*) __asm__("_ZNKSt3__120__vector_base_commonILb1EE20__throw_out_of_rangeEv");
+unsigned C_4dfaf0::f_4dfaf0(C_4dfaf0_6* x1) {
+    unsigned x0_9;
+    C_4dfaf0_1* x8_1 = m118;
+    if ((unsigned long)((long)(m120 - (unsigned long)x8_1) >> 3) <= 1) {
+        lib__ZNKSt3__120__vector_base_commonILb1EE20__throw_out_of_rangeEv(&m118);
+    } else {
+        C_4dfaf0_2* x21_1 = x8_1->m8;
+        C_4dfaf0_3* x0_1 = x21_1->m20;
+        unsigned x1_1 = x21_1->m18;
+        unsigned x22_1 = x0_1->v7(x1_1)->m2c;
+        C_4dfaf0_3* x0_3 = x21_1->m20;
+        unsigned x1_2 = x21_1->m18;
+        C_4dfaf0_4* x0_4 = x0_3->v7(x1_2);
+        if (x22_1 != 0) {
+            C_4dfaf0_3* x0_5 = x21_1->m20;
+            unsigned x1_3 = x21_1->m18;
+            unsigned x1_4 = x0_5->v7(x1_3)->m30;
+            C_4dfaf0_3* x0_7 = x21_1->m20;
+            C_4dfaf0_5* x0_8 = x0_7->v9(x1_4);
+            V4 q1_3 = vOne(x0_4->m4 + x0_8->m4 + -0.20000000298023224f);
+            x0_9 = 1;
+            x1->m0 = vMix(vMix(vMix(vMake(0.0f, 0.0f, 0.0f, 0.0f), vOne(x0_4->m0 + x0_8->m0), 4, 1, 2, 3), q1_3, 0, 4, 2, 3), vOne(x0_4->m8 + x0_8->m8), 0, 1, 4, 3);
+        } else {
+            x0_9 = 0;
+        }
+        return x0_9;
+    }
+}
+}
+
 }
 // family 0x04d12b0 _ZN3per9at_4d12b08C_4d12b08f_4d12b0Ev
 // family 0x04d33a0 _ZN3per9at_4d33a08C_4d33a08f_4d33a0Ev
@@ -1026,3 +1111,4 @@ L4de8f0:;
 // family 0x04de0c0 _ZN3per9at_4de0c08C_4de0c08f_4de0c0Eb
 // family 0x04de1c0 _ZN3per9at_4de1c08C_4de1c08f_4de1c0Ev
 // family 0x04de880 _ZN3per9at_4de8808C_4de8808f_4de880EPNS0_10C_4de880_5E
+// family 0x04dfaf0 _ZN3per9at_4dfaf08C_4dfaf08f_4dfaf0EPNS0_10C_4dfaf0_6E

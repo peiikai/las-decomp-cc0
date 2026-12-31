@@ -502,6 +502,85 @@ void C_4f6dc0::f_4f6dc0(unsigned p1, unsigned p2, C_4f6dc0_1* x3) {
 }
 }
 
+namespace at_4f7300 {
+struct C_4f7300;
+struct C_4f7300_1;
+struct C_4f7300 {
+    unsigned f_4f7300();
+    char _0[0x1000];
+    C_4f7300_1* m1000;
+    char _1008[0x460];
+    short m1468;
+    char _146a[0x8a];
+    unsigned m14f4;
+    float m14f8;
+};
+struct C_4f7300_1 {
+    virtual void v0();
+    virtual void v1();
+    virtual void v2();
+    virtual void v3();
+    virtual void v4();
+    virtual void v5();
+    virtual void v6();
+    virtual void v7();
+    virtual void v8();
+    virtual void v9();
+    virtual void v10();
+    virtual void v11();
+    virtual void v12();
+    virtual void v13();
+    virtual void v14();
+    virtual void v15();
+    virtual void v16();
+    virtual void v17();
+    virtual void v18();
+    virtual void v19();
+    virtual void v20();
+    virtual void v21();
+    virtual void v22();
+    virtual bool v23(unsigned);
+    virtual void v24();
+    virtual float v25();
+};
+unsigned C_4f7300::f_4f7300() {
+    C_4f7300_1* x0_1;
+    C_4f7300_1* x0_2;
+    unsigned x0_4;
+    unsigned long x8_1;
+    x8_1 = (unsigned)m1468;
+    if (x8_1 == 1) {
+        goto L4f7358;
+    }
+n1:;
+    if (x8_1 != 0) {
+        goto L4f7378;
+    }
+n2:;
+    x0_1 = m1000;
+    if (!(x0_1->v25() >= 13.0f)) {
+        goto L4f7378;
+    }
+n3:;
+    m14f4 = 0;
+    m14f8 = 0.15f;
+    m1468 = 1;
+    goto L4f7378;
+L4f7358:;
+    x0_2 = m1000;
+    if (!x0_2->v23(0)) {
+        goto L4f7378;
+    }
+n4:;
+    x0_4 = 1;
+    goto L4f737c;
+L4f7378:;
+    x0_4 = 0;
+L4f737c:;
+    return x0_4;
+}
+}
+
 namespace at_4f77d0 {
 struct C_4f77d0;
 struct C_4f77d0_1;
@@ -599,6 +678,65 @@ LOCAL void f_4f8620(C_4f8620_0* x0, unsigned long x1, void* x2, void* x3) {
         cw.on = false;
     }
     sub_04e3340(x19_1);
+}
+}
+
+namespace at_4fc230 {
+struct C_4fc230_1;
+struct C_4fc230;
+struct C_4fc230_1 {
+};
+struct C_4fc230 {
+    void sub_04fc2f0(unsigned);
+    void f_4fc230(unsigned long x1);
+    void* m0;
+    char _8[0x9a];
+    unsigned short ma2;
+    unsigned short ma4;
+    char _a6[0xf4a];
+    void* mff0;
+    unsigned mff8;
+    unsigned short mffc;
+    unsigned char mffe;
+    char _fff[0x21];
+    void* m1020;
+    char _1028[0x8];
+    void* m1030;
+    char _1038[0x270];
+    void* m12a8;
+    unsigned short m12b0;
+    char _12b2[0x6];
+    C_4fc230_1 m12b8;
+    char _12b9[0x147];
+    unsigned short m1400;
+    unsigned char m1402;
+    char _1403[0xd];
+    Wide m1410;
+    unsigned short m1420;
+};
+extern char data_1b6f7d0;
+extern char data_1b92888;
+extern char data_1b929e8;
+void C_4fc230::f_4fc230(unsigned long x1) {
+    sub_04fc2f0((unsigned)x1);
+    mffc = 65280;
+    unsigned x8_2 = ma4;
+    mffe = 255;
+    m0 = &data_1b92888;
+    unsigned x9_5 = ma2;
+    ma2 = x9_5 | 16;
+    mff8 = 0;
+    ma4 = x8_2 | 259;
+    mff0 = &data_1b929e8;
+    m12a8 = &data_1b6f7d0;
+    m1020 = nullptr;
+    m1030 = nullptr;
+    m12b0 = 0;
+    (unsigned long)__builtin_memset(&m12b8, 0, 328);
+    m1400 = 4;
+    m1402 = 0;
+    put16(m1410, *(Wide*)&nn::util::Vector3f::ConstantZero);
+    m1420 = 0;
 }
 }
 
@@ -767,8 +905,10 @@ L4ffeec:;
 // family 0x04f6d40 _ZN3per9at_4f6d408C_4f6d408f_4f6d40Ev
 // family 0x04f6d80 _ZN3per9at_4f6d808C_4f6d808f_4f6d80Ev
 // family 0x04f6dc0 _ZN3per9at_4f6dc08C_4f6dc08f_4f6dc0EjjPNS0_10C_4f6dc0_1E
+// family 0x04f7300 _ZN3per9at_4f73008C_4f73008f_4f7300Ev
 // family 0x04f77d0 _ZN3per9at_4f77d08C_4f77d08f_4f77d0Ev
 // family 0x04f8620 _ZN3per9at_4f86208f_4f8620EPNS0_10C_4f8620_0EmPvS3_
+// family 0x04fc230 _ZN3per9at_4fc2308C_4fc2308f_4fc230Em
 // family 0x04fea90 _ZN3per9at_4fea908C_4fea908f_4fea90Ev
 // family 0x04ffe60 _ZN3per9at_4ffe608f_4ffe60EPv
 // family 0x04ffea0 _ZN3per9at_4ffea08f_4ffea0EPNS0_10C_4ffea0_2Eh

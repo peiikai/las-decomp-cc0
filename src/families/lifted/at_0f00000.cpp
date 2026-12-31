@@ -2602,6 +2602,63 @@ void C_f0e2f0::f_f0e2f0() {
 }
 }
 
+namespace at_f0e6d0 {
+struct C_f0e6d0;
+struct C_f0e6d0_1;
+struct C_f0e6d0_2;
+struct C_f0e6d0_3;
+struct C_f0e6d0_4;
+struct C_f0e6d0_5;
+struct C_f0e6d0_6;
+struct C_f0e6d0 {
+    void f_f0e6d0(C_f0e6d0_4* x1);
+    char _0[0x8];
+    C_f0e6d0_1* m8;
+};
+struct C_f0e6d0_1 {
+    char _0[0x7a9e];
+    unsigned char m7a9e;
+};
+struct C_f0e6d0_2 {
+    virtual void v0();
+    virtual void v1();
+    virtual void v2();
+    virtual void v3();
+    virtual void v4();
+    virtual void v5();
+    virtual void v6();
+    virtual void v7();
+    virtual void v8();
+    virtual C_f0e6d0_5* v9(void*);
+    char _8[0xe0];
+    C_f0e6d0_3* me8;
+};
+struct C_f0e6d0_3 {
+    char _0[0x58];
+    unsigned char m58;
+};
+struct C_f0e6d0_4 {
+    C_f0e6d0_2* m0;
+};
+struct C_f0e6d0_5 {
+    char _0[0x18];
+    C_f0e6d0_6* m18;
+};
+struct C_f0e6d0_6 {
+    char _0[0x59];
+    unsigned char m59;
+};
+void C_f0e6d0::f_f0e6d0(C_f0e6d0_4* x1) {
+    C_f0e6d0_1* x20_1 = m8;
+    C_f0e6d0_2* x0_1 = x1->m0;
+    if (x0_1->v9(x1)->m18->m59 != 0) {
+        unsigned long x8_6 = x20_1->m7a9e;
+        C_f0e6d0_3* x9_2 = x1->m0->me8;
+        x9_2->m58 = x9_2->m58 & 254 | (unsigned)x8_6;
+    }
+}
+}
+
 namespace at_f0f140 {
 struct C_f0f140;
 struct C_f0f140_1;
@@ -2682,4 +2739,5 @@ void C_f0f140::f_f0f140() {
 // family 0x0f0e180 _ZN3per9at_f0e1808C_f0e1808f_f0e180Ev
 // family 0x0f0e1d0 _ZN3per9at_f0e1d08C_f0e1d08f_f0e1d0Ev
 // family 0x0f0e2f0 _ZN3per9at_f0e2f08C_f0e2f08f_f0e2f0Ev
+// family 0x0f0e6d0 _ZN3per9at_f0e6d08C_f0e6d08f_f0e6d0EPNS0_10C_f0e6d0_4E
 // family 0x0f0f140 _ZN3per9at_f0f1408C_f0f1408f_f0f140Ev

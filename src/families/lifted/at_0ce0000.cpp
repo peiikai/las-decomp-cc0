@@ -1780,6 +1780,103 @@ float C_cea480::f_cea480() {
 }
 }
 
+namespace at_cea4e0 {
+struct C_cea4e0_3;
+struct C_cea4e0;
+struct C_cea4e0_1;
+struct C_cea4e0_2;
+struct C_cea4e0_3 {
+    void sub_0ce9c50(unsigned);
+};
+struct C_cea4e0 {
+    virtual void v0();
+    virtual void v1();
+    virtual void v2();
+    virtual void v3();
+    virtual void v4();
+    virtual void v5();
+    virtual void v6();
+    virtual void v7();
+    virtual void v8();
+    virtual void v9();
+    virtual void v10();
+    virtual void v11();
+    virtual void v12();
+    virtual void v13();
+    virtual void v14();
+    virtual void v15();
+    virtual void v16();
+    virtual void v17();
+    virtual void v18();
+    virtual void v19();
+    virtual void v20();
+    virtual void v21();
+    virtual void v22();
+    virtual void v23();
+    virtual void v24();
+    virtual void v25();
+    virtual void v26();
+    virtual void v27();
+    virtual void v28();
+    virtual void v29();
+    virtual void v30();
+    virtual void v31();
+    virtual void v32();
+    virtual void v33();
+    virtual void v34();
+    virtual void v35();
+    virtual void v36();
+    virtual void v37();
+    virtual void v38();
+    virtual void v39();
+    virtual bool v40();
+    void f_cea4e0();
+    char _8[0x2a8];
+    C_cea4e0_3 m2b0;
+    char _2b1[0xff];
+    float m3b0;
+    char _3b4[0x4];
+    C_cea4e0_1* m3b8;
+    char _3c0[0x18];
+    unsigned long m3d8;
+};
+struct C_cea4e0_1 {
+    C_cea4e0_1* m0;
+};
+struct C_cea4e0_2 {
+    float m0;
+};
+extern C_cea4e0_2 data_1cc6e88;
+void C_cea4e0::f_cea4e0() {
+    unsigned long x9_1;
+    if (v40()) {
+        float s0_1 = data_1cc6e88.m0;
+        float s0_2 = m3b0 - s0_1;
+        m3b0 = s0_2;
+        if (s0_2 < 0.0f) {
+            m3b0 = 0;
+            C_cea4e0_1* x8_4 = m3b8;
+            if (x8_4) {
+                x9_1 = 0;
+                do {
+                    x8_4 = x8_4->m0;
+                    x9_1 = x9_1 + 1;
+                } while (x8_4);
+            } else {
+                x9_1 = 0;
+            }
+            if (x9_1 < m3d8) {
+                m2b0.sub_0ce9c50(2);
+                return;
+            }
+            return;
+        }
+        return;
+    }
+    m2b0.sub_0ce9c50(0);
+}
+}
+
 namespace at_cea590 {
 struct C_cea590_1;
 struct C_cea590;
@@ -2502,6 +2599,7 @@ unsigned C_cee510::f_cee510() {
 // family 0x0cea3b0 _ZN3per9at_cea3b08C_cea3b08f_cea3b0Ev
 // family 0x0cea440 _ZN3per9at_cea4408C_cea4408f_cea440Ev
 // family 0x0cea480 _ZN3per9at_cea4808C_cea4808f_cea480Ev
+// family 0x0cea4e0 _ZN3per9at_cea4e08C_cea4e08f_cea4e0Ev
 // family 0x0cea590 _ZN3per9at_cea5908C_cea5908f_cea590Ev
 // family 0x0ceae20 _ZN3per9at_ceae208C_ceae208f_ceae20Ev
 // family 0x0ceb000 _ZN3per9at_ceb0008C_ceb0008f_ceb000Ev

@@ -1727,6 +1727,62 @@ La6c64c:;
 }
 }
 
+namespace at_a6c820 {
+struct C_a6c820_2;
+struct C_a6c820;
+struct C_a6c820_1;
+struct C_a6c820_2 {
+};
+struct C_a6c820 {
+    void f_a6c820();
+    void* m0;
+    void* m8;
+    void* m10;
+    void* m18;
+    void* m20;
+    C_a6c820_1* m28;
+    void* m30;
+    unsigned long m38;
+    C_a6c820_2 m40;
+    char _41[0x1f];
+    unsigned char m60;
+    char _61[0x7];
+    void* m68;
+};
+struct C_a6c820_1 {
+    void sub_00b0b60() noexcept;
+};
+void lib__ZNSt3__115recursive_mutexC1Ev(void*) __asm__("_ZNSt3__115recursive_mutexC1Ev");
+extern char data_1b59608;
+extern char data_1b59650;
+extern char data_1b59698;
+extern char data_1b596b0;
+extern char data_1bf18c8;
+void C_a6c820::f_a6c820() {
+    m0 = &data_1bf18c8;
+    m10 = &data_1b59698;
+    m68 = ((char*)&data_1bf18c8 + 88);
+    m8 = &data_1b59608;
+    m18 = &m8;
+    m28 = nullptr;
+    m30 = nullptr;
+    m20 = &m28;
+    m38 = 0x100000001ul;
+    auto cw_ = [&]() INLINE {
+        m28->sub_00b0b60();
+        m8 = &data_1b59650;
+        m10 = &data_1b59698;
+        m18 = nullptr;
+    };
+    Guard<decltype(cw_)> cw{cw_, false};
+    cw.on = true;
+    lib__ZNSt3__115recursive_mutexC1Ev(&m40);
+    cw.on = false;
+    m8 = &data_1b596b0;
+    m60 = 0;
+}
+}
+
 namespace at_a6c940 {
 struct C_a6c940;
 struct C_a6c940_1;
@@ -2036,6 +2092,7 @@ void C_a6fcd0::f_a6fcd0() {
 // family 0x0a6bb50 _ZN3per9at_a6bb508C_a6bb508f_a6bb50Ev
 // family 0x0a6c590 _ZN3per9at_a6c5908C_a6c5908f_a6c590Ev
 // family 0x0a6c5d0 _ZN3per9at_a6c5d08C_a6c5d08f_a6c5d0EPNS0_10C_a6c5d0_4E
+// family 0x0a6c820 _ZN3per9at_a6c8208C_a6c8208f_a6c820Ev
 // family 0x0a6c940 _ZN3per9at_a6c9408C_a6c9408f_a6c940Ev
 // family 0x0a6c9c0 _ZN3per9at_a6c9c08f_a6c9c0EPNS0_10C_a6c9c0_1E
 // family 0x0a6ca00 _ZN3per9at_a6ca008f_a6ca00EPNS0_10C_a6ca00_0E

@@ -62,6 +62,10 @@ struct Any; typedef void (Any::*Method)();
 inline INLINE float notSet() { float f; return f; }
 #define fundef notSet()          // a decimal argument the caller does not set
 template<class F> struct Guard { F f; bool on; inline INLINE ~Guard() { if (on) f(); } };
+#define IMPORT __attribute__((visibility("default")))
+namespace nn { namespace util {
+IMPORT void ConvertCharacterUtf8ToUtf32(unsigned int*, char const*) noexcept;
+}}
 
 namespace per {
 namespace at_1120f70 {
@@ -346,6 +350,64 @@ void C_1126b50::f_1126b50(void* x1, void* x2, unsigned p3) {
 }
 }
 
+namespace at_1126d00 {
+struct C_1126d00_0;
+struct C_1126d00_1;
+struct C_1126d00_2;
+struct C_1126d00_5;
+struct C_1126d00_3;
+struct C_1126d00_4;
+struct C_1126d00_0 {
+    unsigned m0;
+};
+struct C_1126d00_1 {
+    unsigned m0;
+};
+struct C_1126d00_2 {
+    C_1126d00_3* m0;
+};
+struct C_1126d00_5 {
+};
+struct C_1126d00_3 {
+    unsigned char m0;
+    char _1[0x3];
+    unsigned short m4;
+    char _6[0x6];
+    C_1126d00_5 mc;
+};
+struct C_1126d00_4 {
+    unsigned char m0;
+};
+void lib__ZN2nn4util30PickOutCharacterFromUtf8StringEPcPPKc(void*, void*, void*) noexcept __asm__("_ZN2nn4util30PickOutCharacterFromUtf8StringEPcPPKc");
+void* f_1126d00(void* x0, C_1126d00_4* x1, C_1126d00_3* x2) {
+    unsigned x8_6;
+    unsigned frc_; C_1126d00_0& frc = *(C_1126d00_0*)&frc_;
+    unsigned fr8_; C_1126d00_1& fr8 = *(C_1126d00_1*)&fr8_;
+    C_1126d00_2 fr0;
+    fr0.m0 = x2;
+    frc.m0 = 0;
+    lib__ZN2nn4util30PickOutCharacterFromUtf8StringEPcPPKc(&frc, &fr0, x2);
+    fr8.m0 = 0;
+    nn::util::ConvertCharacterUtf8ToUtf32((unsigned int*)&fr8, (char const*)&frc);
+    if ((fr8.m0 | 1) == 15) {
+        if ((x2->m0 & 0xfffffffe & 255) == 14 && x2) {
+            x8_6 = x2->m4;
+            if (x8_6 != 0) {
+                x8_6 = 0;
+            } else {
+                fr0.m0 = (C_1126d00_3*)&x2->mc;
+            }
+L1126d78:;
+            x1->m0 = x8_6;
+        }
+    } else {
+        x8_6 = 1;
+        goto L1126d78;
+    }
+    return fr0.m0;
+}
+}
+
 namespace at_11270c0 {
 struct C_11270c0_0;
 struct C_11270c0_2;
@@ -423,5 +485,6 @@ void C_112a940::f_112a940(unsigned p1) {
 // family 0x11269f0 _ZN3per10at_11269f09f_11269f0Ev
 // family 0x1126b40 _ZN3per10at_1126b409C_1126b409f_1126b40EPvS2_
 // family 0x1126b50 _ZN3per10at_1126b509C_1126b509f_1126b50EPvS2_j
+// family 0x1126d00 _ZN3per10at_1126d009f_1126d00EPvPNS0_11C_1126d00_4EPNS0_11C_1126d00_3E
 // family 0x11270c0 _ZN3per10at_11270c09f_11270c0EPvPNS0_11C_11270c0_0EPNS0_11C_11270c0_1E
 // family 0x112a940 _ZN3per10at_112a9409C_112a9409f_112a940Ej

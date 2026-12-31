@@ -62,6 +62,7 @@ struct Any; typedef void (Any::*Method)();
 inline INLINE float notSet() { float f; return f; }
 #define fundef notSet()          // a decimal argument the caller does not set
 template<class F> struct Guard { F f; bool on; inline INLINE ~Guard() { if (on) f(); } };
+#include "lib/vec.h"
 #include "actor/single.h"
 #include "actor/copies.h"
 #include "actor/steps.h"
@@ -1390,6 +1391,43 @@ Lcfc780:;
 }
 }
 
+namespace at_cfca10 {
+struct C_cfca10_2;
+struct C_cfca10;
+struct C_cfca10_1;
+struct C_cfca10_2 {
+    void sub_0cf2020(unsigned);
+};
+struct C_cfca10 {
+    void f_cfca10(C_cfca10_1* x1, bool p2);
+    char _0[0xff0];
+    C_cfca10_2 mff0;
+    char _ff1[0x6c3];
+    float m16b4;
+    char _16b8[0x47];
+    unsigned char m16ff;
+    char _1700[0x1];
+    unsigned char m1701;
+};
+struct C_cfca10_1 {
+    char _0[0x14];
+    float m14;
+    char _18[0x8];
+    V4 m20;
+};
+void C_cfca10::f_cfca10(C_cfca10_1* x1, bool p2) {
+    if (m1701 == 0 || m16ff != 0) {
+        return;
+    }
+    m1701 = 0;
+    V4 q0_1 = x1->m20;
+    if (vGet((p2 ? vNeg(q0_1) : q0_1), 1) <= 0.5f || !(x1->m14 - m16b4 >= 1.0f)) {
+        return;
+    }
+    mff0.sub_0cf2020(7);
+}
+}
+
 namespace at_cff0a0 {
 struct C_cff0a0;
 struct C_cff0a0_1;
@@ -1526,5 +1564,6 @@ LOCAL void C_cffbf0::f_cffbf0(C_cffbf0_2* x1, C_cffbf0_3* x2) {
 // family 0x0cfa0d0 _ZN3per9at_cfa0d08f_cfa0d0EPvPNS0_10C_cfa0d0_2E
 // family 0x0cfb0e0 _ZN3per9at_cfb0e08C_cfb0e08f_cfb0e0Ev
 // family 0x0cfc690 _ZN3per9at_cfc6908C_cfc6908f_cfc690Ej
+// family 0x0cfca10 _ZN3per9at_cfca108C_cfca108f_cfca10EPNS0_10C_cfca10_1Eb
 // family 0x0cff0a0 _ZN3per9at_cff0a08C_cff0a08f_cff0a0Ev
 // family 0x0cffbf0 _ZN3per9at_cffbf08C_cffbf08f_cffbf0EPNS0_10C_cffbf0_2EPNS0_10C_cffbf0_3E

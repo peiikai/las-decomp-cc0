@@ -1354,6 +1354,76 @@ void C_5d720::f_5d720() {
 }
 }
 
+namespace at_5e230 {
+struct C_5e230 {
+    void* sub_001bdb0(void*);
+    void* f_5e230(void* x1);
+    void* m0;
+    char _8[0x9c];
+    unsigned short ma4;
+    char _a6[0x202];
+    void* m2a8;
+    void* m2b0;
+    void* m2b8;
+    void* m2c0;
+    void* m2c8;
+    void* m2d0;
+    char _2d8[0x8];
+    void* m2e0;
+    unsigned m2e8;
+    unsigned char m2ec;
+    char _2ed[0x23];
+    void* m310;
+    char _318[0x8];
+    void* m320;
+    char _328[0x90];
+    void* m3b8;
+    unsigned char m3c0;
+    char _3c1[0x7];
+    void* m3c8;
+    void* m3d0;
+    void* m3d8;
+    unsigned long m3e0;
+    unsigned char m3e8;
+    char _3e9[0x7];
+    void* m3f0;
+    void* m3f8;
+    unsigned char m400;
+};
+extern char data_1b53630;
+extern char data_1b537a0;
+extern char data_1b537d0;
+void* C_5e230::f_5e230(void* x1) {
+    void* x0_1 = sub_001bdb0(x1);
+    m0 = &data_1b53630;
+    m2e8 = 0;
+    m2ec = 0;
+    m2d0 = nullptr;
+    m2c8 = nullptr;
+    m2c0 = nullptr;
+    m2b8 = nullptr;
+    m2b0 = nullptr;
+    m2a8 = nullptr;
+    *(unsigned short*)((char*)this + 749) = 65535;
+    m2e0 = &data_1b537a0;
+    m3b8 = &data_1b537d0;
+    m3e0 = 0xffff0000bf800000ul;
+    m310 = nullptr;
+    m320 = nullptr;
+    m3c0 = 0;
+    m3d8 = nullptr;
+    m3d0 = nullptr;
+    unsigned x8_11 = ma4 | 129;
+    m3c8 = nullptr;
+    m3e8 = 0;
+    m400 = 0;
+    m3f8 = nullptr;
+    m3f0 = nullptr;
+    ma4 = x8_11;
+    return x0_1;
+}
+}
+
 namespace at_5f060 {
 struct C_5f060 {
     void sub_001de40();
@@ -1516,6 +1586,7 @@ void C_5fa70::f_5fa70() {
 // family 0x005c710 _ZN3per8at_5c7107C_5c7107f_5c710Ev
 // family 0x005ce50 _ZN3per8at_5ce507C_5ce507f_5ce50Ev
 // family 0x005d720 _ZN3per8at_5d7207C_5d7207f_5d720Ev
+// family 0x005e230 _ZN3per8at_5e2307C_5e2307f_5e230EPv
 // family 0x005f060 _ZN3per8at_5f0607C_5f0607f_5f060Ev
 // family 0x005f8d0 _ZN3per8at_5f8d07C_5f8d07f_5f8d0Ev
 // family 0x005f910 _ZN3per8at_5f9107C_5f9107f_5f910Ev

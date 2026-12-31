@@ -664,6 +664,59 @@ L93bdd0:;
 }
 }
 
+namespace at_93bfe0 {
+struct C_93bfe0;
+struct C_93bfe0_1;
+struct C_93bfe0_2;
+struct C_93bfe0_3;
+struct C_93bfe0 {
+    void sub_093ddc0(void*, void*, void*);
+    void f_93bfe0(C_93bfe0_2* x1, void* x2, C_93bfe0_3* x3);
+    void* m0;
+    void* m8;
+};
+struct C_93bfe0_1 {
+    void sub_093be80(void*);
+    void* m0;
+    Owner* m8;
+};
+struct C_93bfe0_2 {
+    char _0[0x88];
+    void* m88;
+};
+struct C_93bfe0_3 {
+    void* m0;
+};
+void C_93bfe0::f_93bfe0(C_93bfe0_2* x1, void* x2, C_93bfe0_3* x3) {
+    Owner* x19_2;
+    C_93bfe0_1 fr0;
+    if (!x1->m88) {
+        m0 = nullptr;
+        m8 = nullptr;
+    } else if (!x3->m0) {
+        m0 = nullptr;
+        m8 = nullptr;
+    } else {
+        fr0.sub_093be80(x1);
+        {
+        auto c3_ = [&]() INLINE {
+            Owner* x20_2e = fr0.m8;
+            if (x20_2e) {
+                x20_2e->__release_shared();
+            }
+        };
+        Guard<decltype(c3_)> c3{c3_, true};
+        sub_093ddc0(fr0.m0, x2, x3);
+        c3.on = false;
+        }
+        x19_2 = fr0.m8;
+        if (x19_2) {
+            x19_2->__release_shared();
+        }
+    }
+}
+}
+
 namespace at_93d7d0 {
 struct C_93d7d0;
 struct C_93d7d0_1;
@@ -1025,6 +1078,7 @@ void f_93fd50(void* x0, void* x1, unsigned p2) {
 // family 0x093b430 _ZN3per9at_93b4308f_93b430EPvPNS0_10C_93b430_2E
 // family 0x093b4d0 _ZN3per9at_93b4d08C_93b4d08f_93b4d0Ev
 // family 0x093bd50 _ZN3per9at_93bd508C_93bd508f_93bd50Ev
+// family 0x093bfe0 _ZN3per9at_93bfe08C_93bfe08f_93bfe0EPNS0_10C_93bfe0_2EPvPNS0_10C_93bfe0_3E
 // family 0x093d7d0 _ZN3per9at_93d7d08C_93d7d08f_93d7d0EPv
 // family 0x093db90 _ZN3per9at_93db908C_93db908f_93db90EPNS0_10C_93db90_1EPv
 // family 0x093e730 _ZN3per9at_93e7308C_93e7308f_93e730EPvPNS0_10C_93e730_1E

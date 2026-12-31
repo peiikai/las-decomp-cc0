@@ -1616,6 +1616,88 @@ unsigned C_95e6a0::f_95e6a0() {
 }
 }
 
+namespace at_95e860 {
+struct C_95e860;
+struct C_95e860_1;
+struct C_95e860_2;
+struct C_95e860_3;
+struct C_95e860_4;
+struct C_95e860_5;
+struct C_95e860 {
+    void f_95e860(C_95e860_4* x1, C_95e860_5* x2);
+    char _0[0x8];
+    C_95e860_3* m8;
+};
+struct C_95e860_1 {
+    virtual void v0();
+    virtual void v1();
+    virtual void v2();
+    virtual void v3();
+    virtual void v4();
+    virtual void v5();
+    virtual void v6();
+    virtual void v7();
+    virtual void v8();
+    virtual void v9(float);
+};
+struct C_95e860_2 {
+    char _0[0xa0];
+    unsigned long ma0;
+    char _a8[0x10];
+    unsigned mb8;
+};
+struct C_95e860_3 {
+    char _0[0x1b8];
+    C_95e860_2* m1b8;
+    Owner* m1c0;
+};
+struct C_95e860_4 {
+    int m0;
+};
+struct C_95e860_5 {
+    unsigned m0;
+};
+void C_95e860::f_95e860(C_95e860_4* x1, C_95e860_5* x2) {
+    C_95e860_1* x0_1;
+    Owner* x19_1;
+    unsigned x20_1;
+    unsigned long x21_1;
+    C_95e860_2* x22_1;
+    bool x23_1;
+    C_95e860_3* x8_1;
+    x8_1 = m8;
+    x21_1 = (long)x1->m0;
+    x20_1 = x2->m0;
+    x22_1 = x8_1->m1b8;
+    x19_1 = x8_1->m1c0;
+    if (x19_1) {
+        x19_1->__add_shared();
+        x19_1->__add_shared();
+    }
+    x23_1 = isAlive((const void*)x22_1);
+    if (x19_1) {
+        x19_1->__release_shared();
+    }
+    if (x23_1 && (int)x22_1->mb8 > (int)x21_1 && !(x21_1 >> 31 & 1)) {
+        x0_1 = *(C_95e860_1**)((char*)x22_1->ma0 + (x21_1 << 3));
+        if (x0_1) {
+            auto cw_ = [&]() INLINE {
+                if (x19_1) {
+                    x19_1->__release_shared();
+                }
+            };
+            Guard<decltype(cw_)> cw{cw_, false};
+            cw.on = true;
+            x0_1->v9((float)(int)x20_1);
+            cw.on = false;
+        }
+    }
+    if (x19_1) {
+        x19_1->__release_shared();
+    }
+}
+}
+
 namespace at_95f900 {
 struct C_95f900;
 struct C_95f900_1;
@@ -1686,4 +1768,5 @@ unsigned C_95f900::f_95f900() {
 // family 0x095d5c0 _ZN3per9at_95d5c08C_95d5c08f_95d5c0Ev
 // family 0x095dbb0 _ZN3per9at_95dbb08C_95dbb08f_95dbb0Ev
 // family 0x095e6a0 _ZN3per9at_95e6a08C_95e6a08f_95e6a0Ev
+// family 0x095e860 _ZN3per9at_95e8608C_95e8608f_95e860EPNS0_10C_95e860_4EPNS0_10C_95e860_5E
 // family 0x095f900 _ZN3per9at_95f9008C_95f9008f_95f900Ev

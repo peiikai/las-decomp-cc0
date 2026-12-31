@@ -1,4 +1,4 @@
-// build: lto ../actor/held.cpp
+// build: lto ../actor/angles.cpp ../actor/held.cpp
 // Functions lifted from machine code. Written by tools/lift.py; see there what is known about names (nothing) and layouts (what is used).
 // flags: -g
 #include <memory>
@@ -63,8 +63,9 @@ struct Any; typedef void (Any::*Method)();
 inline INLINE float notSet() { float f; return f; }
 #define fundef notSet()          // a decimal argument the caller does not set
 template<class F> struct Guard { F f; bool on; inline INLINE ~Guard() { if (on) f(); } };
-#include "lib/vec.h"
+#include "actor/angle_calls.h"
 #include "actor/length.h"
+#include "actor/random.h"
 #include "actor/held.h"
 #include "actor/place_of.h"
 #define IMPORT __attribute__((visibility("default")))
@@ -378,6 +379,57 @@ __attribute__((used)) void C_29e4c0::f_29e4c0() noexcept {
 }
 }
 
+namespace at_2b2b60 {
+struct C_2b2b60;
+struct C_2b2b60_1;
+struct C_2b2b60_2;
+struct C_2b2b60 {
+    void sub_02b2fa0(unsigned);
+    void sub_02b3030(unsigned);
+    void f_2b2b60(bool p1, V4 q0);
+    char _0[0x80];
+    C_2b2b60_2* m80;
+    char _88[0x18];
+    unsigned short ma0;
+    char _a2[0x13ea];
+    unsigned m148c;
+    char _1490[0x16f0];
+    unsigned char m2b80;
+};
+struct C_2b2b60_1 {
+    V4 m0;
+};
+struct C_2b2b60_2 {
+    void sub_0fb73c0(void*);
+};
+float lib_atan2f(float, float) noexcept __asm__("atan2f");
+__attribute__((used)) void C_2b2b60::f_2b2b60(bool p1, V4 q0) {
+    C_2b2b60_1 fr10;
+    V4 q2_2 = (p1 ? vNeg(q0) : q0);
+    if (vGet(q2_2, 1) <= 0.5f) {
+        float s8_1 = vGet(q2_2, 2);
+        unsigned long x8_4 = (long)(atan2f(vGet(q2_2, 0), s8_1) * 2147483648.0f / 3.1415927410125732f);
+        unsigned t4 = m148c + 0x80000001;
+        unsigned t5 = (unsigned)x8_4;
+        unsigned x8_5 = t4 - t5;
+        if (((int)(t4 - t5) < 0 ? -x8_5 : x8_5) <= 715827903) {
+            unsigned long x9_7 = (long)(atan2f(vGet(q2_2, 0), s8_1) * 2147483648.0f / 3.1415927410125732f);
+            unsigned x8_14 = ((randomNext() & 1) != 0 ? 0xffffffff20000000ul : 0xe0000000) + (unsigned)x9_7;
+            m148c = x8_14;
+            fr10.m0 = vFromAngles(0.0f, (float)x8_14 * 1.462918119976564e-09f, 0.0f);
+            C_2b2b60_2* x0_1 = m80;
+            if (x0_1) {
+                x0_1->sub_0fb73c0(&fr10);
+            }
+            if (ma0 != 109) {
+                sub_02b2fa0(m2b80);
+            }
+            sub_02b3030(randomNext() & 1);
+        }
+    }
+}
+}
+
 namespace at_2d8700 {
 struct C_2d8700;
 struct C_2d8700_1;
@@ -415,4 +467,5 @@ __attribute__((used)) void C_2d8700::f_2d8700() {
 // family 0x025c930 _ZN3per9at_25c9308C_25c9308f_25c930EPNS0_10C_25c930_4EPNS0_10C_25c930_5EfDv4_f
 // family 0x025d300 _ZN3per9at_25d3008C_25d3008f_25d300EPNS0_10C_25d300_4EPNS0_10C_25d300_5EfDv4_f
 // family 0x029e4c0 _ZN3per9at_29e4c08C_29e4c08f_29e4c0Ev
+// family 0x02b2b60 _ZN3per9at_2b2b608C_2b2b608f_2b2b60EbDv4_f
 // family 0x02d8700 _ZN3per9at_2d87008C_2d87008f_2d8700Ev

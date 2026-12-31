@@ -1886,6 +1886,55 @@ void C_6ac280::f_6ac280(unsigned long x1, unsigned long x2) {
 }
 }
 
+namespace at_6af090 {
+struct C_6af090_1;
+struct C_6af090;
+struct C_6af090_1 {
+};
+struct C_6af090 {
+    void sub_06af130(unsigned);
+    void f_6af090(unsigned long x1);
+    void* m0;
+    char _8[0x9a];
+    unsigned short ma2;
+    unsigned short ma4;
+    char _a6[0xf4a];
+    void* mff0;
+    unsigned mff8;
+    unsigned short mffc;
+    unsigned char mffe;
+    char _fff[0x21];
+    void* m1020;
+    char _1028[0x8];
+    void* m1030;
+    char _1038[0x270];
+    void* m12a8;
+    unsigned short m12b0;
+    char _12b2[0x6];
+    C_6af090_1 m12b8;
+};
+extern char data_1b6f7d0;
+extern char data_1baba78;
+extern char data_1babbd8;
+LOCAL void C_6af090::f_6af090(unsigned long x1) {
+    sub_06af130((unsigned)x1);
+    mffc = 65280;
+    unsigned x8_2 = ma4;
+    mffe = 255;
+    m0 = &data_1baba78;
+    unsigned x9_5 = ma2;
+    ma2 = x9_5 | 16;
+    mff8 = 0;
+    ma4 = x8_2 | 259;
+    mff0 = &data_1babbd8;
+    m1020 = nullptr;
+    m1030 = nullptr;
+    m12a8 = &data_1b6f7d0;
+    m12b0 = 0;
+    (unsigned long)__builtin_memset(&m12b8, 0, 280);
+}
+}
+
 }
 // family 0x06a1eb0 _ZN3per9at_6a1eb08C_6a1eb08f_6a1eb0Ev
 // family 0x06a1f20 _ZN3per9at_6a1f208C_6a1f208f_6a1f20Ev
@@ -1917,3 +1966,4 @@ void C_6ac280::f_6ac280(unsigned long x1, unsigned long x2) {
 // family 0x06ab3b0 _ZN3per9at_6ab3b08C_6ab3b08f_6ab3b0Ev
 // family 0x06ab6e0 _ZN3per9at_6ab6e08C_6ab6e08f_6ab6e0Ejj
 // family 0x06ac280 _ZN3per9at_6ac2808C_6ac2808f_6ac280Emm
+// family 0x06af090 _ZN3per9at_6af0908C_6af0908f_6af090Em

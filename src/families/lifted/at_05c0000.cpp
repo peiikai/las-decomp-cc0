@@ -2192,6 +2192,91 @@ void* f_5cc010(C_5cc010_0* x0) noexcept {
 }
 }
 
+namespace at_5cc100 {
+struct C_5cc100_2;
+struct C_5cc100;
+struct C_5cc100_1;
+struct C_5cc100_2 {
+    C_5cc100_1* m0;
+    char _8[0xb9];
+    unsigned char mc1;
+    char _c2[0x30e];
+};
+struct C_5cc100 {
+    unsigned f_5cc100();
+    char _0[0x14f0];
+    C_5cc100_2 m14f0;
+    char _18c0[0x580];
+    unsigned char m1e40;
+};
+struct C_5cc100_1 {
+    virtual void v0();
+    virtual void v1();
+    virtual void v2();
+    virtual void v3();
+    virtual void v4();
+    virtual void v5();
+    virtual void v6();
+    virtual void v7();
+    virtual void v8();
+    virtual void v9();
+    virtual void v10();
+    virtual void v11();
+    virtual void v12();
+    virtual void v13();
+    virtual void v14();
+    virtual void v15();
+    virtual void v16();
+    virtual void v17();
+    virtual void v18();
+    virtual void v19();
+    virtual unsigned v20();
+    virtual void v21();
+    virtual void v22();
+    virtual bool v23(unsigned);
+};
+unsigned C_5cc100::f_5cc100() {
+    C_5cc100_1* x0_1;
+    unsigned x0_2;
+    unsigned x0_5;
+    unsigned long x20_1;
+    C_5cc100_2* x21_1;
+    unsigned char x8_2;
+    x8_2 = m1e40;
+    if (x8_2 == 0) {
+        goto L5cc178;
+    }
+n1:;
+    x20_1 = 0;
+    x21_1 = &m14f0;
+L5cc12c:;
+    if (x21_1->mc1 == 7) {
+        goto L5cc168;
+    }
+n2:;
+    x0_1 = x21_1->m0;
+    x0_2 = x0_1->v20();
+    if (!x21_1->m0->v23(x0_2 & 1)) {
+        goto L5cc18c;
+    }
+n3:;
+    x8_2 = m1e40;
+L5cc168:;
+    x20_1 = x20_1 + 1;
+    x21_1 = x21_1 + 1;
+    if (x20_1 < (unsigned long)(unsigned char)x8_2) {
+        goto L5cc12c;
+    }
+L5cc178:;
+    x0_5 = 1;
+L5cc17c:;
+    return x0_5;
+L5cc18c:;
+    x0_5 = 0;
+    goto L5cc17c;
+}
+}
+
 namespace at_5cc1a0 {
 struct C_5cc1a0_1;
 struct C_5cc1a0;
@@ -2279,5 +2364,6 @@ float f_5cc1e0() {
 // family 0x05cbf90 _ZN3per9at_5cbf908C_5cbf908f_5cbf90Ev
 // family 0x05cbfd0 _ZN3per9at_5cbfd08C_5cbfd08f_5cbfd0Ev
 // family 0x05cc010 _ZN3per9at_5cc0108f_5cc010EPNS0_10C_5cc010_0E
+// family 0x05cc100 _ZN3per9at_5cc1008C_5cc1008f_5cc100Ev
 // family 0x05cc1a0 _ZN3per9at_5cc1a08C_5cc1a08f_5cc1a0Ev
 // family 0x05cc1e0 _ZN3per9at_5cc1e08f_5cc1e0Ev

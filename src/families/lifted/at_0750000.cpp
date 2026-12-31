@@ -70,6 +70,78 @@ struct IMPORT Vector3f { static char ConstantZero; };
 }}
 
 namespace per {
+namespace at_750660 {
+struct C_750660;
+struct C_750660_1;
+struct C_750660_2;
+struct C_750660_3;
+struct C_750660 {
+    void sub_0744a20(unsigned);
+    void sub_07460b0();
+    void f_750660();
+    char _0[0x1360];
+    float m1360;
+    unsigned short m1364;
+    unsigned short m1366;
+    unsigned char m1368;
+    char _1369[0x17];
+    C_750660_1* m1380;
+    char _1388[0x5c];
+    unsigned m13e4;
+    char _13e8[0x380];
+    C_750660_3* m1768;
+};
+struct C_750660_1 {
+    virtual void v0();
+    virtual void v1();
+    virtual void v2();
+    virtual void v3();
+    virtual void v4();
+    virtual void v5();
+    virtual void v6();
+    virtual void v7();
+    virtual void v8();
+    virtual void v9();
+    virtual void v10();
+    virtual void v11();
+    virtual void v12();
+    virtual void v13();
+    virtual void v14();
+    virtual void v15();
+    virtual void v16();
+    virtual unsigned v17();
+};
+struct C_750660_2 {
+    float m0;
+};
+struct C_750660_3 {
+    char _0[0x31c];
+    float m31c;
+};
+void sub_074d600();
+extern char data_16f7ad4;
+extern C_750660_2 data_1cc6e80;
+void C_750660::f_750660() {
+    float s0_2;
+    unsigned long x8_5 = *(unsigned short*)((char*)(m1368 > 1 ? (char*)((char*)&data_16f7ad4 + 404) : (char*)&data_16f7ad4) + 240);
+    m1366 = (unsigned)x8_5;
+    if ((unsigned)x8_5 != 0) {
+        s0_2 = 1.0f / (float)(int)(short)x8_5;
+    } else {
+        s0_2 = 0.0f;
+    }
+    m1360 = s0_2;
+    m1364 = 0;
+    sub_07460b0();
+    sub_0744a20((m1368 > 1 ? 15 : 12));
+    C_750660_1* x0_3 = m1380;
+    m13e4 = x0_3->v17();
+    auto* p_15_ = m1768;
+    p_15_->m31c = data_1cc6e80.m0 * 10.0f;
+    sub_074d600();
+}
+}
+
 namespace at_750720 {
 struct C_750720_3;
 struct C_750720;
@@ -2601,6 +2673,7 @@ void C_75fdb0::f_75fdb0() noexcept {
 }
 
 }
+// family 0x0750660 _ZN3per9at_7506608C_7506608f_750660Ev
 // family 0x0750720 _ZN3per9at_7507208C_7507208f_750720Ev
 // family 0x07507f0 _ZN3per9at_7507f08C_7507f08f_7507f0Ev
 // family 0x0750ab0 _ZN3per9at_750ab08C_750ab08f_750ab0Ev

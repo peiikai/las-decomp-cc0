@@ -347,6 +347,63 @@ void C_f20510::f_f20510() {
 }
 }
 
+namespace at_f20d90 {
+struct C_f20d90;
+struct C_f20d90_1;
+struct C_f20d90_2;
+struct C_f20d90_3;
+struct C_f20d90_4;
+struct C_f20d90_5;
+struct C_f20d90_6;
+struct C_f20d90 {
+    void f_f20d90(C_f20d90_4* x1);
+    char _0[0x8];
+    C_f20d90_1* m8;
+};
+struct C_f20d90_1 {
+    char _0[0x54f8];
+    unsigned char m54f8;
+};
+struct C_f20d90_2 {
+    virtual void v0();
+    virtual void v1();
+    virtual void v2();
+    virtual void v3();
+    virtual void v4();
+    virtual void v5();
+    virtual void v6();
+    virtual void v7();
+    virtual void v8();
+    virtual C_f20d90_5* v9(void*);
+    char _8[0x128];
+    C_f20d90_3* m130;
+};
+struct C_f20d90_3 {
+    char _0[0x58];
+    unsigned char m58;
+};
+struct C_f20d90_4 {
+    C_f20d90_2* m0;
+};
+struct C_f20d90_5 {
+    char _0[0x18];
+    C_f20d90_6* m18;
+};
+struct C_f20d90_6 {
+    char _0[0x59];
+    unsigned char m59;
+};
+void C_f20d90::f_f20d90(C_f20d90_4* x1) {
+    C_f20d90_1* x20_1 = m8;
+    C_f20d90_2* x0_1 = x1->m0;
+    if (x0_1->v9(x1)->m18->m59 != 0) {
+        unsigned long x8_6 = x20_1->m54f8;
+        C_f20d90_3* x9_2 = x1->m0->m130;
+        x9_2->m58 = x9_2->m58 & 254 | (unsigned)x8_6;
+    }
+}
+}
+
 namespace at_f21cf0 {
 struct C_f21cf0 {
     void sub_0f265b0();
@@ -1313,6 +1370,50 @@ void f_f2def0() {
 }
 }
 
+namespace at_f2e2e0 {
+struct C_f2e2e0 {
+    void sub_0f82bd0();
+    void f_f2e2e0();
+    void* m0;
+    char _8[0xd68];
+    void* md70;
+    unsigned md78;
+    unsigned short md7c;
+    unsigned char md7e;
+    char _d7f[0x21];
+    void* mda0;
+    char _da8[0x8];
+    void* mdb0;
+    char _db8[0xc0];
+    void* me78;
+    unsigned char me80;
+    char _e81[0x7];
+    void* me88;
+    void* me90;
+    void* me98;
+    void* mea0;
+};
+extern char data_1b52ed0;
+extern char data_1c2c068;
+extern char data_1c2c130;
+void C_f2e2e0::f_f2e2e0() {
+    sub_0f82bd0();
+    m0 = &data_1c2c068;
+    md7c = 65280;
+    md78 = 0;
+    md7e = 255;
+    mda0 = nullptr;
+    mdb0 = nullptr;
+    md70 = &data_1c2c130;
+    me78 = &data_1b52ed0;
+    me80 = 0;
+    mea0 = nullptr;
+    me98 = nullptr;
+    me90 = nullptr;
+    me88 = nullptr;
+}
+}
+
 namespace at_f2e870 {
 struct C_f2e870_1;
 struct C_f2e870;
@@ -2090,6 +2191,7 @@ void C_f2fe90::f_f2fe90() {
 }
 // family 0x0f203f0 _ZN3per9at_f203f08C_f203f08f_f203f0Ev
 // family 0x0f20510 _ZN3per9at_f205108C_f205108f_f20510Ev
+// family 0x0f20d90 _ZN3per9at_f20d908C_f20d908f_f20d90EPNS0_10C_f20d90_4E
 // family 0x0f21cf0 _ZN3per9at_f21cf08C_f21cf08f_f21cf0Ev
 // family 0x0f21da0 _ZN3per9at_f21da08C_f21da08f_f21da0Ev
 // family 0x0f22b80 _ZN3per9at_f22b808C_f22b808f_f22b80Ev
@@ -2109,6 +2211,7 @@ void C_f2fe90::f_f2fe90() {
 // family 0x0f2dce0 _ZN3per9at_f2dce08C_f2dce08f_f2dce0Ev
 // family 0x0f2deb0 _ZN3per9at_f2deb08C_f2deb08f_f2deb0Ev
 // family 0x0f2def0 _ZN3per9at_f2def08f_f2def0Ev
+// family 0x0f2e2e0 _ZN3per9at_f2e2e08C_f2e2e08f_f2e2e0Ev
 // family 0x0f2e870 _ZN3per9at_f2e8708C_f2e8708f_f2e870Ev
 // family 0x0f2eb60 _ZN3per9at_f2eb608f_f2eb60EPNS0_10C_f2eb60_1E
 // family 0x0f2ec20 _ZN3per9at_f2ec208C_f2ec208f_f2ec20Ev

@@ -64,6 +64,161 @@ inline INLINE float notSet() { float f; return f; }
 template<class F> struct Guard { F f; bool on; inline INLINE ~Guard() { if (on) f(); } };
 
 namespace per {
+namespace at_243ce0 {
+struct C_243ce0_0;
+struct C_243ce0_1;
+struct C_243ce0_2;
+struct C_243ce0_4;
+struct C_243ce0_5;
+struct C_243ce0_3;
+struct C_243ce0_0 {
+    virtual void v0();
+    virtual void v1();
+    virtual void v2();
+    virtual void v3();
+    virtual void v4();
+    virtual void v5();
+    virtual void v6();
+    virtual void v7();
+    virtual void v8();
+    virtual void v9();
+    virtual void v10();
+    virtual void v11();
+    virtual void v12();
+    virtual void v13();
+    virtual void v14();
+    virtual void v15();
+    virtual void v16();
+    virtual void v17();
+    virtual void v18();
+    virtual void v19();
+    virtual void v20();
+    virtual void v21(unsigned);
+};
+struct C_243ce0_1 {
+    virtual void v0();
+    virtual void v1();
+    virtual void v2();
+    virtual void v3();
+    virtual void v4();
+    virtual void v5();
+    virtual void v6();
+    virtual void v7();
+    virtual void v8();
+    virtual void v9();
+    virtual void v10();
+    virtual void v11();
+    virtual void v12();
+    virtual void v13();
+    virtual void v14();
+    virtual void v15();
+    virtual void v16();
+    virtual void v17();
+    virtual void v18();
+    virtual void v19();
+    virtual void v20();
+    virtual void v21(unsigned);
+};
+struct C_243ce0_2 {
+    virtual void v0();
+    virtual void v1();
+    virtual void v2();
+    virtual void v3();
+    virtual void v4();
+    virtual void v5();
+    virtual void v6();
+    virtual void v7();
+    virtual void v8();
+    virtual void v9();
+    virtual void v10();
+    virtual void v11();
+    virtual void v12();
+    virtual void v13();
+    virtual void v14();
+    virtual void v15();
+    virtual void v16();
+    virtual void v17();
+    virtual void v18();
+    virtual void v19();
+    virtual void v20();
+    virtual void v21();
+    virtual void v22();
+    virtual void v23();
+    virtual void v24();
+};
+struct C_243ce0_4 {
+};
+struct C_243ce0_5 {
+};
+struct C_243ce0_3 {
+    char _0[0x80];
+    void* m80;
+    Owner* m88;
+    char _90[0x1d0];
+    C_243ce0_4 m260;
+    char _261[0xe0f];
+    C_243ce0_0* m1070;
+    char _1078[0x8];
+    C_243ce0_1* m1080;
+    char _1088[0x8];
+    C_243ce0_5 m1090;
+    char _1091[0x3df];
+    unsigned char m1470;
+    char _1471[0x3];
+    float m1474;
+    unsigned m1478;
+    float m147c;
+    unsigned m1480;
+    float m1484;
+    unsigned short m1488;
+    char _148a[0x2];
+    float m148c;
+    unsigned short m1490;
+    char _1492[0x2];
+    float m1494;
+    unsigned m1498;
+    char _149c[0x14];
+    C_243ce0_2* m14b0;
+    char _14b8[0x48];
+    unsigned char m1500;
+};
+void sub_0244350(void*, unsigned);
+void sub_0fb68e0(void*, void*);
+void f_243ce0(C_243ce0_3* x0) {
+    C_243ce0_0* x0_1 = x0->m1070;
+    x0_1->v21(1);
+    C_243ce0_1* x0_2 = x0->m1080;
+    x0_2->v21(1);
+    C_243ce0_2* x0_3 = x0->m14b0;
+    x0_3->v24();
+    void* x21_1 = x0->m80;
+    Owner* x20_1 = x0->m88;
+    if (x20_1) {
+        x20_1->__add_shared();
+        x20_1->__release_shared();
+    }
+    if (x21_1) {
+        void* x0_4 = x0->m80;
+        if (x0_4) {
+            sub_0fb68e0(x0_4, &x0->m260);
+        }
+    }
+    x0->m147c = -1.0f;
+    x0->m1480 = 0xffff0000;
+    x0->m1484 = -1.0f;
+    x0->m1488 = 65280;
+    x0->m148c = 0.33333334f;
+    x0->m1490 = 768;
+    x0->m1494 = 0.016666668f;
+    x0->m1498 = 3932160;
+    x0->m1500 = 0;
+    x0->m1470 = 16;
+    x0->m1474 = -1.0f;
+    x0->m1478 = 0xffff0000;
+    sub_0244350(&x0->m1090, 0);
+}
+}
+
 namespace at_244120 {
 struct C_244120_0;
 struct C_244120_1;
@@ -524,6 +679,7 @@ Two C_2485f0::f_2485f0(void* x1, void* x2) {
 }
 
 }
+// family 0x0243ce0 _ZN3per9at_243ce08f_243ce0EPNS0_10C_243ce0_3E
 // family 0x0244120 _ZN3per9at_2441208f_244120EPNS0_10C_244120_1EPvPNS0_10C_244120_2Ej
 // family 0x0244be0 _ZN3per9at_244be08C_244be08f_244be0Ev
 // family 0x0245490 _ZN3per9at_2454908C_2454908f_245490Ev

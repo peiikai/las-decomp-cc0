@@ -118,6 +118,47 @@ void C_1104b90::f_1104b90(C_1104b90_1* x1, void* x2, unsigned p3) {
 }
 }
 
+namespace at_1108140 {
+struct C_1108140 {
+    void f_1108140(unsigned long x1, void* x2, bool p3, bool p4, bool p5);
+    char _0[0x3f0];
+    unsigned long m3f0;
+    unsigned long m3f8;
+    void* m400;
+    unsigned long m408;
+    unsigned m410;
+    unsigned char m414;
+    char _415[0x3];
+    void* m418;
+    unsigned char m420;
+    char _421[0x17];
+    void* m438;
+    char _440[0xe0];
+    unsigned m520;
+    char _524[0x4];
+    void* m528;
+    void* m530;
+};
+void sub_11081b0();
+void sub_11081e0();
+void C_1108140::f_1108140(unsigned long x1, void* x2, bool p3, bool p4, bool p5) {
+    m414 = p3;
+    m438 = nullptr;
+    m410 = 0;
+    m418 = (void*)(p4 ? (char*)(void*)sub_11081b0 : (char*)(void*)sub_11081e0);
+    m420 = p5;
+    __atomic_store_n(&m520, 0, __ATOMIC_RELEASE);
+    unsigned long x8_9 = (unsigned long)x2 / 3;
+    unsigned long x9_2 = x8_9 + x1;
+    m408 = x8_9;
+    m530 = nullptr;
+    m528 = nullptr;
+    m3f0 = x1;
+    m3f8 = x9_2;
+    m400 = (void*)((char*)x9_2 + x8_9);
+}
+}
+
 namespace at_1108d60 {
 struct C_1108d60_2;
 struct C_1108d60_7;
@@ -1803,6 +1844,7 @@ void* f_110ff80(C_110ff80_1* x0, unsigned p1) {
 }
 // family 0x1102090 _ZN3per10at_11020909f_1102090EPNS0_11C_1102090_0E
 // family 0x1104b90 _ZN3per10at_1104b909C_1104b909f_1104b90EPNS0_11C_1104b90_1EPvj
+// family 0x1108140 _ZN3per10at_11081409C_11081409f_1108140EmPvbbb
 // family 0x1108d60 _ZN3per10at_1108d609C_1108d609f_1108d60Ev
 // family 0x1108e20 _ZN3per10at_1108e209C_1108e209f_1108e20Ev
 // family 0x1108f30 _ZN3per10at_1108f309C_1108f309f_1108f30Ej

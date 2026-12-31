@@ -64,6 +64,9 @@ inline INLINE float notSet() { float f; return f; }
 template<class F> struct Guard { F f; bool on; inline INLINE ~Guard() { if (on) f(); } };
 #include "actor/copies.h"
 #define IMPORT __attribute__((visibility("default")))
+namespace nn { namespace mem {
+struct IMPORT StandardAllocator { void* Allocate(unsigned long, unsigned long) noexcept; };
+}}
 namespace std { inline namespace __1 {
 struct IMPORT mutex { ~mutex(); };
 struct IMPORT recursive_mutex { ~recursive_mutex(); };
@@ -732,6 +735,148 @@ void C_a7830::f_a7830() noexcept {
         m3f0 = m3e8;
         m498 = 0;
     }
+}
+}
+
+namespace at_a78a0 {
+struct C_a78a0_0;
+struct C_a78a0_1;
+struct C_a78a0_2;
+struct C_a78a0_3;
+struct C_a78a0_4;
+struct C_a78a0_5;
+struct C_a78a0_6;
+struct C_a78a0_7;
+struct C_a78a0_8;
+struct C_a78a0_0 {
+    char _0[0x3e0];
+    unsigned short m3e0;
+    unsigned char m3e2;
+    char _3e3[0x5];
+    void* m3e8;
+    void* m3f0;
+    char _3f8[0xa0];
+    unsigned char m498;
+    char _499[0x47];
+    C_a78a0_0* m4e0;
+    Method m4e8;
+    void* m4f8;
+    void* m500;
+    Method m508;
+    Method m518;
+    Method m528;
+    Method m538;
+    char _548[0x8];
+    unsigned char m550;
+    char _551[0x7];
+    void* m558;
+    void* m560;
+};
+struct C_a78a0_1 {
+    void sub_10e52b0(void*, unsigned long);
+    char _0[0x50];
+    void* m50;
+    unsigned char m58;
+};
+struct C_a78a0_2 {
+    unsigned char m0;
+};
+struct C_a78a0_3 {
+    unsigned short m0;
+    unsigned char m2;
+    char _3[0x5d];
+    unsigned char m60;
+};
+struct C_a78a0_4 {
+    void sub_10e52b0(void*, unsigned);
+    char _0[0x50];
+    void* m50;
+    unsigned char m58;
+};
+struct C_a78a0_5 {
+    unsigned short m0;
+    unsigned char m2;
+    char _3[0x5d];
+    unsigned char m60;
+};
+struct C_a78a0_6 {
+    void sub_10e52b0(void*, unsigned);
+    char _0[0x50];
+    void* m50;
+    unsigned char m58;
+};
+struct C_a78a0_7 {
+    unsigned short m0;
+    unsigned char m2;
+    char _3[0x5d];
+    unsigned char m60;
+};
+struct C_a78a0_8 {
+    void sub_10e52b0(void*, unsigned);
+    char _0[0x50];
+    void* m50;
+    unsigned char m58;
+};
+void sub_00a7a80();
+struct At { void sub_00a7e40(); };
+extern char data_16d7904;
+extern char data_16de401;
+extern __attribute__((aligned(8))) C_a78a0_0 data_1caa920;
+extern __attribute__((aligned(8))) C_a78a0_1 data_1caa928;
+extern C_a78a0_2 data_1caa980;
+extern C_a78a0_3 data_1caaa18;
+extern __attribute__((aligned(8))) C_a78a0_4 data_1caaa20;
+extern C_a78a0_5 data_1caab10;
+extern __attribute__((aligned(8))) C_a78a0_6 data_1caab18;
+extern C_a78a0_7 data_1caac08;
+extern __attribute__((aligned(8))) C_a78a0_8 data_1caac10;
+extern nn::mem::StandardAllocator data_1cc3d00;
+void f_a78a0() {
+    if (data_1caa980.m0 == 0) {
+        void* x0_3 = data_1cc3d00.Allocate(167772160, 4);
+        data_1caa928.m50 = x0_3;
+        data_1caa928.sub_10e52b0(x0_3, 167772160);
+        data_1caa928.m58 = 1;
+    }
+    data_1caaa18.m0 = 0;
+    data_1caaa18.m2 = 0;
+    if (data_1caaa18.m60 == 0) {
+        void* x0_7 = data_1cc3d00.Allocate(12582912, 4);
+        data_1caaa20.m50 = x0_7;
+        data_1caaa20.sub_10e52b0(x0_7, 12582912);
+        data_1caaa20.m58 = 1;
+    }
+    data_1caab10.m0 = 2;
+    data_1caab10.m2 = 0;
+    if (data_1caab10.m60 == 0) {
+        void* x0_11 = data_1cc3d00.Allocate(12582912, 4);
+        data_1caab18.m50 = x0_11;
+        data_1caab18.sub_10e52b0(x0_11, 12582912);
+        data_1caab18.m58 = 1;
+    }
+    data_1caac08.m0 = 2;
+    data_1caac08.m2 = 0;
+    if (data_1caac08.m60 == 0) {
+        void* x0_15 = data_1cc3d00.Allocate(12582912, 4);
+        data_1caac10.m50 = x0_15;
+        data_1caac10.sub_10e52b0(x0_15, 12582912);
+        data_1caac10.m58 = 1;
+    }
+    data_1caa920.m3e0 = 2;
+    data_1caa920.m4f8 = (void*)sub_00a7a80;
+    data_1caa920.m3f0 = data_1caa920.m3e8;
+    data_1caa920.m3e2 = 0;
+    data_1caa920.m4e0 = &data_1caa920;
+    data_1caa920.m500 = nullptr;
+    data_1caa920.m4e8 = (Method)nullptr;
+    data_1caa920.m508 = (Method)nullptr;
+    data_1caa920.m558 = &data_16d7904;
+    data_1caa920.m518 = (Method)nullptr;
+    data_1caa920.m528 = (Method)&At::sub_00a7e40;
+    data_1caa920.m550 = 0;
+    data_1caa920.m538 = (Method)nullptr;
+    data_1caa920.m560 = &data_16de401;
+    data_1caa920.m498 = 1;
 }
 }
 
@@ -2900,6 +3045,7 @@ void C_afbe0::f_afbe0(unsigned p1) {
 // family 0x00a7040 _ZN3per8at_a70407f_a7040Ev
 // family 0x00a7760 _ZN3per8at_a77607C_a77607f_a7760Ev
 // family 0x00a7830 _ZN3per8at_a78307C_a78307f_a7830Ev
+// family 0x00a78a0 _ZN3per8at_a78a07f_a78a0Ev
 // family 0x00a89e0 _ZN3per8at_a89e07C_a89e07f_a89e0EPNS0_9C_a89e0_1E
 // family 0x00a8a30 _ZN3per8at_a8a307C_a8a307f_a8a30Ev
 // family 0x00a91b0 _ZN3per8at_a91b07f_a91b0Ev

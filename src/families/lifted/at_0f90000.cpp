@@ -357,6 +357,59 @@ LOCAL void C_f904a0::f_f904a0(C_f904a0_2* x1) {
 }
 }
 
+namespace at_f904e0 {
+struct C_f904e0_2;
+struct C_f904e0;
+struct C_f904e0_1;
+struct C_f904e0_2 {
+};
+struct C_f904e0 {
+    void f_f904e0();
+    void* m0;
+    void* m8;
+    void* m10;
+    void* m18;
+    void* m20;
+    C_f904e0_1* m28;
+    void* m30;
+    unsigned long m38;
+    C_f904e0_2 m40;
+    char _41[0x1f];
+    unsigned m60;
+};
+struct C_f904e0_1 {
+    void sub_00b0b60() noexcept;
+};
+void lib__ZNSt3__115recursive_mutexC1Ev(void*) __asm__("_ZNSt3__115recursive_mutexC1Ev");
+extern char data_1b59608;
+extern char data_1b59650;
+extern char data_1b59698;
+extern char data_1b596b0;
+extern char data_1c30648;
+void C_f904e0::f_f904e0() {
+    m0 = &data_1c30648;
+    m10 = &data_1b59698;
+    m8 = &data_1b59608;
+    m18 = &m8;
+    m28 = nullptr;
+    m30 = nullptr;
+    m20 = &m28;
+    m38 = 0x100000001ul;
+    auto cw_ = [&]() INLINE {
+        m28->sub_00b0b60();
+        m8 = &data_1b59650;
+        m10 = &data_1b59698;
+        m18 = nullptr;
+    };
+    Guard<decltype(cw_)> cw{cw_, false};
+    cw.on = true;
+    lib__ZNSt3__115recursive_mutexC1Ev(&m40);
+    cw.on = false;
+    m8 = &data_1b596b0;
+    m60 = 0xffffffff;
+}
+}
+
 namespace at_f90610 {
 struct C_f90610;
 struct C_f90610_1;
@@ -2116,6 +2169,7 @@ void f_f9eb50() {
 // family 0x0f900a0 _ZN3per9at_f900a08C_f900a08f_f900a0Ev
 // family 0x0f902a0 _ZN3per9at_f902a08C_f902a08f_f902a0EPNS0_10C_f902a0_5E
 // family 0x0f904a0 _ZN3per9at_f904a08C_f904a08f_f904a0EPNS0_10C_f904a0_2E
+// family 0x0f904e0 _ZN3per9at_f904e08C_f904e08f_f904e0Ev
 // family 0x0f90610 _ZN3per9at_f906108C_f906108f_f90610Ev
 // family 0x0f91980 _ZN3per9at_f919808C_f919808f_f91980Ev
 // family 0x0f91df0 _ZN3per9at_f91df08C_f91df08f_f91df0Ev

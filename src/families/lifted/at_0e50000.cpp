@@ -1502,6 +1502,22 @@ void C_e55b60::f_e55b60() {
 }
 }
 
+namespace at_e55e00 {
+struct C_e55e00 {
+    unsigned f_e55e00();
+    char _0[0x20];
+    unsigned char m20;
+    char _21[0x27];
+    unsigned char m48;
+};
+unsigned C_e55e00::f_e55e00() {
+    if (m48 != 0 && m20 >> 1 & 1) {
+        return 1;
+    }
+    return 0;
+}
+}
+
 namespace at_e55e20 {
 struct C_e55e20_0 {
     unsigned long m0;
@@ -3694,6 +3710,7 @@ void C_e5e770::f_e5e770() {
 // family 0x0e55970 _ZN3per9at_e559708C_e559708f_e55970EPvS2_
 // family 0x0e55af0 _ZN3per9at_e55af08f_e55af0EPvS1_
 // family 0x0e55b60 _ZN3per9at_e55b608C_e55b608f_e55b60Ev
+// family 0x0e55e00 _ZN3per9at_e55e008C_e55e008f_e55e00Ev
 // family 0x0e55e20 _ZN3per9at_e55e208f_e55e20EPvPNS0_10C_e55e20_0E
 // family 0x0e55ff0 _ZN3per9at_e55ff08C_e55ff08f_e55ff0Ev
 // family 0x0e562b0 _ZN3per9at_e562b08C_e562b08f_e562b0Ev

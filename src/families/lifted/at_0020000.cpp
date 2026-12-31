@@ -1178,6 +1178,123 @@ unsigned long C_2cdd0::f_2cdd0(void* x1) {
 }
 }
 
+namespace at_2dcc0 {
+struct C_2dcc0_0;
+struct C_2dcc0_1;
+struct C_2dcc0_2;
+struct C_2dcc0_3;
+struct C_2dcc0_4;
+struct TC_2dcc0_0 {
+    virtual void v0();
+    virtual void v1();
+    virtual void v2();
+    virtual void v3();
+    virtual void v4() noexcept;
+    virtual void v5() noexcept;
+};
+struct C_2dcc0_0 {
+    void* m0;
+    void* m8;
+    Owner* m10;
+    void* m18;
+    C_2dcc0_1* m20;
+};
+struct C_2dcc0_1 {
+    virtual void v0();
+    virtual void v1();
+    virtual void v2() noexcept;
+};
+struct C_2dcc0_2 {
+    char _0[0x20];
+    C_2dcc0_0* m20;
+    char _28[0x8];
+};
+struct C_2dcc0_3 {
+    void sub_0fb4f40(void*);
+};
+struct C_2dcc0_4 {
+    void* m0;
+    C_2dcc0_1* m8;
+};
+void* lib___atomic_fetch_sub(void*) __asm__("__atomic_fetch_sub");
+extern char data_1b519e0;
+void f_2dcc0(C_2dcc0_3* x0, void* x1, Owner* x2, C_2dcc0_4* x3) {
+    C_2dcc0_0* x0_2;
+    C_2dcc0_0* x0_4p;
+    C_2dcc0_1* x22_1;
+    void* x23_1;
+    C_2dcc0_2 fr0;
+    if (x0 && x1) {
+        x23_1 = x3->m0;
+        if (x23_1) {
+            if (x2) {
+                x2->__add_shared();
+                x23_1 = x3->m0;
+            }
+            x22_1 = x3->m8;
+            if (x22_1) {
+                ((Owner*)x22_1)->__add_shared();
+            }
+            fr0.m20 = nullptr;
+            {
+            auto c10_ = [&]() INLINE {
+                if (x22_1 && !__atomic_fetch_sub((unsigned long*)((char*)x22_1 + 8), 1, __ATOMIC_ACQ_REL)) {
+                    goto L2de38;
+                }
+L2ddfc:;
+                if (!x2) {
+                    goto L2de30;
+                }
+L2de00:;
+                x2->__release_shared();
+L2de30:;
+                return;
+L2de38:;
+                x22_1->v2();
+                ((Owner*)x22_1)->__release_weak();
+                if (x2) {
+                    goto L2de00;
+                }
+                goto L2de30;
+            };
+            Guard<decltype(c10_)> c10{c10_, true};
+            x0_2 = (C_2dcc0_0*)::operator new(40);
+            c10.on = false;
+            }
+            x0_2->m8 = x1;
+            x0_2->m0 = &data_1b519e0;
+            x0_2->m18 = x23_1;
+            x0_2->m20 = x22_1;
+            fr0.m20 = x0_2;
+            x0_2->m10 = x2;
+            {
+            auto c11_ = [&]() INLINE {
+                C_2dcc0_0* x0_6e = fr0.m20;
+                if ((void*)&fr0 == (void*)x0_6e) {
+                    ((TC_2dcc0_0*)x0_6e)->v4();
+                    return;
+                }
+                if (x0_6e) {
+                    ((TC_2dcc0_0*)x0_6e)->v5();
+                }
+            };
+            Guard<decltype(c11_)> c11{c11_, true};
+            x0->sub_0fb4f40(&fr0);
+            c11.on = false;
+            }
+            x0_4p = fr0.m20;
+            if ((void*)&fr0 == (void*)x0_4p) {
+                ((TC_2dcc0_0*)x0_4p)->v4();
+            } else {
+                if (x0_4p) {
+                    ((TC_2dcc0_0*)x0_4p)->v5();
+                }
+            }
+        }
+    }
+}
+}
+
 namespace at_2e1e0 {
 struct C_2e1e0_1;
 struct C_2e1e0;
@@ -1544,6 +1661,7 @@ tail1:;
 // family 0x002c3a0 _ZN3per8at_2c3a07f_2c3a0Ejjjj
 // family 0x002c520 _ZN3per8at_2c5207f_2c520EPv
 // family 0x002cdd0 _ZN3per8at_2cdd07C_2cdd07f_2cdd0EPv
+// family 0x002dcc0 _ZN3per8at_2dcc07f_2dcc0EPNS0_9C_2dcc0_3EPvPNSt3__119__shared_weak_countEPNS0_9C_2dcc0_4E
 // family 0x002e1e0 _ZN3per8at_2e1e07C_2e1e07f_2e1e0EPv
 // family 0x002e200 _ZN3per8at_2e2007f_2e200EPvPNS0_9C_2e200_2E
 // family 0x002e380 _ZN3per8at_2e3807f_2e380EPNS0_9C_2e380_0ES2_PNS0_9C_2e380_3E

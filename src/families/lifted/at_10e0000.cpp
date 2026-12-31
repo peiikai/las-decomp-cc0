@@ -75,6 +75,29 @@ IMPORT void UnlockMutex(nn::os::MutexType*) noexcept;
 }}
 
 namespace per {
+namespace at_10e0110 {
+struct C_10e0110_1;
+struct C_10e0110;
+struct C_10e0110_1 {
+};
+struct C_10e0110 {
+    unsigned long f_10e0110(unsigned long x1, unsigned long x2, void* x3, void* x4);
+    char _0[0x2e8];
+    C_10e0110_1 m2e8;
+    char _2e9[0x7f];
+    unsigned char m368;
+};
+void sub_11168a0(unsigned long, void*, void*, void*);
+unsigned long C_10e0110::f_10e0110(unsigned long x1, unsigned long x2, void* x3, void* x4) {
+    unsigned long x0_2 = 0;
+    if (m368 != 0 && x2 >= 32) {
+        sub_11168a0(x1, &m2e8, x3, x4);
+        x0_2 = x1;
+    }
+    return x0_2;
+}
+}
+
 namespace at_10e0590 {
 struct C_10e0590;
 struct C_10e0590_1;
@@ -1920,6 +1943,7 @@ void C_10ebf00::f_10ebf00() {
 }
 
 }
+// family 0x10e0110 _ZN3per10at_10e01109C_10e01109f_10e0110EmmPvS2_
 // family 0x10e0590 _ZN3per10at_10e05909C_10e05909f_10e0590Ev
 // family 0x10e2310 _ZN3per10at_10e23109C_10e23109f_10e2310EPv
 // family 0x10e2330 _ZN3per10at_10e23309C_10e23309f_10e2330EPvS2_

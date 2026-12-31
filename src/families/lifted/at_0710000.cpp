@@ -778,6 +778,46 @@ void C_71a0d0::f_71a0d0() {
 }
 }
 
+namespace at_71a160 {
+struct C_71a160;
+struct C_71a160_1;
+struct C_71a160_2;
+struct C_71a160 {
+    void sub_071d790(unsigned, float);
+    void f_71a160();
+    char _0[0x13f0];
+    C_71a160_1* m13f0;
+    char _13f8[0x18];
+    C_71a160_2* m1410;
+    char _1418[0x6c];
+    unsigned m1484;
+    float m1488;
+    char _148c[0x458];
+    float m18e4;
+    unsigned char m18e8;
+};
+struct C_71a160_1 {
+    char _0[0x1c4];
+    unsigned char m1c4;
+};
+struct C_71a160_2 {
+    char _0[0x2c0];
+    void* m2c0;
+};
+extern char data_16f76d8;
+void C_71a160::f_71a160() {
+    m1410->m2c0 = &data_16f76d8;
+    m13f0->m1c4 = 1;
+    m1484 = 0;
+    m1488 = 0.5f;
+    sub_071d790(8, 0.10000000149011612f);
+    if (m18e4 <= 0.0f) {
+        m18e4 = 2.0f;
+        m18e8 = 1;
+    }
+}
+}
+
 namespace at_71a1d0 {
 struct C_71a1d0_2;
 struct C_71a1d0;
@@ -1305,6 +1345,7 @@ L71db54:;
 // family 0x0719e90 _ZN3per9at_719e908C_719e908f_719e90Ev
 // family 0x0719f80 _ZN3per9at_719f808C_719f808f_719f80Ev
 // family 0x071a0d0 _ZN3per9at_71a0d08C_71a0d08f_71a0d0Ev
+// family 0x071a160 _ZN3per9at_71a1608C_71a1608f_71a160Ev
 // family 0x071a1d0 _ZN3per9at_71a1d08C_71a1d08f_71a1d0Ev
 // family 0x071a220 _ZN3per9at_71a2208C_71a2208f_71a220Ev
 // family 0x071a230 _ZN3per9at_71a2308C_71a2308f_71a230Ev

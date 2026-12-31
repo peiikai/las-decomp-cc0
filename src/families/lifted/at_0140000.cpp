@@ -1705,6 +1705,72 @@ void C_149d30::f_149d30() {
 }
 }
 
+namespace at_14ab50 {
+struct C_14ab50_2;
+struct C_14ab50;
+struct C_14ab50_1;
+struct C_14ab50_2 {
+};
+struct C_14ab50 {
+    void f_14ab50();
+    void* m0;
+    void* m8;
+    Owner* m10;
+    void* m18;
+    Owner* m20;
+    void* m28;
+    void* m30;
+    void* m38;
+    void* m40;
+    C_14ab50_1* m48;
+    void* m50;
+    unsigned long m58;
+    C_14ab50_2 m60;
+};
+struct C_14ab50_1 {
+    void sub_00b0b60() noexcept;
+};
+void lib__ZNSt3__115recursive_mutexC1Ev(void*) __asm__("_ZNSt3__115recursive_mutexC1Ev");
+extern char data_1b59608;
+extern char data_1b59650;
+extern char data_1b59698;
+extern char data_1b596b0;
+extern char data_1b60008;
+void C_14ab50::f_14ab50() {
+    m8 = nullptr;
+    m10 = nullptr;
+    m20 = nullptr;
+    m0 = &data_1b60008;
+    m18 = nullptr;
+    m28 = &data_1b59608;
+    m30 = &data_1b59698;
+    m38 = &m28;
+    m48 = nullptr;
+    m50 = nullptr;
+    m40 = &m48;
+    m58 = 0x100000001ul;
+    auto cw_ = [&]() INLINE {
+        m48->sub_00b0b60();
+        m28 = &data_1b59650;
+        m30 = &data_1b59698;
+        m38 = nullptr;
+        Owner* x21_3e = m20;
+        if (x21_3e) {
+            x21_3e->__release_shared();
+        }
+        Owner* x0_6e = m10;
+        if (x0_6e) {
+            x0_6e->__release_weak();
+        }
+    };
+    Guard<decltype(cw_)> cw{cw_, false};
+    cw.on = true;
+    lib__ZNSt3__115recursive_mutexC1Ev(&m60);
+    cw.on = false;
+    m28 = &data_1b596b0;
+}
+}
+
 namespace at_14ac90 {
 struct C_14ac90 {
     unsigned long f_14ac90();
@@ -2348,6 +2414,7 @@ void C_14fce0::f_14fce0() {
 // family 0x0149b80 _ZN3per9at_149b808C_149b808f_149b80EPNS0_10C_149b80_2E
 // family 0x0149c50 _ZN3per9at_149c508C_149c508f_149c50EPNS0_10C_149c50_2E
 // family 0x0149d30 _ZN3per9at_149d308C_149d308f_149d30Ev
+// family 0x014ab50 _ZN3per9at_14ab508C_14ab508f_14ab50Ev
 // family 0x014ac90 _ZN3per9at_14ac908C_14ac908f_14ac90Ev
 // family 0x014acb0 _ZN3per9at_14acb08C_14acb08f_14acb0Ev
 // family 0x014ace0 _ZN3per9at_14ace08C_14ace08f_14ace0Ev

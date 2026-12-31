@@ -929,6 +929,52 @@ void C_da4100::f_da4100(C_da4100_5* x1) {
 }
 }
 
+namespace at_da5430 {
+struct C_da5430;
+struct C_da5430_1;
+struct C_da5430_2;
+struct C_da5430_3;
+struct C_da5430 {
+    void f_da5430(C_da5430_1* x1, C_da5430_2* x2, float s0);
+    float m0;
+};
+struct C_da5430_1 {
+    float m0;
+};
+struct C_da5430_2 {
+    float m0;
+};
+struct C_da5430_3 {
+    float m0;
+};
+extern C_da5430_3 data_1cc6e7c;
+void C_da5430::f_da5430(C_da5430_1* x1, C_da5430_2* x2, float s0) {
+    float s1_1 = x1->m0;
+    if (s1_1 > 0.0f) {
+        float s0_2 = s1_1 - data_1cc6e7c.m0 * s0;
+        x1->m0 = s0_2;
+        if (s0_2 <= 0.0f) {
+            x1->m0 = 0;
+            x2->m0 = 10.0f;
+            return;
+        }
+        return;
+    }
+    float s1_2 = *(float*)&x2->m0;
+    if (s1_2 > 0.0f) {
+        float s0_4 = s1_2 - data_1cc6e7c.m0 * s0;
+        *(float*)&x2->m0 = s0_4;
+        if (s0_4 <= 0.0f) {
+            x2->m0 = 0;
+            m0 = 1.0f;
+            return;
+        }
+        m0 = s0_4 / 10.0f + 1.0f;
+        return;
+    }
+}
+}
+
 namespace at_da5b90 {
 struct C_da5b90;
 struct C_da5b90_1;
@@ -2187,6 +2233,7 @@ void C_dafff0::f_dafff0() {
 // family 0x0da3cb0 _ZN3per9at_da3cb08C_da3cb08f_da3cb0Ev
 // family 0x0da3dd0 _ZN3per9at_da3dd08C_da3dd08f_da3dd0EPNS0_10C_da3dd0_2E
 // family 0x0da4100 _ZN3per9at_da41008C_da41008f_da4100EPNS0_10C_da4100_5E
+// family 0x0da5430 _ZN3per9at_da54308C_da54308f_da5430EPNS0_10C_da5430_1EPNS0_10C_da5430_2Ef
 // family 0x0da5b90 _ZN3per9at_da5b908C_da5b908f_da5b90Ev
 // family 0x0da8ab0 _ZN3per9at_da8ab08C_da8ab08f_da8ab0Ev
 // family 0x0da8ac0 _ZN3per9at_da8ac08C_da8ac08f_da8ac0Ev

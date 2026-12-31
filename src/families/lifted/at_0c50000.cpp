@@ -1487,6 +1487,93 @@ void C_c5d990::f_c5d990(void* x1) {
 }
 }
 
+namespace at_c5e270 {
+struct C_c5e270_1;
+struct C_c5e270;
+struct C_c5e270_1 {
+};
+struct C_c5e270 {
+    void sub_001bdb0(unsigned);
+    void f_c5e270(unsigned long x1);
+    void* m0;
+    char _8[0x9c];
+    unsigned short ma4;
+    char _a6[0x202];
+    C_c5e270_1 m2a8;
+    char _2a9[0xf];
+    unsigned char m2b8;
+    char _2b9[0x3f];
+    void* m2f8;
+    unsigned char m300;
+    char _301[0x3f];
+    void* m340;
+    unsigned char m348;
+    char _349[0x3f];
+    void* m388;
+    unsigned char m390;
+    char _391[0x3f];
+    void* m3d0;
+    char _3d8[0x48];
+    unsigned long m420;
+    char _428[0x60];
+    unsigned char m488;
+    char _489[0x7];
+    void* m490;
+    void* m498;
+    unsigned char m4a0;
+    char _4a1[0xf];
+    void* m4b0;
+    unsigned m4b8;
+    unsigned char m4bc;
+    char _4bd[0x23];
+    void* m4e0;
+    char _4e8[0x8];
+    void* m4f0;
+    char _4f8[0xc0];
+    void* m5b8;
+    unsigned char m5c0;
+    char _5c1[0x7];
+    void* m5c8;
+    void* m5d0;
+    void* m5d8;
+    void* m5e0;
+};
+extern char data_1b52ed0;
+extern char data_1c0d7a8;
+extern char data_1c0d8e0;
+void C_c5e270::f_c5e270(unsigned long x1) {
+    sub_001bdb0((unsigned)x1);
+    m0 = &data_1c0d7a8;
+    (unsigned long)__builtin_memset(&m2a8, 0, 480);
+    m488 = 127;
+    m4b8 = 0;
+    m4bc = 0;
+    m4a0 = 0;
+    m498 = nullptr;
+    m490 = nullptr;
+    *(unsigned short*)((char*)this + 1213) = 65535;
+    m4b0 = &data_1c0d8e0;
+    m5b8 = &data_1b52ed0;
+    m4e0 = nullptr;
+    m4f0 = nullptr;
+    m5c0 = 0;
+    m5e0 = nullptr;
+    m5d8 = nullptr;
+    m5d0 = nullptr;
+    ma4 = ma4 | 4097;
+    m5c8 = nullptr;
+    m2f8 = nullptr;
+    m2b8 = 0;
+    m340 = nullptr;
+    m300 = 0;
+    m3d0 = nullptr;
+    m390 = 0;
+    m388 = nullptr;
+    m348 = 0;
+    m420 = 0xffffffff;
+}
+}
+
 namespace at_c5e670 {
 struct C_c5e670;
 struct C_c5e670_1;
@@ -1742,6 +1829,7 @@ void C_c5fde0::f_c5fde0() {
 // family 0x0c5d5f0 _ZN3per9at_c5d5f08C_c5d5f08f_c5d5f0Ev
 // family 0x0c5d7f0 _ZN3per9at_c5d7f08C_c5d7f08f_c5d7f0EPv
 // family 0x0c5d990 _ZN3per9at_c5d9908C_c5d9908f_c5d990EPv
+// family 0x0c5e270 _ZN3per9at_c5e2708C_c5e2708f_c5e270Em
 // family 0x0c5e670 _ZN3per9at_c5e6708C_c5e6708f_c5e670Ev
 // family 0x0c5f5e0 _ZN3per9at_c5f5e08C_c5f5e08f_c5f5e0Ev
 // family 0x0c5fde0 _ZN3per9at_c5fde08C_c5fde08f_c5fde0Ev

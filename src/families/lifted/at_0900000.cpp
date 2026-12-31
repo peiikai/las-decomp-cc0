@@ -370,6 +370,62 @@ void f_901b10(C_901b10_0* x0, void* x1) {
 }
 }
 
+namespace at_9020a0 {
+struct C_9020a0_0;
+struct C_9020a0_1;
+struct C_9020a0_2;
+struct C_9020a0_0 {
+    void* m0;
+};
+struct C_9020a0_1 {
+    void* m0;
+    unsigned long m8;
+};
+struct C_9020a0_2 {
+    void* m0;
+    void* m8;
+};
+void lib__ZNSt11logic_errorC2EPKc(unsigned, void*) __asm__("_ZNSt11logic_errorC2EPKc");
+C_9020a0_0* lib___cxa_allocate_exception(unsigned) noexcept __asm__("__cxa_allocate_exception");
+void lib___cxa_free_exception(void*) noexcept __asm__("__cxa_free_exception");
+[[noreturn]] void* lib___cxa_throw(void*, void*, void*) __asm__("__cxa_throw");
+extern __attribute__((visibility("default"))) char lib__ZNSt12length_errorD1Ev __asm__("_ZNSt12length_errorD1Ev");
+extern __attribute__((visibility("default"))) char lib__ZTVSt12length_error __asm__("_ZTVSt12length_error");
+extern char data_16e564e;
+extern char data_1b50070;
+void f_9020a0(C_9020a0_1* x0, C_9020a0_2* x1) {
+    C_9020a0_0* x0_3;
+    C_9020a0_1* x19_1;
+    void* x1_1;
+    unsigned long x2_1;
+    x0->m0 = nullptr;
+    x0->m8 = 0;
+    x1_1 = x1->m0;
+    auto v_8_ = x1->m8;
+    x2_1 = (unsigned long)((!x1_1 ? 0 : v_8_));
+    if (x2_1 >= 8) {
+        x0_3 = lib___cxa_allocate_exception(16);
+        auto cw_ = [&]() INLINE {
+            lib___cxa_free_exception(x0_3);
+        };
+        Guard<decltype(cw_)> cw{cw_, false};
+        cw.on = true;
+        lib__ZNSt11logic_errorC2EPKc((unsigned)(unsigned long)x0_3, &data_16e564e);
+        cw.on = false;
+        x0_3->m0 = ((char*)&lib__ZTVSt12length_error + 16);
+        lib___cxa_throw(x0_3, &data_1b50070, (void*)(&lib__ZNSt12length_errorD1Ev));
+    } else {
+        x19_1 = x0;
+        x0->m8 = x2_1;
+        if (x2_1 != 0) {
+            (unsigned long)__builtin_memcpy(x19_1, x1_1, x2_1);
+            x19_1 = (C_9020a0_1*)((char*)x19_1 + x19_1->m8);
+        }
+        *(unsigned char*)x19_1 = 0;
+    }
+}
+}
+
 namespace at_902150 {
 struct C_902150_1;
 struct C_902150;
@@ -1275,6 +1331,58 @@ void C_90c180::f_90c180(C_90c180_3* x1, void* x2, void* x3) {
 }
 }
 
+namespace at_90c840 {
+struct C_90c840_0;
+struct C_90c840_1;
+struct C_90c840_2;
+struct C_90c840_0 {
+    unsigned char m0;
+};
+struct C_90c840_1 {
+    unsigned char m0;
+};
+struct C_90c840_2 {
+    unsigned char m0;
+    C_90c840_0 m1;
+    char _2[0x6];
+    unsigned long m8;
+    C_90c840_0* m10;
+};
+[[noreturn]] void lib__ZNKSt3__121__basic_string_commonILb1EE20__throw_length_errorEv(void*) __asm__("_ZNKSt3__121__basic_string_commonILb1EE20__throw_length_errorEv");
+void f_90c840(C_90c840_2* x0, C_90c840_1* x1, C_90c840_1* x2) {
+    C_90c840_0* x19_2;
+    unsigned long x23_1 = (unsigned long)x2 - (unsigned long)x1;
+    if (x23_1 >= 0xfffffffffffffff0ul) {
+        lib__ZNKSt3__121__basic_string_commonILb1EE20__throw_length_errorEv(x0);
+    } else {
+        C_90c840_1* x21_1 = x1;
+        if (x23_1 <= 22) {
+            x0->m0 = (unsigned)x23_1 << 1;
+            x19_2 = &x0->m1;
+        } else {
+            unsigned long x22_1 = x23_1 + 16 & 0xfffffffffffffff0ul;
+            C_90c840_0* x0_2 = (C_90c840_0*)::operator new(x22_1);
+            x0->m10 = x0_2;
+            x0->m8 = x23_1;
+            *(void**)x0 = (void*)(x22_1 | 1);
+            x19_2 = x0_2;
+        }
+        if (x21_1 != x2) {
+            C_90c840_0* x8_4 = x19_2;
+            do {
+                unsigned x9_1 = x21_1->m0;
+                x21_1 = x21_1 + 1;
+                x8_4->m0 = x9_1;
+                x8_4 = x8_4 + 1;
+            } while (x2 != x21_1);
+            x19_2 = (C_90c840_0*)((char*)x19_2 + x23_1);
+        }
+        x19_2->m0 = 0;
+        return;
+    }
+}
+}
+
 namespace at_90dfe0 {
 struct C_90dfe0;
 struct C_90dfe0_3;
@@ -1552,6 +1660,7 @@ L90ebac:;
 // family 0x0900c40 _ZN3per9at_900c408f_900c40Ev
 // family 0x0901520 _ZN3per9at_9015208f_901520Ev
 // family 0x0901b10 _ZN3per9at_901b108f_901b10EPNS0_10C_901b10_0EPv
+// family 0x09020a0 _ZN3per9at_9020a08f_9020a0EPNS0_10C_9020a0_1EPNS0_10C_9020a0_2E
 // family 0x0902150 _ZN3per9at_9021508C_9021508f_902150Ev
 // family 0x0902420 _ZN3per9at_9024208C_9024208f_902420EPNS0_10C_902420_1E
 // family 0x09024b0 _ZN3per9at_9024b08C_9024b08f_9024b0Ev
@@ -1574,6 +1683,7 @@ L90ebac:;
 // family 0x090bd60 _ZN3per9at_90bd608C_90bd608f_90bd60Ev
 // family 0x090c100 _ZN3per9at_90c1008C_90c1008f_90c100EPvS2_S2_
 // family 0x090c180 _ZN3per9at_90c1808C_90c1808f_90c180EPNS0_10C_90c180_3EPvS4_
+// family 0x090c840 _ZN3per9at_90c8408f_90c840EPNS0_10C_90c840_2EPNS0_10C_90c840_1ES4_
 // family 0x090dfe0 _ZN3per9at_90dfe08C_90dfe08f_90dfe0EPNS0_10C_90dfe0_1E
 // family 0x090dff0 _ZN3per9at_90dff08C_90dff08f_90dff0Ev
 // family 0x090e7b0 _ZN3per9at_90e7b08C_90e7b08f_90e7b0EPvS2_S2_PNS0_10C_90e7b0_2E

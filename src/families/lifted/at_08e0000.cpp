@@ -901,6 +901,38 @@ float C_8ebda0::f_8ebda0(C_8ebda0_2* x1, C_8ebda0_1* x2, unsigned p3) {
 }
 }
 
+namespace at_8ebec0 {
+struct C_8ebec0 {
+    void sub_08ebe20();
+    void f_8ebec0();
+    char _0[0x28];
+    unsigned m28;
+    unsigned m2c;
+    unsigned m30;
+};
+void C_8ebec0::f_8ebec0() {
+    unsigned x8_1;
+    x8_1 = m2c;
+    if (m30 >> 31 & 1) {
+        goto L8ebf04;
+    }
+n1:;
+    if (x8_1 >= m28) {
+        goto L8ebef8;
+    }
+L8ebee4:;
+    sub_08ebe20();
+    m2c = m30 + m2c;
+L8ebef8:;
+    return;
+L8ebf04:;
+    if ((int)x8_1 < 1) {
+        goto L8ebef8;
+    }
+    goto L8ebee4;
+}
+}
+
 namespace at_8ebf10 {
 struct C_8ebf10_1;
 struct C_8ebf10;
@@ -1504,6 +1536,7 @@ void C_8ef270::f_8ef270(void* x1, void* x2) {
 // family 0x08ebb30 _ZN3per9at_8ebb308C_8ebb308f_8ebb30Ej
 // family 0x08ebb70 _ZN3per9at_8ebb708C_8ebb708f_8ebb70Ej
 // family 0x08ebda0 _ZN3per9at_8ebda08C_8ebda08f_8ebda0EPNS0_10C_8ebda0_2EPNS0_10C_8ebda0_1Ej
+// family 0x08ebec0 _ZN3per9at_8ebec08C_8ebec08f_8ebec0Ev
 // family 0x08ebf10 _ZN3per9at_8ebf108C_8ebf108f_8ebf10Ev
 // family 0x08ebf70 _ZN3per9at_8ebf708C_8ebf708f_8ebf70Ev
 // family 0x08ec030 _ZN3per9at_8ec0308C_8ec0308f_8ec030Ev

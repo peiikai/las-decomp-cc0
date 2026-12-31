@@ -80,6 +80,7 @@ IMPORT unsigned ShowControllerSupport(nn::hid::ControllerSupportResultInfo*, nn:
 IMPORT void InitializeNpad() noexcept;
 IMPORT void SetNpadJoyAssignmentModeDual(unsigned int const&) noexcept;
 IMPORT void SetSupportedNpadIdType(unsigned int const*, unsigned long) noexcept;
+IMPORT void* GetNpadStyleSet(unsigned int const&) noexcept;
 }}
 namespace nn { namespace os {
 IMPORT void FinalizeTimerEvent(nn::os::TimerEventType*) noexcept;
@@ -138,6 +139,36 @@ void C_880710::f_880710() {
     m258 = x8_1;
     m2a0 = x8_1;
     m2e8 = x8_1;
+}
+}
+
+namespace at_8809b0 {
+struct C_8809b0;
+struct C_8809b0_1;
+struct C_8809b0 {
+    void sub_0880760(unsigned, unsigned, unsigned long);
+    void f_8809b0();
+    char _0[0x538];
+    unsigned char m538;
+    unsigned char m539;
+    char _53a[0x6];
+    unsigned m540;
+    char _544[0x28];
+    unsigned char m56c;
+};
+struct C_8809b0_1 {
+    unsigned m0;
+};
+void C_8809b0::f_8809b0() {
+    auto v_3_ = m538;
+    auto v_2_ = m539;
+    unsigned frc_; C_8809b0_1& frc = *(C_8809b0_1*)&frc_;
+    if (v_3_ != 0 && v_2_ != 0) {
+        unsigned x20_1 = m540;
+        frc.m0 = x20_1;
+        sub_0880760(0, x20_1, (unsigned long)nn::hid::GetNpadStyleSet(*(unsigned int const*)&frc) & 0xffffffff);
+        m56c = 1;
+    }
 }
 }
 
@@ -2243,6 +2274,7 @@ unsigned long f_88db80(void* x0, C_88db80_0* x1) {
 
 }
 // family 0x0880710 _ZN3per9at_8807108C_8807108f_880710Ev
+// family 0x08809b0 _ZN3per9at_8809b08C_8809b08f_8809b0Ev
 // family 0x0880e40 _ZN3per9at_880e408C_880e408f_880e40Ej
 // family 0x0880ea0 _ZN3per9at_880ea08C_880ea08f_880ea0Ev
 // family 0x0880ef0 _ZN3per9at_880ef08f_880ef0EPNS0_10C_880ef0_0E

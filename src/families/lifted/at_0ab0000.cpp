@@ -71,6 +71,121 @@ struct IMPORT Vector3f { static char ConstantOne; };
 }}
 
 namespace per {
+namespace at_ab5160 {
+struct C_ab5160_0;
+struct C_ab5160_1;
+struct C_ab5160_2;
+struct C_ab5160_3;
+struct C_ab5160_0 {
+    void* m0;
+    Owner* m8;
+};
+struct C_ab5160_1 {
+    void* m0;
+    Owner* m8;
+};
+struct C_ab5160_2 {
+    char _0[0x8];
+    Owner* m8;
+};
+struct C_ab5160_3 {
+    virtual void v0();
+    virtual void v1();
+    virtual void v2();
+    virtual void v3();
+    virtual void v4();
+    virtual void v5();
+    virtual void v6();
+    virtual void v7();
+    virtual void v8();
+    virtual void v9();
+    virtual void v10();
+    virtual void v11();
+    virtual void v12();
+    virtual void v13();
+    virtual void v14();
+    virtual void v15();
+    virtual void v16();
+    virtual void v17();
+    virtual void v18();
+    void* m8;
+    void* m10;
+};
+void sub_0ab4bc0(void*);
+void sub_0ab5920(void*, void*, void*);
+void sub_0ab6370(void*);
+void sub_0ab6620(void*, void*);
+void sub_0ab6c10(void*);
+void sub_0ab6e30(void*);
+void lib_placedv_21(void*, void*) __asm__("placedv:21");
+void f_ab5160(C_ab5160_3* x0) {
+    Owner* x0_10;
+    Owner* x0_2;
+    Owner* x20_1;
+    Owner* x20_2;
+    C_ab5160_0 fr20;
+    C_ab5160_1 fr10;
+    C_ab5160_2 fr0;
+    sub_0ab5920(&fr20, x0->m8, x0->m10);
+    x0_2 = fr20.m8;
+    fr10.m0 = fr20.m0;
+    fr10.m8 = x0_2;
+    if (x0_2) {
+        x0_2->__add_weak();
+    }
+    sub_0ab4bc0(x0_2);
+    {
+    auto c7_ = [&]() INLINE {
+        Owner* x0_16e = fr10.m8;
+        if (x0_16e) {
+            x0_16e->__release_weak();
+        }
+    };
+    put<21>(&fr0, x0);
+    Guard<decltype(c7_)> c7{c7_, true};
+    c7.on = false;
+    }
+    x20_1 = fr0.m8;
+    if (x20_1) {
+        x20_1->__release_shared();
+    }
+    {
+    auto c8_ = [&]() INLINE {
+        Owner* x0_16e = fr10.m8;
+        if (x0_16e) {
+            x0_16e->__release_weak();
+        }
+    };
+    Guard<decltype(c8_)> c8{c8_, true};
+    sub_0ab6370(x0);
+    sub_0ab6620(x0, &fr10);
+    sub_0ab6c10(x0);
+    sub_0ab6e30(x0);
+    put<21>(&fr20, x0);
+    c8.on = false;
+    }
+    x20_2 = fr20.m8;
+    if (x20_2) {
+        x20_2->__release_shared();
+    }
+    {
+    auto c9_ = [&]() INLINE {
+        Owner* x0_16e = fr10.m8;
+        if (x0_16e) {
+            x0_16e->__release_weak();
+        }
+    };
+    x0->v18();
+    Guard<decltype(c9_)> c9{c9_, true};
+    c9.on = false;
+    }
+    x0_10 = fr10.m8;
+    if (x0_10) {
+        x0_10->__release_weak();
+    }
+}
+}
+
 namespace at_ab5420 {
 struct C_ab5420;
 struct C_ab5420_1;
@@ -111,6 +226,58 @@ void C_ab5420::f_ab5420() {
         x0_2->__release_weak();
     }
     sub_001de40();
+}
+}
+
+namespace at_ab56a0 {
+struct C_ab56a0_1;
+struct C_ab56a0_2;
+struct C_ab56a0_0;
+struct C_ab56a0_1 {
+};
+struct C_ab56a0_2 {
+};
+struct C_ab56a0_0 {
+    char _0[0x80];
+    void* m80;
+    Owner* m88;
+    char _90[0x1d0];
+    C_ab56a0_1 m260;
+    char _261[0x6f];
+    C_ab56a0_2 m2d0;
+    char _2d1[0x28f];
+    unsigned char m560;
+    char _561[0x27];
+    unsigned long m588;
+    char _590[0x18];
+    float m5a8;
+    unsigned short m5ac;
+    char _5ae[0x2];
+    unsigned short m5b0;
+    unsigned char m5b2;
+};
+void sub_0ab5760(void*, unsigned);
+void sub_0fb68e0(void*, void*);
+void f_ab56a0(C_ab56a0_0* x0) {
+    void* x21_1 = x0->m80;
+    Owner* x20_1 = x0->m88;
+    if (x20_1) {
+        x20_1->__add_shared();
+        x20_1->__release_shared();
+    }
+    if (x21_1) {
+        void* x0_1 = x0->m80;
+        if (x0_1) {
+            sub_0fb68e0(x0_1, &x0->m260);
+        }
+    }
+    x0->m588 = 0xffff0000bf800000ul;
+    x0->m5a8 = -1.0f;
+    x0->m5ac = 65280;
+    x0->m5b0 = 0;
+    x0->m5b2 = 0;
+    x0->m560 = 10;
+    sub_0ab5760(&x0->m2d0, 0);
 }
 }
 
@@ -1472,7 +1639,9 @@ void C_abfa70::f_abfa70() {
 }
 
 }
+// family 0x0ab5160 _ZN3per9at_ab51608f_ab5160EPNS0_10C_ab5160_3E
 // family 0x0ab5420 _ZN3per9at_ab54208C_ab54208f_ab5420Ev
+// family 0x0ab56a0 _ZN3per9at_ab56a08f_ab56a0EPNS0_10C_ab56a0_0E
 // family 0x0ab6e30 _ZN3per9at_ab6e308C_ab6e308f_ab6e30Ev
 // family 0x0ab6f80 _ZN3per9at_ab6f808C_ab6f808f_ab6f80Ev
 // family 0x0ab6fa0 _ZN3per9at_ab6fa08C_ab6fa08f_ab6fa0Ev

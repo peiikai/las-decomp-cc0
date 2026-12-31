@@ -298,6 +298,54 @@ L5d24ec:;
 }
 }
 
+namespace at_5d2550 {
+struct C_5d2550_2;
+struct C_5d2550;
+struct C_5d2550_1;
+struct C_5d2550_3;
+struct C_5d2550_2 {
+    void sub_05d1e20(unsigned);
+};
+struct C_5d2550 {
+    void f_5d2550(unsigned p1);
+    char _0[0xff0];
+    C_5d2550_2 mff0;
+    char _ff1[0xc];
+    unsigned char mffd;
+    char _ffe[0x452];
+    void* m1450;
+    void* m1458;
+    char _1460[0x4];
+    unsigned char m1464;
+    char _1465[0x23];
+    C_5d2550_3* m1488;
+    char _1490[0x28];
+    C_5d2550_1* m14b8;
+};
+struct C_5d2550_1 {
+    char _0[0xca];
+    unsigned short mca;
+};
+struct C_5d2550_3 {
+    char _0[0x1c4];
+    unsigned char m1c4;
+};
+void C_5d2550::f_5d2550(unsigned p1) {
+    if (mffd != (unsigned char)p1) {
+        mff0.sub_05d1e20(p1);
+    }
+    m1488->m1c4 = 1;
+    m1458 = *(void**)((char*)&nn::util::Vector3f::ConstantZero + 8);
+    C_5d2550_1* x9_3 = m14b8;
+    void* x8_5 = *(void**)&nn::util::Vector3f::ConstantZero;
+    m1450 = x8_5;
+    x9_3->mca = x9_3->mca & 0xfffffff7;
+    C_5d2550_1* x8_8 = m14b8;
+    x8_8->mca = x8_8->mca & 0xffffff7f;
+    m1464 = 0;
+}
+}
+
 namespace at_5d2ec0 {
 struct C_5d2ec0_1;
 struct C_5d2ec0;
@@ -1399,6 +1447,7 @@ void C_5df5b0::f_5df5b0() noexcept {
 }
 // family 0x05d1d90 _ZN3per9at_5d1d908C_5d1d908f_5d1d90Ev
 // family 0x05d23a0 _ZN3per9at_5d23a08C_5d23a08f_5d23a0Ev
+// family 0x05d2550 _ZN3per9at_5d25508C_5d25508f_5d2550Ej
 // family 0x05d2ec0 _ZN3per9at_5d2ec08C_5d2ec08f_5d2ec0Ev
 // family 0x05d2f10 _ZN3per9at_5d2f108C_5d2f108f_5d2f10Ev
 // family 0x05d3010 _ZN3per9at_5d30108C_5d30108f_5d3010Ev

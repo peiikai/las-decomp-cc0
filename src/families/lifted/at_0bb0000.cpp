@@ -797,6 +797,58 @@ void C_bb3e70::f_bb3e70() {
 }
 }
 
+namespace at_bb40d0 {
+struct C_bb40d0_2;
+struct C_bb40d0_0;
+struct C_bb40d0_1;
+struct C_bb40d0_2 {
+};
+struct C_bb40d0_0 {
+    virtual void v0();
+    virtual void v1();
+    virtual void v2();
+    C_bb40d0_2 m8;
+};
+struct C_bb40d0_1 {
+    void* m0;
+    Owner* m8;
+};
+void sub_0bb0ee0(void*);
+void* lib___atomic_fetch_add(void*) __asm__("__atomic_fetch_add");
+void* lib___atomic_fetch_sub(void*) __asm__("__atomic_fetch_sub");
+unsigned f_bb40d0(C_bb40d0_1* x0) {
+    Owner* x0_1;
+    C_bb40d0_0* x0_2;
+    bool x20_2;
+    C_bb40d0_0* x19_1;
+    void* x8_1;
+    void* x9_1;
+    x0_1 = x0->m8;
+    if (x0_1) {
+        x0_2 = (C_bb40d0_0*)x0_1->lock();
+        x19_1 = x0_2;
+        if (x0_2) {
+            x9_1 = x0->m0;
+            x8_1 = &x19_1->m8;
+            __atomic_fetch_add((unsigned long*)x8_1, 1, __ATOMIC_RELAXED);
+            x20_2 = isAlive((const void*)x9_1);
+            if (!__atomic_fetch_sub((unsigned long*)x8_1, 1, __ATOMIC_ACQ_REL)) {
+                x19_1->v2();
+                ((Owner*)x19_1)->__release_weak();
+            }
+        } else {
+Lbb4150:;
+            x20_2 = 0;
+        }
+    } else {
+        x19_1 = nullptr;
+        goto Lbb4150;
+    }
+    sub_0bb0ee0(x19_1);
+    return x20_2;
+}
+}
+
 namespace at_bb49d0 {
 struct C_bb49d0_0;
 struct C_bb49d0_1;
@@ -1901,6 +1953,7 @@ Lbbf128:;
 // family 0x0bb35e0 _ZN3per9at_bb35e08C_bb35e08f_bb35e0Ev
 // family 0x0bb3650 _ZN3per9at_bb36508C_bb36508f_bb3650Ev
 // family 0x0bb3e70 _ZN3per9at_bb3e708C_bb3e708f_bb3e70Ev
+// family 0x0bb40d0 _ZN3per9at_bb40d08f_bb40d0EPNS0_10C_bb40d0_1E
 // family 0x0bb49d0 _ZN3per9at_bb49d08f_bb49d0EPNS0_10C_bb49d0_1EPNS0_10C_bb49d0_2E
 // family 0x0bb5080 _ZN3per9at_bb50808C_bb50808f_bb5080Ev
 // family 0x0bb5450 _ZN3per9at_bb54508C_bb54508f_bb5450EPvS2_

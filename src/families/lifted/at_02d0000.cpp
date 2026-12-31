@@ -62,7 +62,13 @@ struct Any; typedef void (Any::*Method)();
 inline INLINE float notSet() { float f; return f; }
 #define fundef notSet()          // a decimal argument the caller does not set
 template<class F> struct Guard { F f; bool on; inline INLINE ~Guard() { if (on) f(); } };
+#include "actor/copies.h"
+#include "actor/steps.h"
 #define IMPORT __attribute__((visibility("default")))
+namespace nn { namespace util {
+struct IMPORT Quaternion { static char ConstantIdentity; };
+struct IMPORT Vector3f { static char ConstantZero; };
+}}
 namespace std { inline namespace __1 {
 struct IMPORT recursive_mutex { ~recursive_mutex(); };
 }}
@@ -697,6 +703,293 @@ L2d8144:;
     x19_2->__release_shared();
 L2d815c:;
     return x20_2;
+}
+}
+
+namespace at_2d8510 {
+struct C_2d8510_6;
+struct C_2d8510;
+struct C_2d8510_1;
+struct C_2d8510_2;
+struct C_2d8510_3;
+struct C_2d8510_4;
+struct C_2d8510_5;
+struct C_2d8510_6 {
+    void sub_02d7140(unsigned);
+    void sub_02d8790();
+};
+struct C_2d8510 {
+    void sub_02d8700();
+    void sub_02d87e0();
+    void sub_02d95a0();
+    void sub_02da070();
+    void sub_02da530();
+    void sub_02db680();
+    void sub_02dbb00();
+    void sub_02dbe50();
+    void sub_02dbf60();
+    void f_2d8510();
+    char _0[0x40];
+    unsigned m40;
+    char _44[0xfac];
+    C_2d8510_6 mff0;
+    char _ff1[0xc];
+    unsigned char mffd;
+    char _ffe[0x402];
+    C_2d8510_2* m1400;
+    char _1408[0x3e8];
+    C_2d8510_1* m17f0;
+    char _17f8[0x12c];
+    float m1924;
+    char _1928[0x28];
+    Wide m1950;
+    char _1960[0x20];
+    unsigned m1980;
+    char _1984[0x6];
+    unsigned short m198a;
+    char _198c[0x4];
+    signed char m1990;
+    signed char m1991;
+};
+struct C_2d8510_1 {
+    unsigned sub_01310e0(unsigned);
+    char _0[0xcc];
+    unsigned short mcc;
+    char _ce[0xd];
+    unsigned char mdb;
+};
+struct C_2d8510_2 {
+    virtual void v0();
+    virtual void v1();
+    virtual void v2();
+    virtual void v3();
+    virtual void v4();
+    virtual void v5();
+    virtual void v6();
+    virtual void v7();
+    virtual void v8();
+    virtual void v9();
+    virtual void v10();
+    virtual void v11();
+    virtual void v12();
+    virtual void v13();
+    virtual void v14();
+    virtual void v15();
+    virtual void v16();
+    virtual void v17();
+    virtual void v18();
+    virtual void v19();
+    virtual void v20();
+    virtual void v21();
+    virtual bool v22();
+    void sub_0fb6b70();
+    char _8[0x88];
+    Wide m90;
+};
+struct C_2d8510_3 {
+    char _0[0x8];
+};
+struct C_2d8510_4 {
+    float m0;
+};
+struct C_2d8510_5 {
+    float m0;
+};
+void lib_placedv_26(void*, void*, void*, float, float) __asm__("placedv:26");
+extern C_2d8510_4 data_1cc6e80;
+extern C_2d8510_5 data_1cc6e88;
+void C_2d8510::f_2d8510() {
+    C_2d8510_3 frh;
+    C_2d8510_1* x0_1 = m17f0;
+    unsigned char x8_2 = topStep(x0_1->mcc);
+    if (x0_1->mdb < x8_2) {
+        unsigned x0_2 = x0_1->sub_01310e0(mffd);
+        if (mffd != (unsigned char)x0_2) {
+            mff0.sub_02d7140(x0_2);
+        }
+    }
+    if (m1980 - 1 <= 3) {
+        m1924 = data_1cc6e88.m0 + m1924;
+    } else {
+        m1924 = 0;
+    }
+    sub_02d8700();
+    put16(m1950, *(Wide*)&nn::util::Vector3f::ConstantZero);
+    mff0.sub_02d8790();
+    unsigned x9_3 = (unsigned)m1990;
+    if ((int)x9_3 < (int)m1991) {
+        m1990 = x9_3 + 1;
+    }
+    if (!(m40 >> 31 & 1)) {
+        sub_02d87e0();
+        sub_02d95a0();
+        C_2d8510_2* x0_8 = m1400;
+        if (x0_8->v22()) {
+            C_2d8510_2* x0_10 = m1400;
+            float s1_2 = data_1cc6e80.m0;
+            put<26, unsigned long, float, float>(&frh, x0_10, (unsigned long)&m1950, 0.0f, s1_2);
+            C_2d8510_2* x0_11 = m1400;
+            put16(x0_11->m90, *(Wide*)&nn::util::Quaternion::ConstantIdentity);
+            x0_11->sub_0fb6b70();
+        }
+        sub_02da070();
+        sub_02da530();
+        sub_02db680();
+        sub_02dbb00();
+        sub_02dbe50();
+        sub_02dbf60();
+    }
+    m198a = 0;
+}
+}
+
+namespace at_2dbe50 {
+struct C_2dbe50;
+struct C_2dbe50_1;
+struct C_2dbe50_2;
+struct C_2dbe50_3;
+struct C_2dbe50_4;
+struct C_2dbe50_5;
+struct C_2dbe50 {
+    void f_2dbe50() noexcept;
+    char _0[0xffd];
+    unsigned char mffd;
+    char _ffe[0x5f2];
+    C_2dbe50_3* m15f0;
+    char _15f8[0x18];
+    void* m1610;
+    char _1618[0x8];
+    void* m1620;
+    char _1628[0x338];
+    float m1960;
+    float m1964;
+    float m1968;
+};
+struct C_2dbe50_1 {
+    virtual void v0();
+    virtual void v1();
+    virtual void v2();
+    virtual void v3();
+    virtual void v4();
+    virtual void v5();
+    virtual void v6();
+    virtual void v7();
+    virtual void v8();
+    virtual void v9();
+    virtual void v10();
+    virtual void v11();
+    virtual void v12();
+    virtual void v13();
+    virtual void v14();
+    virtual void v15();
+    virtual void v16();
+    virtual unsigned v17();
+    virtual void v18();
+    virtual void v19();
+    virtual unsigned v20(void*);
+};
+struct C_2dbe50_2 {
+    virtual void v0();
+    virtual void v1();
+    virtual void v2();
+    virtual void v3();
+    virtual void v4();
+    virtual void v5();
+    virtual void v6();
+    virtual void v7();
+    virtual void v8();
+    virtual void v9();
+    virtual void v10();
+    virtual void v11();
+    virtual void v12();
+    virtual void v13();
+    virtual void v14();
+    virtual void v15();
+    virtual void v16();
+    virtual unsigned v17();
+    virtual void v18();
+    virtual void v19();
+    virtual unsigned v20(void*);
+};
+struct C_2dbe50_3 {
+    char _0[0xa0];
+    C_2dbe50_5* ma0;
+    char _a8[0x10];
+    unsigned mb8;
+};
+struct C_2dbe50_4 {
+    float m0;
+};
+struct C_2dbe50_5 {
+    char _0[0x8];
+    C_2dbe50_1* m8;
+    C_2dbe50_2* m10;
+};
+extern C_2dbe50_4 data_1cc6e88;
+void C_2dbe50::f_2dbe50() noexcept {
+    float s0_1;
+    float s1_1;
+    float s2_1;
+    float s3_1;
+    unsigned t1;
+    C_2dbe50_1* x0_1;
+    C_2dbe50_1* x0_3;
+    C_2dbe50_2* x0_5;
+    C_2dbe50_2* x0_7;
+    void* x1_1;
+    void* x1_2;
+    C_2dbe50_3* x8_15;
+    C_2dbe50_3* x8_7;
+    s0_1 = data_1cc6e88.m0;
+    s1_1 = m1960;
+    s2_1 = m1964;
+    s3_1 = m1968;
+    m1960 = __builtin_fminf(s0_1 + s1_1, 1.0f);
+    m1964 = __builtin_fminf(s0_1 + s2_1, 1.0f);
+    m1968 = __builtin_fminf(s0_1 + s3_1, 1.0f);
+    t1 = mffd;
+    if (t1 != 5) {
+        goto L2dbeac;
+    }
+n1:;
+    m1960 = 0;
+L2dbeac:;
+    x0_1 = m15f0->ma0->m8;
+    x1_1 = m1610;
+    if (!(x0_1->v20(x1_1) >> 0 & 1)) {
+        goto L2dbefc;
+    }
+n2:;
+    x8_7 = m15f0;
+    if ((int)x8_7->mb8 < 2) {
+        goto L2dbef8;
+    }
+n3:;
+    x0_3 = x8_7->ma0->m8;
+    if (x0_3 && x0_3->v17() >> 0 & 1) {
+        goto L2dbefc;
+    }
+L2dbef8:;
+    m1964 = 0;
+L2dbefc:;
+    x0_5 = m15f0->ma0->m10;
+    x1_2 = m1620;
+    if (!(x0_5->v20(x1_2) >> 0 & 1)) {
+        goto L2dbf4c;
+    }
+n6:;
+    x8_15 = m15f0;
+    if ((int)x8_15->mb8 < 3) {
+        goto L2dbf48;
+    }
+n7:;
+    x0_7 = x8_15->ma0->m10;
+    if (x0_7 && x0_7->v17() >> 0 & 1) {
+        goto L2dbf4c;
+    }
+L2dbf48:;
+    m1968 = 0;
+L2dbf4c:;
 }
 }
 
@@ -3825,6 +4118,8 @@ void C_2dffd0::f_2dffd0() {
 // family 0x02d79c0 _ZN3per9at_2d79c08C_2d79c08f_2d79c0Ev
 // family 0x02d7a60 _ZN3per9at_2d7a608C_2d7a608f_2d7a60Ev
 // family 0x02d8060 _ZN3per9at_2d80608C_2d80608f_2d8060Ev
+// family 0x02d8510 _ZN3per9at_2d85108C_2d85108f_2d8510Ev
+// family 0x02dbe50 _ZN3per9at_2dbe508C_2dbe508f_2dbe50Ev
 // family 0x02dede0 _ZN3per9at_2dede08C_2dede08f_2dede0Ev
 // family 0x02defb0 _ZN3per9at_2defb08C_2defb08f_2defb0Ev
 // family 0x02defd0 _ZN3per9at_2defd08C_2defd08f_2defd0Ev

@@ -62,6 +62,7 @@ struct Any; typedef void (Any::*Method)();
 inline INLINE float notSet() { float f; return f; }
 #define fundef notSet()          // a decimal argument the caller does not set
 template<class F> struct Guard { F f; bool on; inline INLINE ~Guard() { if (on) f(); } };
+#include "lib/vec.h"
 #include "actor/copies.h"
 #define IMPORT __attribute__((visibility("default")))
 namespace nn { namespace util {
@@ -835,6 +836,31 @@ void C_633e30::f_633e30(C_633e30_2* x1) {
             x19_2->__release_shared();
         }
     }
+}
+}
+
+namespace at_634180 {
+struct C_634180_1;
+struct C_634180;
+struct C_634180_1 {
+    void sub_0630a40(unsigned);
+};
+struct C_634180 {
+    void f_634180(bool p1, V4 q0);
+    char _0[0x1040];
+    C_634180_1 m1040;
+    char _1041[0xc];
+    unsigned char m104d;
+    char _104e[0x42e];
+    unsigned m147c;
+};
+void C_634180::f_634180(bool p1, V4 q0) {
+    if (m104d != 4 || !(vGet((p1 ? vNeg(q0) : q0), 1) <= 0.5f)) {
+        return;
+    }
+    C_634180_1* x8_5 = &m1040;
+    m147c = 0;
+    x8_5->sub_0630a40(5);
 }
 }
 
@@ -1868,6 +1894,7 @@ LOCAL void f_63eff0(C_63eff0_2* x0, C_63eff0_3* x1) {
 // family 0x0633be0 _ZN3per9at_633be08C_633be08f_633be0Ev
 // family 0x0633d50 _ZN3per9at_633d508f_633d50EPNS0_10C_633d50_0EPNS0_10C_633d50_1E
 // family 0x0633e30 _ZN3per9at_633e308C_633e308f_633e30EPNS0_10C_633e30_2E
+// family 0x0634180 _ZN3per9at_6341808C_6341808f_634180EbDv4_f
 // family 0x06384d0 _ZN3per9at_6384d08C_6384d08f_6384d0Ev
 // family 0x0638af0 _ZN3per9at_638af08C_638af08f_638af0Ev
 // family 0x063a450 _ZN3per9at_63a4508C_63a4508f_63a450Ev

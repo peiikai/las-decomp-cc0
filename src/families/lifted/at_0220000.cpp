@@ -103,6 +103,36 @@ LOCAL void f_225730(C_225730_0* x0, C_225730_1* x1, bool p2) {
 }
 }
 
+namespace at_225800 {
+struct C_225800_1;
+struct C_225800;
+struct C_225800_1 {
+    void sub_0212780(unsigned);
+};
+struct C_225800 {
+    void f_225800(bool p1, V4 q0);
+    char _0[0xff0];
+    C_225800_1 mff0;
+    char _ff1[0xc];
+    unsigned char mffd;
+};
+void C_225800::f_225800(bool p1, V4 q0) {
+    if (vGet((p1 ? vNeg(q0) : q0), 1) <= 0.5f) {
+        C_225800_1* x0_1 = &mff0;
+        unsigned long x8_2 = mffd;
+        if ((unsigned)x8_2 != 4) {
+            if ((unsigned)x8_2 == 1) {
+                x0_1->sub_0212780(2);
+                return;
+            }
+            return;
+        }
+        x0_1->sub_0212780(5);
+        return;
+    }
+}
+}
+
 namespace at_225b90 {
 struct C_225b90;
 struct C_225b90_1;
@@ -624,6 +654,7 @@ void C_22e940::f_22e940(C_22e940_1* x1, C_22e940_2* x2) {
 
 }
 // family 0x0225730 _ZN3per9at_2257308f_225730EPNS0_10C_225730_0EPNS0_10C_225730_1Eb
+// family 0x0225800 _ZN3per9at_2258008C_2258008f_225800EbDv4_f
 // family 0x0225b90 _ZN3per9at_225b908C_225b908f_225b90EPvS2_PNS0_10C_225b90_2E
 // family 0x0225c20 _ZN3per9at_225c208C_225c208f_225c20EPvmm
 // family 0x0225e70 _ZN3per9at_225e708C_225e708f_225e70Ev

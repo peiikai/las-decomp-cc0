@@ -1238,6 +1238,36 @@ void f_e4bcc0() noexcept {
 }
 }
 
+namespace at_e4cad0 {
+struct C_e4cad0_0 {
+    void* m0;
+    void* m8;
+    void* m10;
+    void* m18;
+    unsigned m20;
+    char _24[0x4];
+    void* m28;
+    void* m30;
+    void* m38;
+    void* m40;
+    unsigned char m48;
+};
+extern char data_1c26e08;
+void* f_e4cad0(void* x0, C_e4cad0_0* x1) {
+    x1->m20 = 0;
+    x1->m10 = nullptr;
+    x1->m18 = nullptr;
+    x1->m8 = nullptr;
+    x1->m28 = nullptr;
+    x1->m30 = nullptr;
+    x1->m0 = &data_1c26e08;
+    x1->m38 = nullptr;
+    x1->m40 = nullptr;
+    x1->m48 = 0;
+    return x1;
+}
+}
+
 namespace at_e4cce0 {
 struct C_e4cce0_0 {
     void* m0;
@@ -1727,6 +1757,7 @@ unsigned C_e4f930::f_e4f930() {
 // family 0x0e4b7a0 _ZN3per9at_e4b7a08C_e4b7a08f_e4b7a0EPNS0_10C_e4b7a0_3E
 // family 0x0e4bb20 _ZN3per9at_e4bb208C_e4bb208f_e4bb20Ev
 // family 0x0e4bcc0 _ZN3per9at_e4bcc08f_e4bcc0Ev
+// family 0x0e4cad0 _ZN3per9at_e4cad08f_e4cad0EPvPNS0_10C_e4cad0_0E
 // family 0x0e4cce0 _ZN3per9at_e4cce08f_e4cce0EPvPNS0_10C_e4cce0_0E
 // family 0x0e4cf00 _ZN3per9at_e4cf008f_e4cf00EPvPNS0_10C_e4cf00_0E
 // family 0x0e4d120 _ZN3per9at_e4d1208f_e4d120EPvPNS0_10C_e4d120_0E

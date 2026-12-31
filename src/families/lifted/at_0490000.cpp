@@ -63,6 +63,7 @@ inline INLINE float notSet() { float f; return f; }
 #define fundef notSet()          // a decimal argument the caller does not set
 template<class F> struct Guard { F f; bool on; inline INLINE ~Guard() { if (on) f(); } };
 #include "lib/vec.h"
+#include "actor/vec_set.h"
 
 namespace per {
 namespace at_491fe0 {
@@ -155,6 +156,59 @@ void C_491fe0::f_491fe0() {
     m250->v21(0);
     m260->v21(0);
     m270->v21(0);
+}
+}
+
+namespace at_492050 {
+struct C_492050;
+struct C_492050_1;
+struct C_492050_2;
+struct C_492050_3;
+struct C_492050_4;
+struct C_492050_5;
+struct C_492050 {
+    void f_492050();
+    char _0[0x250];
+    C_492050_2* m250;
+    char _258[0x8];
+    C_492050_3* m260;
+    char _268[0x8];
+    C_492050_4* m270;
+    char _278[0x10];
+    C_492050_5* m288;
+    char _290[0x14];
+    unsigned m2a4;
+    float m2a8;
+    float m2ac;
+};
+struct C_492050_1 {
+    V4 m0;
+};
+struct C_492050_2 {
+    void sub_0fb6e00(void*);
+};
+struct C_492050_3 {
+    void sub_0fb6e00(void*);
+};
+struct C_492050_4 {
+    void sub_0fb6e00(void*);
+};
+struct C_492050_5 {
+    char _0[0x10];
+    V4 m10;
+    V4 m20;
+};
+float sub_048e2c0();
+void C_492050::f_492050() {
+    C_492050_1 fr10;
+    m2a8 = 1.0f;
+    m2a4 = 0;
+    m2ac = -0.85f;
+    V4 q0_4 = vMul(m288->m20, vFour(vOne(2.3499999046325684f / sub_048e2c0()), 0));
+    fr10.m0 = vSub(m288->m10, q0_4);
+    m250->sub_0fb6e00(&fr10);
+    m260->sub_0fb6e00(&fr10);
+    m270->sub_0fb6e00(&fr10);
 }
 }
 
@@ -1532,6 +1586,7 @@ bool C_49d460::f_49d460() noexcept {
 
 }
 // family 0x0491fe0 _ZN3per9at_491fe08C_491fe08f_491fe0Ev
+// family 0x0492050 _ZN3per9at_4920508C_4920508f_492050Ev
 // family 0x04920f0 _ZN3per9at_4920f08C_4920f08f_4920f0Ev
 // family 0x04923c0 _ZN3per9at_4923c08C_4923c08f_4923c0Ev
 // family 0x0492480 _ZN3per9at_4924808f_492480EPNS0_10C_492480_5E

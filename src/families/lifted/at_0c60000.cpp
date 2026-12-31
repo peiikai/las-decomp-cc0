@@ -1031,6 +1031,72 @@ void C_c630c0::f_c630c0(C_c630c0_3* x1) noexcept {
 }
 }
 
+namespace at_c63860 {
+struct C_c63860_2;
+struct C_c63860;
+struct C_c63860_1;
+struct C_c63860_2 {
+};
+struct C_c63860 {
+    void f_c63860();
+    void* m0;
+    void* m8;
+    Owner* m10;
+    void* m18;
+    Owner* m20;
+    void* m28;
+    void* m30;
+    void* m38;
+    void* m40;
+    C_c63860_1* m48;
+    void* m50;
+    unsigned long m58;
+    C_c63860_2 m60;
+};
+struct C_c63860_1 {
+    void sub_00b0b60() noexcept;
+};
+void lib__ZNSt3__115recursive_mutexC1Ev(void*) __asm__("_ZNSt3__115recursive_mutexC1Ev");
+extern char data_1b59608;
+extern char data_1b59650;
+extern char data_1b59698;
+extern char data_1b596b0;
+extern char data_1c0db60;
+void C_c63860::f_c63860() {
+    m8 = nullptr;
+    m10 = nullptr;
+    m20 = nullptr;
+    m0 = &data_1c0db60;
+    m18 = nullptr;
+    m28 = &data_1b59608;
+    m30 = &data_1b59698;
+    m38 = &m28;
+    m48 = nullptr;
+    m50 = nullptr;
+    m40 = &m48;
+    m58 = 0x100000001ul;
+    auto cw_ = [&]() INLINE {
+        m48->sub_00b0b60();
+        m28 = &data_1b59650;
+        m30 = &data_1b59698;
+        m38 = nullptr;
+        Owner* x21_3e = m20;
+        if (x21_3e) {
+            x21_3e->__release_shared();
+        }
+        Owner* x0_6e = m10;
+        if (x0_6e) {
+            x0_6e->__release_weak();
+        }
+    };
+    Guard<decltype(cw_)> cw{cw_, false};
+    cw.on = true;
+    lib__ZNSt3__115recursive_mutexC1Ev(&m60);
+    cw.on = false;
+    m28 = &data_1b596b0;
+}
+}
+
 namespace at_c639f0 {
 struct C_c639f0;
 struct C_c639f0_1;
@@ -1774,6 +1840,7 @@ unsigned f_c6fea0(unsigned p0) noexcept {
 // family 0x0c62d50 _ZN3per9at_c62d508C_c62d508f_c62d50EPNS0_10C_c62d50_4E
 // family 0x0c62ed0 _ZN3per9at_c62ed08C_c62ed08f_c62ed0Ev
 // family 0x0c630c0 _ZN3per9at_c630c08C_c630c08f_c630c0EPNS0_10C_c630c0_3E
+// family 0x0c63860 _ZN3per9at_c638608C_c638608f_c63860Ev
 // family 0x0c639f0 _ZN3per9at_c639f08C_c639f08f_c639f0Ev
 // family 0x0c63bb0 _ZN3per9at_c63bb08C_c63bb08f_c63bb0EPNS0_10C_c63bb0_2E
 // family 0x0c63c80 _ZN3per9at_c63c808C_c63c808f_c63c80Ev

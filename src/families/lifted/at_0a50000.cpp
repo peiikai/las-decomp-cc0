@@ -62,6 +62,7 @@ struct Any; typedef void (Any::*Method)();
 inline INLINE float notSet() { float f; return f; }
 #define fundef notSet()          // a decimal argument the caller does not set
 template<class F> struct Guard { F f; bool on; inline INLINE ~Guard() { if (on) f(); } };
+#include "actor/holds.h"
 
 namespace per {
 namespace at_a50bd0 {
@@ -779,6 +780,81 @@ void C_a54fb0::f_a54fb0(void* x1, unsigned p2) {
 }
 }
 
+namespace at_a55340 {
+struct C_a55340;
+struct C_a55340_1;
+struct C_a55340_2;
+struct C_a55340_3;
+struct C_a55340_4;
+struct C_a55340_5;
+struct C_a55340 {
+    void f_a55340(C_a55340_5* x1);
+    C_a55340_2* m0;
+};
+struct C_a55340_1 {
+    virtual void v0();
+    virtual void v1();
+    virtual void v2();
+    virtual void v3();
+    virtual void v4();
+    virtual void v5();
+    virtual void v6();
+    virtual void v7();
+    virtual void v8();
+    virtual void v9();
+    virtual void v10();
+    virtual void v11();
+    virtual void v12();
+    virtual void v13();
+    virtual void v14();
+    virtual void v15();
+    virtual void v16(unsigned);
+};
+struct C_a55340_2 {
+    char _0[0xd8];
+    C_a55340_1* md8;
+    Owner* me0;
+};
+struct C_a55340_3 {
+    bool sub_109f7b0(void*);
+    void* m0;
+};
+struct C_a55340_4 {
+    void* m0;
+    unsigned long m8;
+};
+struct C_a55340_5 {
+    void* m0;
+};
+extern char data_16dad2d;
+void C_a55340::f_a55340(C_a55340_5* x1) {
+    bool x0_2;
+    Owner* x19_2;
+    C_a55340_1* x8_3;
+    C_a55340_2* x9_3;
+    C_a55340_3 fr18;
+    C_a55340_4 fr8;
+    fr18.m0 = x1->m0;
+    fr8.m0 = &data_16dad2d;
+    fr8.m8 = 7;
+    {
+    auto c9_ = [&]() INLINE {
+    };
+    Guard<decltype(c9_)> c9{c9_, true};
+    x0_2 = fr18.sub_109f7b0(&fr8);
+    c9.on = false;
+    }
+    x9_3 = m0;
+    x19_2 = x9_3->me0;
+    x8_3 = x9_3->md8;
+    if (x19_2) {
+        x19_2->__add_shared();
+    }
+    HOLDS((unsigned long)x19_2);
+    x8_3->v16(x0_2);
+}
+}
+
 namespace at_a568a0 {
 struct C_a568a0;
 struct C_a568a0_1;
@@ -1275,6 +1351,7 @@ La5f848:;
 // family 0x0a547e0 _ZN3per9at_a547e08C_a547e08f_a547e0EPNS0_10C_a547e0_1E
 // family 0x0a54880 _ZN3per9at_a548808f_a54880EPv
 // family 0x0a54fb0 _ZN3per9at_a54fb08C_a54fb08f_a54fb0EPvj
+// family 0x0a55340 _ZN3per9at_a553408C_a553408f_a55340EPNS0_10C_a55340_5E
 // family 0x0a568a0 _ZN3per9at_a568a08C_a568a08f_a568a0Ev
 // family 0x0a568f0 _ZN3per9at_a568f08f_a568f0EPNS0_10C_a568f0_2E
 // family 0x0a57280 _ZN3per9at_a572808C_a572808f_a57280EPv

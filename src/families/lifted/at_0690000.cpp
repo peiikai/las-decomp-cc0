@@ -1207,6 +1207,164 @@ void f_69b710(C_69b710_1* x0) {
 }
 }
 
+namespace at_69b980 {
+struct C_69b980_7;
+struct C_69b980;
+struct C_69b980_1;
+struct C_69b980_2;
+struct C_69b980_3;
+struct C_69b980_4;
+struct C_69b980_5;
+struct C_69b980_9;
+struct C_69b980_6;
+struct C_69b980_8;
+struct C_69b980_7 {
+    void sub_069bca0(unsigned);
+};
+struct C_69b980 {
+    void sub_069ab90(void*, void*, unsigned);
+    void sub_069bb50(void*, void*);
+    void sub_069bce0(void*);
+    unsigned f_69b980(void* x1, C_69b980_6* x2);
+    char _0[0xff0];
+    C_69b980_7 mff0;
+    char _ff1[0xc];
+    unsigned char mffd;
+    char _ffe[0x4b2];
+    C_69b980_2* m14b0;
+    char _14b8[0x18];
+    C_69b980_3* m14d0;
+    char _14d8[0x8];
+    C_69b980_4* m14e0;
+    char _14e8[0xa8];
+    void* m1590;
+    char _1598[0x19];
+    unsigned char m15b1;
+    unsigned char m15b2;
+};
+struct C_69b980_1 {
+    void* m0;
+    unsigned long m8;
+};
+struct C_69b980_2 {
+    char _0[0x58];
+    C_69b980_5* m58;
+    void* m60;
+    char _68[0x58];
+    unsigned long mc0;
+    char _c8[0x4];
+    unsigned short mcc;
+};
+struct C_69b980_3 {
+    virtual void v0();
+    virtual void v1();
+    virtual void v2();
+    virtual void v3();
+    virtual void v4();
+    virtual void v5();
+    virtual void v6();
+    virtual void v7();
+    virtual void v8();
+    virtual void v9();
+    virtual void v10();
+    virtual void v11();
+    virtual void v12();
+    virtual void v13();
+    virtual void v14();
+    virtual void v15();
+    virtual void v16();
+    virtual void v17();
+    virtual void v18();
+    virtual void v19();
+    virtual void v20();
+    virtual void v21(unsigned);
+};
+struct C_69b980_4 {
+    virtual void v0();
+    virtual void v1();
+    virtual void v2();
+    virtual void v3();
+    virtual void v4();
+    virtual void v5();
+    virtual void v6();
+    virtual void v7();
+    virtual void v8();
+    virtual void v9();
+    virtual void v10();
+    virtual void v11();
+    virtual void v12();
+    virtual void v13();
+    virtual void v14();
+    virtual void v15();
+    virtual void v16();
+    virtual void v17();
+    virtual void v18();
+    virtual void v19();
+    virtual void v20();
+    virtual void v21(unsigned);
+};
+struct C_69b980_5 {
+    void sub_00e84b0(unsigned, unsigned);
+};
+struct C_69b980_9 {
+};
+struct C_69b980_6 {
+    char _0[0x20];
+    C_69b980_8* m20;
+    char _28[0x8];
+    C_69b980_9 m30;
+};
+struct C_69b980_8 {
+    char _0[0xd];
+    unsigned char md;
+};
+extern char data_16c9fab;
+extern char data_16d0dc8;
+unsigned C_69b980::f_69b980(void* x1, C_69b980_6* x2) {
+    unsigned x0_8;
+    C_69b980_1 fr0;
+    C_69b980_2* x8_1 = m14b0;
+    if ((int)*(short*)((char*)x8_1 + 196) < (int)*(short*)((char*)x8_1 + 198)) {
+        x0_8 = 0;
+    } else {
+        if (x2->m20->md != 3) {
+            x8_1->mc0 = 0xa00003dcccccdul;
+            fr0.m0 = &data_16d0dc8;
+            fr0.m8 = 7;
+            sub_069bb50(&fr0, &x2->m30);
+            m15b1 = 0;
+            if (mffd != 1) {
+                mff0.sub_069bca0(3);
+            }
+        } else {
+            C_69b980_3* x0_1 = m14d0;
+            x0_1->v21(0);
+            C_69b980_4* x0_2 = m14e0;
+            x0_2->v21(0);
+            m1590 = nullptr;
+            sub_069ab90(x1, x2, 1);
+            C_69b980_2* x21_2 = m14b0;
+            C_69b980_5* x8_6 = x21_2->m58;
+            void* x20_2 = x21_2->m60;
+            if (isAlive(Copy((const void*)x8_6, (Owner*)x20_2))) {
+                x21_2->m58->sub_00e84b0(0, 0);
+            }
+            fr0.m0 = &data_16c9fab;
+            fr0.m8 = 11;
+            sub_069bce0(&fr0);
+            unsigned x9_7 = m15b2 + 1;
+            m15b2 = x9_7;
+            if ((x9_7 & 255) >= 3) {
+                m14b0->mcc = 0;
+                mff0.sub_069bca0(5);
+            }
+        }
+        x0_8 = 1;
+    }
+    return x0_8;
+}
+}
+
 namespace at_69bce0 {
 struct C_69bce0;
 struct C_69bce0_1;
@@ -1593,6 +1751,7 @@ void f_69e520(C_69e520_4* x0) {
 // family 0x0696900 _ZN3per9at_6969008C_6969008f_696900Ev
 // family 0x0698cd0 _ZN3per9at_698cd08C_698cd08f_698cd0Em
 // family 0x069b710 _ZN3per9at_69b7108f_69b710EPNS0_10C_69b710_1E
+// family 0x069b980 _ZN3per9at_69b9808C_69b9808f_69b980EPvPNS0_10C_69b980_6E
 // family 0x069bce0 _ZN3per9at_69bce08C_69bce08f_69bce0EPv
 // family 0x069c300 _ZN3per9at_69c3008C_69c3008f_69c300Ev
 // family 0x069e520 _ZN3per9at_69e5208f_69e520EPNS0_10C_69e520_4E

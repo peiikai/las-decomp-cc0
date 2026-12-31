@@ -137,6 +137,82 @@ void C_be1080::f_be1080(unsigned p1) {
 }
 }
 
+namespace at_be1b60 {
+struct C_be1b60 {
+    void* sub_001bdb0(void*);
+    void* f_be1b60(void* x1);
+    void* m0;
+    char _8[0x9c];
+    unsigned short ma4;
+    char _a6[0x20a];
+    void* m2b0;
+    unsigned m2b8;
+    unsigned short m2bc;
+    unsigned char m2be;
+    char _2bf[0x21];
+    void* m2e0;
+    char _2e8[0x8];
+    void* m2f0;
+    char _2f8[0x90];
+    void* m388;
+    unsigned char m390;
+    char _391[0x7];
+    void* m398;
+    void* m3a0;
+    void* m3a8;
+    void* m3b0;
+    void* m3b8;
+    void* m3c0;
+    void* m3c8;
+    void* m3d0;
+    void* m3d8;
+    void* m3e0;
+    void* m3e8;
+    void* m3f0;
+    void* m3f8;
+    void* m400;
+    void* m408;
+    unsigned m410;
+    unsigned m414;
+    unsigned m418;
+};
+extern char data_1b537d0;
+extern char data_1c05bf0;
+extern char data_1c05d28;
+void* C_be1b60::f_be1b60(void* x1) {
+    void* x0_1 = sub_001bdb0(x1);
+    m0 = &data_1c05bf0;
+    m2b8 = 0;
+    m2bc = 65280;
+    m2be = 255;
+    m2b0 = &data_1c05d28;
+    m2e0 = nullptr;
+    m2f0 = nullptr;
+    m388 = &data_1b537d0;
+    m390 = 0;
+    m398 = nullptr;
+    m3a0 = nullptr;
+    m3a8 = nullptr;
+    m3b0 = nullptr;
+    m3b8 = nullptr;
+    m3c0 = nullptr;
+    m3c8 = nullptr;
+    m3d0 = nullptr;
+    m3d8 = nullptr;
+    m3e0 = nullptr;
+    m3e8 = nullptr;
+    m3f0 = nullptr;
+    m3f8 = nullptr;
+    m400 = nullptr;
+    m408 = nullptr;
+    m410 = 0;
+    m414 = 50331649;
+    m418 = 0;
+    ma4 = ma4 | 4096;
+    return x0_1;
+}
+}
+
 namespace at_be2160 {
 struct C_be2160_1;
 struct C_be2160;
@@ -2066,6 +2142,7 @@ void C_bec570::f_bec570() {
 
 }
 // family 0x0be1080 _ZN3per9at_be10808C_be10808f_be1080Ej
+// family 0x0be1b60 _ZN3per9at_be1b608C_be1b608f_be1b60EPv
 // family 0x0be2160 _ZN3per9at_be21608C_be21608f_be2160Ev
 // family 0x0be23b0 _ZN3per9at_be23b08C_be23b08f_be23b0Ev
 // family 0x0be2770 _ZN3per9at_be27708C_be27708f_be2770Ev

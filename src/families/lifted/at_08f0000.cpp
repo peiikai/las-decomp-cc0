@@ -713,6 +713,66 @@ void* f_8f1740(void* x0, void* x1) {
 }
 }
 
+namespace at_8f19f0 {
+struct C_8f19f0_0;
+struct C_8f19f0_1;
+struct C_8f19f0_2;
+struct C_8f19f0_0 {
+    void* m0;
+};
+struct C_8f19f0_1 {
+    void* m0;
+    void* m8;
+    void* m10;
+    unsigned long m18;
+};
+struct C_8f19f0_2 {
+    void* m0;
+    void* m8;
+};
+void lib__ZNSt11logic_errorC2EPKc(unsigned, void*) __asm__("_ZNSt11logic_errorC2EPKc");
+C_8f19f0_0* lib___cxa_allocate_exception(unsigned) noexcept __asm__("__cxa_allocate_exception");
+void lib___cxa_free_exception(void*) noexcept __asm__("__cxa_free_exception");
+[[noreturn]] void* lib___cxa_throw(void*, void*, void*) __asm__("__cxa_throw");
+extern __attribute__((visibility("default"))) char lib__ZNSt12length_errorD1Ev __asm__("_ZNSt12length_errorD1Ev");
+extern __attribute__((visibility("default"))) char lib__ZTVSt12length_error __asm__("_ZTVSt12length_error");
+extern char data_16e564e;
+extern char data_1b50070;
+void f_8f19f0(C_8f19f0_1* x0, C_8f19f0_2* x1) {
+    C_8f19f0_0* x0_3;
+    C_8f19f0_1* x19_1;
+    void* x1_1;
+    unsigned long x2_1;
+    x0->m0 = nullptr;
+    x0->m18 = 0;
+    x0->m8 = nullptr;
+    x0->m10 = nullptr;
+    x1_1 = x1->m0;
+    auto v_10_ = x1->m8;
+    x2_1 = (unsigned long)((!x1_1 ? 0 : v_10_));
+    if (x2_1 >= 24) {
+        x0_3 = lib___cxa_allocate_exception(16);
+        auto cw_ = [&]() INLINE {
+            lib___cxa_free_exception(x0_3);
+        };
+        Guard<decltype(cw_)> cw{cw_, false};
+        cw.on = true;
+        lib__ZNSt11logic_errorC2EPKc((unsigned)(unsigned long)x0_3, &data_16e564e);
+        cw.on = false;
+        x0_3->m0 = ((char*)&lib__ZTVSt12length_error + 16);
+        lib___cxa_throw(x0_3, &data_1b50070, (void*)(&lib__ZNSt12length_errorD1Ev));
+    } else {
+        x19_1 = x0;
+        x0->m18 = x2_1;
+        if (x2_1 != 0) {
+            (unsigned long)__builtin_memcpy(x19_1, x1_1, x2_1);
+            x19_1 = (C_8f19f0_1*)((char*)x19_1 + x19_1->m18);
+        }
+        *(unsigned char*)x19_1 = 0;
+    }
+}
+}
+
 namespace at_8f1ce0 {
 struct C_8f1ce0 {
     void sub_08e4610();
@@ -2040,6 +2100,7 @@ void C_8fd750::f_8fd750() {
 // family 0x08f1560 _ZN3per9at_8f15608C_8f15608f_8f1560Ev
 // family 0x08f16e0 _ZN3per9at_8f16e08f_8f16e0EPvS1_
 // family 0x08f1740 _ZN3per9at_8f17408f_8f1740EPvS1_
+// family 0x08f19f0 _ZN3per9at_8f19f08f_8f19f0EPNS0_10C_8f19f0_1EPNS0_10C_8f19f0_2E
 // family 0x08f1ce0 _ZN3per9at_8f1ce08C_8f1ce08f_8f1ce0Ev
 // family 0x08f1cf0 _ZN3per9at_8f1cf08C_8f1cf08f_8f1cf0Ev
 // family 0x08f1f90 _ZN3per9at_8f1f908C_8f1f908f_8f1f90EPNS0_10C_8f1f90_2E

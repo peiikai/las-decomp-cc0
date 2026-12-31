@@ -1267,6 +1267,43 @@ void C_9147b0::f_9147b0() {
 }
 }
 
+namespace at_914f10 {
+struct C_914f10;
+struct C_914f10_1;
+struct C_914f10_2;
+struct C_914f10_3;
+struct C_914f10 {
+    void* f_914f10(C_914f10_2* x1, unsigned long x2, void* x3, void* x4);
+    char _0[0x8];
+    C_914f10_3* m8;
+};
+struct C_914f10_1 {
+    void* m0;
+};
+struct C_914f10_2 {
+    void* m0;
+};
+struct C_914f10_3 {
+    void* m0;
+};
+void lib__ZN2nn2fs8ReadFileEPmNS0_10FileHandleElPvm(void*, void*, unsigned long, void*, void*) noexcept __asm__("_ZN2nn2fs8ReadFileEPmNS0_10FileHandleElPvm");
+void* C_914f10::f_914f10(C_914f10_2* x1, unsigned long x2, void* x3, void* x4) {
+    C_914f10_1 fr8;
+    void* x0_2 = nullptr;
+    fr8.m0 = nullptr;
+    if (!(x2 >> 63 & 1) && x1 && x3 && x4) {
+        void* x1_1 = x1->m0;
+        if (x1_1 == m8->m0) {
+            lib__ZN2nn2fs8ReadFileEPmNS0_10FileHandleElPvm(&fr8, x1_1, x2, x3, x4);
+            x0_2 = fr8.m0;
+        } else {
+            x0_2 = nullptr;
+        }
+    }
+    return x0_2;
+}
+}
+
 namespace at_914f70 {
 struct C_914f70;
 struct C_914f70_1;
@@ -2121,6 +2158,31 @@ void C_918f30::f_918f30() {
     m38.~recursive_mutex();
     m20->sub_0918e40();
     ::operator delete(this);
+}
+}
+
+namespace at_919df0 {
+struct C_919df0 {
+    void f_919df0();
+    char _0[0x90];
+    float m90;
+    float m94;
+    char _98[0x28];
+    void* mc0;
+    char _c8[0x28];
+    void* mf0;
+    char _f8[0x28];
+    void* m120;
+};
+void C_919df0::f_919df0() {
+    if (!mc0 || !mf0 || !m120 || m90 <= 1.1920928955078125e-07f) {
+        return;
+    }
+    float s0_2 = m94;
+    if ((bits<unsigned>(s0_2) & 2139095040) == 2139095040 || !(s0_2 <= 0.0f)) {
+        return;
+    }
+    m94 = 0;
 }
 }
 
@@ -3491,6 +3553,7 @@ void C_91fff0::f_91fff0() {
 // family 0x09146f0 _ZN3per9at_9146f08C_9146f08f_9146f0EPNS0_10C_9146f0_2E
 // family 0x0914760 _ZN3per9at_9147608C_9147608f_914760EPNS0_10C_914760_1E
 // family 0x09147b0 _ZN3per9at_9147b08C_9147b08f_9147b0Ev
+// family 0x0914f10 _ZN3per9at_914f108C_914f108f_914f10EPNS0_10C_914f10_2EmPvS4_
 // family 0x0914f70 _ZN3per9at_914f708C_914f708f_914f70EPNS0_10C_914f70_2E
 // family 0x0914fc0 _ZN3per9at_914fc08C_914fc08f_914fc0EPNS0_10C_914fc0_1EPNS0_10C_914fc0_2E
 // family 0x09150b0 _ZN3per9at_9150b08C_9150b08f_9150b0EPvS2_
@@ -3511,6 +3574,7 @@ void C_91fff0::f_91fff0() {
 // family 0x0918d30 _ZN3per9at_918d308C_918d308f_918d30Ev
 // family 0x0918ee0 _ZN3per9at_918ee08C_918ee08f_918ee0Ev
 // family 0x0918f30 _ZN3per9at_918f308C_918f308f_918f30Ev
+// family 0x0919df0 _ZN3per9at_919df08C_919df08f_919df0Ev
 // family 0x0919fe0 _ZN3per9at_919fe08C_919fe08f_919fe0Ev
 // family 0x091a0b0 _ZN3per9at_91a0b08C_91a0b08f_91a0b0Ev
 // family 0x091a550 _ZN3per9at_91a5508C_91a5508f_91a550Ev

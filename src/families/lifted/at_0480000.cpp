@@ -62,6 +62,7 @@ struct Any; typedef void (Any::*Method)();
 inline INLINE float notSet() { float f; return f; }
 #define fundef notSet()          // a decimal argument the caller does not set
 template<class F> struct Guard { F f; bool on; inline INLINE ~Guard() { if (on) f(); } };
+#include "lib/vec.h"
 #include "actor/copies.h"
 #include "actor/random.h"
 #define IMPORT __attribute__((visibility("default")))
@@ -1131,6 +1132,43 @@ float f_48e2c0() {
 }
 }
 
+namespace at_48e320 {
+struct C_48e320;
+struct C_48e320_1;
+struct C_48e320_2;
+struct C_48e320_3;
+struct C_48e320 {
+    void f_48e320();
+    char _0[0x250];
+    C_48e320_3* m250;
+    char _258[0x30];
+    C_48e320_2* m288;
+    char _290[0x14];
+    unsigned m2a4;
+    unsigned m2a8;
+    unsigned m2ac;
+};
+struct C_48e320_1 {
+    V4 m0;
+};
+struct C_48e320_2 {
+    V4 m0;
+};
+struct C_48e320_3 {
+    void sub_0fb6e00(void*);
+};
+void C_48e320::f_48e320() {
+    C_48e320_1 fr0;
+    m2a4 = 0;
+    m2a8 = 0;
+    m2ac = 0;
+    C_48e320_3* x0_1 = m250;
+    C_48e320_2* x9_1 = m288;
+    fr0.m0 = vAdd(x9_1->m0, vMake(0.0f, -2.3499999046325684f, 0.0f, 0.0f));
+    x0_1->sub_0fb6e00(&fr0);
+}
+}
+
 namespace at_48e690 {
 struct C_48e690;
 struct C_48e690_1;
@@ -1627,6 +1665,7 @@ void C_48fee0::f_48fee0(C_48fee0_1* x1, unsigned p2, void* x3) {
 // family 0x048d7b0 _ZN3per9at_48d7b08C_48d7b08f_48d7b0Eh
 // family 0x048e260 _ZN3per9at_48e2608f_48e260Ev
 // family 0x048e2c0 _ZN3per9at_48e2c08f_48e2c0Ev
+// family 0x048e320 _ZN3per9at_48e3208C_48e3208f_48e320Ev
 // family 0x048e690 _ZN3per9at_48e6908C_48e6908f_48e690EPNS0_10C_48e690_1E
 // family 0x048eb30 _ZN3per9at_48eb308C_48eb308f_48eb30EPNS0_10C_48eb30_1E
 // family 0x048ed80 _ZN3per9at_48ed808C_48ed808f_48ed80EPNS0_10C_48ed80_1E

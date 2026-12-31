@@ -1735,6 +1735,139 @@ unsigned long C_a8d9d0::f_a8d9d0(C_a8d9d0_1* x1) {
 }
 }
 
+namespace at_a8dc30 {
+struct C_a8dc30_6;
+struct C_a8dc30;
+struct C_a8dc30_1;
+struct C_a8dc30_2;
+struct C_a8dc30_3;
+struct C_a8dc30_4;
+struct C_a8dc30_5;
+struct C_a8dc30_7;
+struct C_a8dc30_6 {
+    void sub_0a8b960(unsigned);
+};
+struct C_a8dc30 {
+    virtual void v0();
+    virtual void v1();
+    virtual void v2();
+    virtual void v3();
+    virtual void v4();
+    virtual void v5();
+    virtual void v6();
+    virtual void v7();
+    virtual void v8();
+    virtual void v9();
+    virtual void v10();
+    virtual void v11();
+    virtual void v12();
+    virtual void v13();
+    virtual void v14();
+    virtual void v15();
+    virtual void v16();
+    virtual void v17();
+    virtual void v18();
+    virtual void v19();
+    virtual void v20();
+    virtual void v21();
+    virtual void v22();
+    virtual void v23();
+    virtual void v24();
+    virtual void v25();
+    virtual void v26();
+    virtual void v27();
+    virtual void v28();
+    virtual void v29();
+    virtual void v30();
+    virtual void v31();
+    virtual void v32();
+    virtual void v33();
+    virtual void v34();
+    virtual void v35();
+    virtual void v36();
+    virtual void v37();
+    virtual void v38();
+    virtual void v39(unsigned, unsigned);
+    void sub_0a8b6e0();
+    void f_a8dc30(C_a8dc30_5* x1);
+    char _8[0x2a8];
+    C_a8dc30_6 m2b0;
+    char _2b1[0x23f];
+    C_a8dc30_3* m4f0;
+    char _4f8[0x58];
+    float m550;
+    char _554[0x8c];
+    void* m5e0;
+    void* m5e8;
+    char _5f0[0x54];
+    unsigned char m644;
+    char _645[0x3];
+    unsigned m648;
+    char _64c[0x9];
+    unsigned char m655;
+};
+struct C_a8dc30_1 {
+    void* m0;
+    unsigned long m8;
+};
+struct C_a8dc30_2 {
+    void* m0;
+    unsigned long m8;
+};
+struct C_a8dc30_3 {
+    char _0[0x58];
+    C_a8dc30_4* m58;
+};
+struct C_a8dc30_4 {
+    void sub_10d4410(void*, void*);
+    void sub_10d4ee0(void*, void*);
+    bool sub_10d5400(void*, void*);
+};
+struct C_a8dc30_5 {
+    C_a8dc30_7* m0;
+};
+struct C_a8dc30_7 {
+    char _0[0xa8];
+    unsigned ma8;
+};
+extern char data_16bba05;
+extern char data_16dc7b9;
+void C_a8dc30::f_a8dc30(C_a8dc30_5* x1) {
+    C_a8dc30_1 fr10;
+    C_a8dc30_2 fr0;
+    C_a8dc30_3* x22_1 = m4f0;
+    fr0.m0 = &data_16bba05;
+    fr0.m8 = 8;
+    C_a8dc30_4* x0_1 = x22_1->m58;
+    if (x0_1 && !x0_1->sub_10d5400(&data_16dc7b9, &fr0)) {
+        C_a8dc30_4* x0_3 = x22_1->m58;
+        if (x0_3) {
+            fr10.m0 = &data_16dc7b9;
+            fr10.m8 = 5;
+            x0_3->sub_10d4ee0(&fr10, &fr0);
+            C_a8dc30_4* x0_4 = x22_1->m58;
+            fr10.m0 = &data_16dc7b9;
+            fr10.m8 = 5;
+            x0_4->sub_10d4410(&fr10, &fr0);
+        }
+    }
+    m648 = 0;
+    m644 = 0;
+    sub_0a8b6e0();
+    unsigned x2_4 = x1->m0->ma8;
+    v39(1, x2_4);
+    m655 = 1;
+    void* x9_1 = *(void**)((char*)&nn::util::Vector3f::ConstantZero + 8);
+    m5e8 = x9_1;
+    m5e0 = *(void**)&nn::util::Vector3f::ConstantZero;
+    float s0_1 = m550;
+    if (s0_1 <= 1.1920928955078125e-07f && s0_1 >= -1.1920928955078125e-07f) {
+        m550 = 0.1f;
+    }
+    m2b0.sub_0a8b960(0);
+}
+}
+
 namespace at_a8e970 {
 struct C_a8e970;
 struct C_a8e970_1;
@@ -2729,6 +2862,7 @@ void C_a8fc20::f_a8fc20() {
 // family 0x0a8d3c0 _ZN3per9at_a8d3c08C_a8d3c08f_a8d3c0Ev
 // family 0x0a8d630 _ZN3per9at_a8d6308C_a8d6308f_a8d630Ev
 // family 0x0a8d9d0 _ZN3per9at_a8d9d08C_a8d9d08f_a8d9d0EPNS0_10C_a8d9d0_1E
+// family 0x0a8dc30 _ZN3per9at_a8dc308C_a8dc308f_a8dc30EPNS0_10C_a8dc30_5E
 // family 0x0a8e970 _ZN3per9at_a8e9708C_a8e9708f_a8e970EPNS0_10C_a8e970_2E
 // family 0x0a8ea20 _ZN3per9at_a8ea208C_a8ea208f_a8ea20Ev
 // family 0x0a8eb90 _ZN3per9at_a8eb908C_a8eb908f_a8eb90EPNS0_10C_a8eb90_4EPNS0_10C_a8eb90_5EPNS0_10C_a8eb90_6E

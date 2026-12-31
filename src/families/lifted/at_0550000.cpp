@@ -1009,6 +1009,139 @@ void C_55d3a0::f_55d3a0() {
 }
 }
 
+namespace at_55d880 {
+struct C_55d880_0;
+struct C_55d880_1;
+struct C_55d880_2;
+struct C_55d880_3;
+struct C_55d880_0 {
+    void* m0;
+    Owner* m8;
+};
+struct C_55d880_1 {
+    void* m0;
+    Owner* m8;
+};
+struct C_55d880_2 {
+    char _0[0x8];
+    Owner* m8;
+};
+struct C_55d880_3 {
+    virtual void v0();
+    virtual void v1();
+    virtual void v2();
+    virtual void v3();
+    virtual void v4();
+    virtual void v5();
+    virtual void v6();
+    virtual void v7();
+    virtual void v8();
+    virtual void v9();
+    virtual void v10();
+    virtual void v11();
+    virtual void v12();
+    virtual void v13();
+    virtual void v14();
+    virtual void v15();
+    virtual void v16();
+    virtual void v17();
+    virtual void v18();
+    void* m8;
+    void* m10;
+};
+void sub_001e6f0();
+void sub_055b420(void*);
+void sub_055de50(void*, void*, void*);
+void sub_055e9b0(void*);
+void sub_055eb10(void*);
+void sub_055ed60(void*);
+void sub_055ef60(void*, void*);
+void sub_055f5b0(void*, void*);
+void sub_055fb90(void*);
+void sub_05600b0(void*);
+void sub_0560260(void*, void*);
+void sub_05607b0(void*, void*);
+void sub_0560db0(void*);
+void sub_0561080(void*);
+void sub_05612c0(void*, void*);
+void lib_placed_sub_001e6f0(void*, void*) __asm__("placed:sub_001e6f0");
+void lib_placedv_21(void*, void*) __asm__("placedv:21");
+void f_55d880(C_55d880_3* x0) {
+    Owner* x0_18;
+    Owner* x0_2;
+    Owner* x20_1;
+    Owner* x20_2;
+    C_55d880_0 fr20;
+    C_55d880_1 fr10;
+    C_55d880_2 fr0;
+    sub_055de50(&fr20, x0->m8, x0->m10);
+    x0_2 = fr20.m8;
+    fr10.m0 = fr20.m0;
+    fr10.m8 = x0_2;
+    if (x0_2) {
+        x0_2->__add_weak();
+    }
+    sub_055b420(x0_2);
+    {
+    auto c7_ = [&]() INLINE {
+        Owner* x0_24e = fr10.m8;
+        if (x0_24e) {
+            x0_24e->__release_weak();
+        }
+    };
+    new (&fr0) Ret(((Ret (*)(unsigned long))sub_001e6f0)((unsigned long)x0));
+    Guard<decltype(c7_)> c7{c7_, true};
+    c7.on = false;
+    }
+    x20_1 = fr0.m8;
+    if (x20_1) {
+        x20_1->__release_shared();
+    }
+    {
+    auto c8_ = [&]() INLINE {
+        Owner* x0_24e = fr10.m8;
+        if (x0_24e) {
+            x0_24e->__release_weak();
+        }
+    };
+    Guard<decltype(c8_)> c8{c8_, true};
+    sub_055e9b0(x0);
+    sub_055eb10(x0);
+    sub_055ed60(x0);
+    sub_055ef60(x0, &fr10);
+    sub_055f5b0(x0, &fr10);
+    sub_055fb90(x0);
+    sub_05600b0(x0);
+    sub_0560260(x0, &fr10);
+    sub_05607b0(x0, &fr10);
+    sub_0560db0(x0);
+    sub_0561080(x0);
+    sub_05612c0(x0, &fr10);
+    put<21>(&fr20, x0);
+    c8.on = false;
+    }
+    x20_2 = fr20.m8;
+    if (x20_2) {
+        x20_2->__release_shared();
+    }
+    {
+    auto c9_ = [&]() INLINE {
+        Owner* x0_24e = fr10.m8;
+        if (x0_24e) {
+            x0_24e->__release_weak();
+        }
+    };
+    x0->v18();
+    Guard<decltype(c9_)> c9{c9_, true};
+    c9.on = false;
+    }
+    x0_18 = fr10.m8;
+    if (x0_18) {
+        x0_18->__release_weak();
+    }
+}
+}
+
 namespace at_55db60 {
 struct C_55db60_6;
 struct C_55db60_5;
@@ -1222,5 +1355,6 @@ void C_55e9b0::f_55e9b0() noexcept {
 // family 0x0557a90 _ZN3per9at_557a908C_557a908f_557a90Ev
 // family 0x0558130 _ZN3per9at_5581308C_5581308f_558130Ev
 // family 0x055d3a0 _ZN3per9at_55d3a08C_55d3a08f_55d3a0Ev
+// family 0x055d880 _ZN3per9at_55d8808f_55d880EPNS0_10C_55d880_3E
 // family 0x055db60 _ZN3per9at_55db608C_55db608f_55db60Ev
 // family 0x055e9b0 _ZN3per9at_55e9b08C_55e9b08f_55e9b0Ev

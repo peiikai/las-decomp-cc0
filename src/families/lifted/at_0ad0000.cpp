@@ -180,6 +180,135 @@ unsigned f_ad17f0(C_ad17f0_1* x0) {
 }
 }
 
+namespace at_ad3b40 {
+struct C_ad3b40_4;
+struct C_ad3b40;
+struct C_ad3b40_1;
+struct C_ad3b40_2;
+struct C_ad3b40_3;
+struct C_ad3b40_4 {
+    void sub_0ad3db0(unsigned) noexcept;
+};
+struct C_ad3b40 {
+    void sub_0ad3ca0() noexcept;
+    void f_ad3b40() noexcept;
+    char _0[0xbc];
+    unsigned mbc;
+    unsigned char mc0;
+    char _c1[0x1e3];
+    unsigned char m2a4;
+    char _2a5[0xb];
+    C_ad3b40_4 m2b0;
+    char _2b1[0x24f];
+    unsigned char m500;
+    char _501[0x7];
+    C_ad3b40_2* m508;
+    char _510[0x8];
+    C_ad3b40_1* m518;
+    char _520[0x28];
+    C_ad3b40_3* m548;
+    void* m550;
+};
+struct C_ad3b40_1 {
+    virtual void v0();
+    virtual void v1();
+    virtual void v2();
+    virtual void v3();
+    virtual void v4();
+    virtual void v5();
+    virtual void v6();
+    virtual void v7();
+    virtual void v8();
+    virtual void v9();
+    virtual void v10();
+    char _8[0x38];
+    unsigned m40;
+};
+struct C_ad3b40_2 {
+    virtual void v0();
+    virtual void v1();
+    virtual void v2();
+    virtual void v3();
+    virtual void v4();
+    virtual void v5();
+    virtual void v6();
+    virtual void v7();
+    virtual void v8();
+    virtual void v9();
+    virtual void v10();
+    virtual void v11();
+    virtual void v12();
+    virtual void v13();
+    virtual void v14();
+    virtual void v15();
+    virtual void v16();
+    virtual void v17();
+    virtual void v18();
+    virtual void v19();
+    virtual void v20();
+    virtual void v21(unsigned);
+};
+struct C_ad3b40_3 {
+    virtual void v0();
+    virtual void v1();
+    virtual void v2();
+    virtual void v3();
+    virtual void v4();
+    virtual void v5();
+    virtual void v6();
+    virtual void v7();
+    virtual void v8();
+    virtual void v9();
+    virtual void v10();
+    virtual void v11();
+    virtual void v12();
+    virtual void v13();
+    virtual void v14();
+    virtual void v15();
+    virtual void v16();
+    virtual void v17();
+    virtual void v18();
+    virtual void v19();
+    virtual void v20();
+    virtual void v21(unsigned);
+};
+void C_ad3b40::f_ad3b40() noexcept {
+    C_ad3b40_1* x0_2;
+    C_ad3b40_2* x0_3;
+    C_ad3b40_3* x0_4;
+    void* x20_1;
+    unsigned x8_1;
+    C_ad3b40_3* x8_10;
+    unsigned char x8_2;
+    bool x8_4;
+    x8_1 = mc0;
+    m500 = 0;
+    if (x8_1 == 3) {
+        x8_2 = mbc;
+        m2a4 = x8_2;
+    } else {
+        x8_2 = m2a4;
+    }
+    m2a4 = ((x8_2 & 255) < 2 ? x8_2 : 2);
+    sub_0ad3ca0();
+    x0_2 = m518;
+    x8_4 = isActive((const void*)x0_2);
+    x0_2->m40 = x0_2->m40 | 1;
+    if (x8_4 != isActive((const void*)x0_2)) {
+        x0_2->v10();
+    }
+    x0_3 = m508;
+    x0_3->v21(1);
+    x8_10 = m548;
+    x20_1 = m550;
+    if (isAlive(Copy((const void*)x8_10, (Owner*)x20_1))) {
+        x0_4 = m548;
+        x0_4->v21(0);
+    }
+    m2b0.sub_0ad3db0(0);
+}
+}
+
 namespace at_ad4320 {
 struct C_ad4320;
 struct C_ad4320_1;
@@ -2396,6 +2525,7 @@ void C_adfe30::f_adfe30() {
 }
 // family 0x0ad07a0 _ZN3per9at_ad07a08C_ad07a08f_ad07a0EPNS0_10C_ad07a0_2E
 // family 0x0ad17f0 _ZN3per9at_ad17f08f_ad17f0EPNS0_10C_ad17f0_1E
+// family 0x0ad3b40 _ZN3per9at_ad3b408C_ad3b408f_ad3b40Ev
 // family 0x0ad4320 _ZN3per9at_ad43208C_ad43208f_ad4320Ev
 // family 0x0ad4490 _ZN3per9at_ad44908C_ad44908f_ad4490Ev
 // family 0x0ad4680 _ZN3per9at_ad46808C_ad46808f_ad4680Ev

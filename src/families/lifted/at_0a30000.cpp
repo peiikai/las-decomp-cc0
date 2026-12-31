@@ -63,6 +63,7 @@ inline INLINE float notSet() { float f; return f; }
 #define fundef notSet()          // a decimal argument the caller does not set
 template<class F> struct Guard { F f; bool on; inline INLINE ~Guard() { if (on) f(); } };
 #include "lib/vec.h"
+#include "actor/vec_set.h"
 #define IMPORT __attribute__((visibility("default")))
 namespace nn { namespace util {
 struct IMPORT Vector3f { static char ConstantZero; };
@@ -1189,6 +1190,104 @@ void C_a37c90::f_a37c90() {
 }
 }
 
+namespace at_a39410 {
+struct C_a39410;
+struct C_a39410_1;
+struct C_a39410_2;
+struct C_a39410_3;
+struct C_a39410_4;
+struct C_a39410_5;
+struct C_a39410_6;
+struct C_a39410_7;
+struct C_a39410 {
+    void f_a39410();
+    C_a39410_1* m0;
+    void* m8;
+    C_a39410_6* m10;
+};
+struct C_a39410_1 {
+    virtual void v0();
+    virtual void v1();
+    virtual void v2();
+    virtual void v3();
+    virtual void v4();
+    virtual void v5();
+    virtual void v6();
+    virtual void v7();
+    virtual void v8();
+    virtual void v9();
+    virtual void v10();
+    virtual void v11();
+    virtual void v12();
+    virtual void v13();
+    virtual void v14();
+    virtual void v15();
+    virtual void v16();
+    virtual void v17();
+    virtual void v18();
+    char _8[0x110];
+    C_a39410_2* m118;
+    C_a39410_2* m120;
+    char _128[0x128];
+    C_a39410_7* m250;
+    char _258[0x8];
+    V4 m260;
+};
+struct C_a39410_2 {
+    C_a39410_3* m0;
+};
+struct C_a39410_3 {
+    char _0[0x1c];
+    unsigned m1c;
+    C_a39410_4* m20;
+};
+struct C_a39410_4 {
+    virtual void v0();
+    virtual void v1();
+    virtual void v2();
+    virtual void v3();
+    virtual void v4();
+    virtual void v5();
+    virtual void v6();
+    virtual void v7();
+    virtual void v8();
+    virtual C_a39410_5* v9(unsigned);
+};
+struct C_a39410_5 {
+    float m0;
+    float m4;
+    float m8;
+};
+struct C_a39410_6 {
+    char _0[0x58];
+    unsigned char m58;
+};
+struct C_a39410_7 {
+    bool sub_0023490(void*);
+};
+void C_a39410::f_a39410() {
+    C_a39410_1* x8_1 = m0;
+    void* x20_1 = m8;
+    if (isAlive(Copy((const void*)x8_1, (Owner*)x20_1))) {
+        if (m0->m250->sub_0023490(nullptr)) {
+            C_a39410_1* x9_3 = m0;
+            C_a39410_2* x8_5 = x9_3->m118;
+            if (x9_3->m120 != x8_5) {
+                C_a39410_3* x8_6 = x8_5->m0;
+                C_a39410_4* x0_3 = x8_6->m20;
+                C_a39410_5* x0_4 = x0_3->v9(x8_6->m1c);
+                auto v_11_ = x0_4->m8;
+                auto* p_12_ = m0;
+                p_12_->m260 = vPut(vPut(vPut(vMake(0.0f, 0.0f, 0.0f, 0.0f), 0, x0_4->m0), 1, x0_4->m4), 2, v_11_);
+            }
+        }
+        C_a39410_1* x0_6 = m0;
+        x0_6->v18();
+    }
+    m10->m58 = 1;
+}
+}
+
 namespace at_a39840 {
 struct C_a39840;
 struct C_a39840_1;
@@ -1725,6 +1824,7 @@ void C_a3fe70::f_a3fe70() {
 // family 0x0a37c10 _ZN3per9at_a37c108f_a37c10EPNS0_10C_a37c10_1E
 // family 0x0a37c70 _ZN3per9at_a37c708f_a37c70EPNS0_10C_a37c70_0E
 // family 0x0a37c90 _ZN3per9at_a37c908C_a37c908f_a37c90Ev
+// family 0x0a39410 _ZN3per9at_a394108C_a394108f_a39410Ev
 // family 0x0a39840 _ZN3per9at_a398408C_a398408f_a39840EPvS2_
 // family 0x0a3b980 _ZN3per9at_a3b9808C_a3b9808f_a3b980EPvS2_
 // family 0x0a3c850 _ZN3per9at_a3c8508f_a3c850EPvS1_mS1_
