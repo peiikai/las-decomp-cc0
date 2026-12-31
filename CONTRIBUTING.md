@@ -16,8 +16,16 @@ completely or it is not done. Small pull requests are welcome: one matched funct
 
 ## Matching a function
 
-1. Pick an address from `config/functions.csv` that is not in `config/matched.csv`, `config/family.csv` or `config/physx.csv`. The larger, similar
-   functions are easier once one of their relatives is matched, so look at what is near it first.
+1. Pick an address from [config/open.csv](config/open.csv). It lists every function that is still open, easiest first:
+
+   | Column | Meaning |
+   |---|---|
+   | `level` | `easy`, `medium` or `hard`: an estimate from the size and from how much of the code is new. `blocked` cannot be matched yet, because our compiler writes one instruction differently. |
+   | `area` | The part of the game, roughly |
+   | `alike` | How much of its code also stands in the most similar matched function, in percent |
+   | `relative`, `source` | That function and its file. Start from its source. |
+
+   Say in an issue which functions you take, so that nobody does them twice.
 2. Read it with `./run asm <address>`. `./run asm --str <text>` and `./run strings_by_func <from> <to>` help to find out what it does.
 3. Write the source in the fitting file in `src/`, with the address and symbol above it:
 
@@ -50,7 +58,7 @@ The documentation mentions a few search tools that are not in this repository, s
 - One topic. Do not mix new matches with large renames or formatting.
 - The addresses it adds or changes, and the totals of `./run progress` before and after
 - No lost matches. If one has to go for a good reason, name it and explain why.
-- The updated lists in `config/` as the tools wrote them. Never add a match to them by hand.
+- The updated lists in `config/` as the tools wrote them; run `./run open_list` last. Never add a match to them by hand.
 - A sentence for every name that is more than a guess: what shows it (a string, a vtable, a caller)
 
 **We cannot take:**

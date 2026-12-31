@@ -27,6 +27,7 @@ This is a byte-matching decompilation of Link's Awakening (Switch) 1.1.0. Read [
 | `./run pgo <file>` | How many counts each function needs |
 | `./run counts <file> <address> <symbol> <profiled symbol> "1000 0" ...` | Try sets of counts |
 | `./run progress` | The totals |
+| `./run open_list` | Rebuild `config/open.csv`, the list of open functions |
 
 Good to know:
 
@@ -41,7 +42,8 @@ your change instead: nothing may be lost.
 
 ## Working on a function
 
-1. Look for a matched relative first: same callers, same vtable, similar instructions. Start from its source.
+1. Take a function from `config/open.csv` (easiest first; skip `blocked`). Its `relative` is the most similar matched function: start from
+   that source. Without one, look for the same callers, the same vtable or similar instructions.
 2. Read the assembly for the facts: member offsets and sizes, signed or unsigned, order of loads and stores, what is inlined.
 3. Get the instructions right first, then the registers, then the order of blocks.
 4. Wrong block order or saved registers with otherwise equal code points to profile counts, not to the source.

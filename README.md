@@ -15,7 +15,7 @@ exactly the same machine code as the game.
 | Event system (`events/`) | 331 | 147,396 | 0.717% |
 | **Total** | **77,670** | **13,141,468** | **63.894%** |
 
-About 8,300 functions are still open. Most of the missing code is game logic: enemies, items and events. The rest is mainly
+About 8,300 functions are still open ([list](config/open.csv)). Most of the missing code is game logic: enemies, items and events. The rest is mainly
 the player, save files, menus and parts of the engine.
 
 - Only functions whose machine code is identical to the game's are counted. A few files also hold single functions that do not
